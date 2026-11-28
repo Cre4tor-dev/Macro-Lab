@@ -3904,11 +3904,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Police target Le Pen aide in probe over judicial leaks",
+      "link": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
+      "published_date": "Sat, 28 Nov 2026 19:01:25 GMT",
+      "scrape_timestamp": "2026-11-28T20:02:42.887415+00:00",
+      "content": "French far-right leader has denied involvement in allegations that her party received confidential government information",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-28T19:02:36.417154+00:00",
+  "last_updated": "2026-11-28T20:02:59.263119+00:00",
   "metadata": {
-    "total_runs": 3376,
+    "total_runs": 3377,
     "sources": [
       "Financial Times"
     ],
