@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Amazon closes in on $7.5bn deal to buy AI start-up Decart",
-      "link": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616?syn-25a6b1a6=1",
-      "published_date": "Sat, 21 Nov 2026 17:21:36 GMT",
-      "scrape_timestamp": "2026-11-21T18:02:50.854455+00:00",
-      "content": "Acquisition would help AWS compete with Nvidia in race for computing power",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Violence erupts in Sinaloa after Mexico captures alleged drug trafficker",
-      "link": "https://www.ft.com/content/90a8d0bd-32c8-471a-8696-e95555e41b78?syn-25a6b1a6=1",
-      "published_date": "Sat, 21 Nov 2026 17:52:20 GMT",
-      "scrape_timestamp": "2026-11-21T19:02:07.900098+00:00",
-      "content": "Fausto Isidro Meza-Flores, known as “El Chapo Isidro”, is on the FBI’s most-wanted list for trafficking drugs into the US",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "EU raises prospect of ‘no deal’ at COP31",
       "link": "https://www.ft.com/content/b3ba64e9-9482-4525-acc7-49825f3daace?syn-25a6b1a6=1",
       "published_date": "Sat, 21 Nov 2026 18:07:02 GMT",
@@ -3915,11 +3893,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Russian billionaire with a secret stake in Tether",
+      "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+      "published_date": "Sat, 28 Nov 2026 17:00:05 GMT",
+      "scrape_timestamp": "2026-11-28T18:03:01.394525+00:00",
+      "content": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-28T17:02:39.596405+00:00",
+  "last_updated": "2026-11-28T18:03:22.353347+00:00",
   "metadata": {
-    "total_runs": 3374,
+    "total_runs": 3375,
     "sources": [
       "Financial Times"
     ],
