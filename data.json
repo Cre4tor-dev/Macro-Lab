@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "EU raises prospect of ‘no deal’ at COP31",
-      "link": "https://www.ft.com/content/b3ba64e9-9482-4525-acc7-49825f3daace?syn-25a6b1a6=1",
-      "published_date": "Sat, 21 Nov 2026 18:07:02 GMT",
-      "scrape_timestamp": "2026-11-21T19:02:08.627761+00:00",
-      "content": "Escalation in tactics comes as Saudi Arabia leads opposition to inclusion of fossil fuel phase out in final agreement",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Dream of gas-powered vehicles falters in China’s hydrogen capital",
       "link": "https://www.ft.com/content/91d25e77-efa2-4ced-a9e1-92f53fa18e4d?syn-25a6b1a6=1",
       "published_date": "Sat, 21 Nov 2026 21:00:02 GMT",
@@ -3904,11 +3893,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+      "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+      "published_date": "Sat, 28 Nov 2026 18:05:51 GMT",
+      "scrape_timestamp": "2026-11-28T19:02:18.375937+00:00",
+      "content": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-28T18:03:22.353347+00:00",
+  "last_updated": "2026-11-28T19:02:36.417154+00:00",
   "metadata": {
-    "total_runs": 3375,
+    "total_runs": 3376,
     "sources": [
       "Financial Times"
     ],

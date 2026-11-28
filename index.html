@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-11-28 18:03 UTC</title>
+  <title>Macro Lab — 2026-11-28 19:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-11-28 18:03 UTC<br>Seuil alerte: 5.0 · 78 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-11-28 19:02 UTC<br>Seuil alerte: 5.0 · 77 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">355</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">78</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">77</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.8</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -1592,20 +1592,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-11-26">Thu, 26 Nov 2026 15:26:58</time>
     <span class="kw-hint">🔑 crisis</span>
-  </div>
-</article>
-<article class="card card-alert" data-score="4.50" data-date="2026-11-21" data-themes="geopolitical_shock" data-text="eu raises prospect of ‘no deal’ at cop31 escalation in tactics comes as saudi arabia leads opposition to inclusion of fossil fuel phase out in final agreement">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 4.50 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: —">4.5 <sup>ℹ</sup></span>
-    <span class="theme-tag">🌐 Geo Shock</span>
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/b3ba64e9-9482-4525-acc7-49825f3daace?syn-25a6b1a6=1" target="_blank" rel="noopener">EU raises prospect of ‘no deal’ at COP31</a></h3>
-  <p class="preview card-detail">Escalation in tactics comes as Saudi Arabia leads opposition to inclusion of fossil fuel phase out in final agreement</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-11-21">Sat, 21 Nov 2026 18:07:02</time>
-    
   </div>
 </article>
 <article class="card" data-score="4.29" data-date="2026-11-27" data-themes="" data-text="the  ‘diehard separatist’ shaking up taipei’s election local polls across taiwan are a test of support for the governing dpp ahead of crucial presidential vote in 2028">
@@ -5443,6 +5429,20 @@
     <time datetime="2026-11-28">Sat, 28 Nov 2026 12:00:03</time>
     
   </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-11-28" data-themes="" data-text="netanyahu offers eisenkot first turn as prime minister in grand coalition bid israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1" target="_blank" rel="noopener">Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid</a></h3>
+  <p class="preview card-detail">Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-11-28">Sat, 28 Nov 2026 18:05:51</time>
+    
+  </div>
 </article></div>
   </div>
 </main>
@@ -5557,7 +5557,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28"],
     datasets: [{
-      data: [35, 60, 59, 52, 66, 58, 23],
+      data: [35, 60, 59, 52, 66, 58, 24],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -5571,12 +5571,12 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [3, 46, 1, 4, 5, 2, 1];
+const themeValues = [46, 1, 4, 5, 2, 2, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
     data: {
-      labels: ["\ud83c\udf10 Geo Shock", "\u2694\ufe0f War/Conflict", "\ud83d\udee2\ufe0f Oil/Energy", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udeab Sanctions", "\ud83d\udcc9 Recession", "\ud83d\udcca Volatility"],
+      labels: ["\u2694\ufe0f War/Conflict", "\ud83d\udee2\ufe0f Oil/Energy", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udeab Sanctions", "\ud83d\udcc9 Recession", "\ud83c\udf10 Geo Shock", "\ud83d\udcca Volatility"],
       datasets: [{
         data: themeValues,
         backgroundColor: ['#f85149','#d29922','#3fb950','#58a6ff','#ff7b72','#79c0ff','#56d364','#e3b341','#ffa657','#d2a8ff','#7ee787','#a5d6ff'],
