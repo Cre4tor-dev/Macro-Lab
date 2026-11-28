@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Alice Huang’s links to the chip underworld",
-      "link": "https://www.ft.com/content/f3ad8a81-3890-4a8a-8853-ff0a94b08ba9?syn-25a6b1a6=1",
-      "published_date": "Sat, 21 Nov 2026 17:00:10 GMT",
-      "scrape_timestamp": "2026-11-21T18:02:48.652328+00:00",
-      "content": "Chinese executive in romantic relationship with former Nvidia CEO Jensen Huang had connections to the lucrative trade moving chips to China",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Amazon closes in on $7.5bn deal to buy AI start-up Decart",
       "link": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616?syn-25a6b1a6=1",
       "published_date": "Sat, 21 Nov 2026 17:21:36 GMT",
@@ -3915,11 +3904,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The little court that’s never been busier. Or under more pressure",
+      "link": "https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe",
+      "published_date": "Sat, 28 Nov 2026 05:00:25 GMT",
+      "scrape_timestamp": "2026-11-28T17:02:20.218006+00:00",
+      "content": "Critics are determined to dismantle it but the ICC’s trial of former Philippines president Rodrigo Duterte is the biggest in its history",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-28T16:02:59.843508+00:00",
+  "last_updated": "2026-11-28T17:02:39.596405+00:00",
   "metadata": {
-    "total_runs": 3373,
+    "total_runs": 3374,
     "sources": [
       "Financial Times"
     ],
