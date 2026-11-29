@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FTSE 100 catering giant Compass plans to move main listing to New York",
-      "link": "https://www.ft.com/content/7b48ea5e-6372-4bb7-ae5c-8b7ddd020883?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 16:43:09 GMT",
-      "scrape_timestamp": "2026-11-22T17:02:05.133486+00:00",
-      "content": "£43bn group set to announce intention to move as soon as Tuesday",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bessent refuses to rule out Huang’s return to Nvidia",
       "link": "https://www.ft.com/content/91b7a3a6-8ac5-4327-ad03-6d951f287346?syn-25a6b1a6=1",
       "published_date": "Sun, 22 Nov 2026 18:11:01 GMT",
@@ -3818,9 +3807,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T16:03:13.876661+00:00",
+  "last_updated": "2026-11-29T17:02:38.074587+00:00",
   "metadata": {
-    "total_runs": 3397,
+    "total_runs": 3398,
     "sources": [
       "Financial Times"
     ],
