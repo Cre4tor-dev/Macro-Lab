@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nscale slows hiring and curtails spending ahead of planned $35bn IPO",
-      "link": "https://www.ft.com/content/98f5aa90-5581-45ed-8e9b-d72217c56df8",
-      "published_date": "Sun, 22 Nov 2026 11:32:52 GMT",
-      "scrape_timestamp": "2026-11-22T12:03:08.561946+00:00",
-      "content": "UK data centre operator pauses hiring for all but critical roles",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Sanctioned Russian vessel ablaze in Finnish waters after drone attack",
       "link": "https://www.ft.com/content/2c959c95-97a5-4957-9eb2-8436c34ba374?syn-25a6b1a6=1",
       "published_date": "Sun, 22 Nov 2026 12:24:41 GMT",
@@ -62,39 +51,6 @@
       "published_date": "Sun, 22 Nov 2026 12:19:35 GMT",
       "scrape_timestamp": "2026-11-22T14:02:25.790526+00:00",
       "content": "Gianni De Gennaro had faced claims from magistrates that he obstructed investigation into notorious 1990s bombing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Adoption, not innovation, holds Britain back",
-      "link": "https://www.ft.com/content/b89dbb74-af6c-492e-8d18-c0e83c64efd8?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 12:02:25 GMT",
-      "scrape_timestamp": "2026-11-22T14:02:25.990716+00:00",
-      "content": "Once the world’s most innovative country, the UK now struggles to embrace new technologies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US ports face cyber attack onslaught as hackers target vital trade routes",
-      "link": "https://www.ft.com/content/c269cf3e-2275-4244-9a86-f412c8521b4f?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 12:00:06 GMT",
-      "scrape_timestamp": "2026-11-22T14:02:26.190903+00:00",
-      "content": "America’s biggest crude oil export hub reports thousands of attempted hacks each day as shipping companies battle breaches",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Will Anthropic’s IPO buck the tech sell-off?",
-      "link": "https://www.ft.com/content/1dc8290b-8100-434d-963c-79002c15f244?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 12:00:06 GMT",
-      "scrape_timestamp": "2026-11-22T14:02:26.391067+00:00",
-      "content": "Market Questions is the FT’s guide to the week ahead",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3840,9 +3796,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T11:02:52.554260+00:00",
+  "last_updated": "2026-11-29T12:03:31.838800+00:00",
   "metadata": {
-    "total_runs": 3392,
+    "total_runs": 3393,
     "sources": [
       "Financial Times"
     ],
