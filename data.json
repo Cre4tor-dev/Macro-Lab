@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Andy Burnham seeks quick tuition fees deal with the EU",
-      "link": "https://www.ft.com/content/46e64bab-5444-484e-b735-d693c7e3f37e?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 14:22:56 GMT",
-      "scrape_timestamp": "2026-11-22T16:02:48.631425+00:00",
-      "content": "Prime minister set to address MPs on reset deal, after former Tory premier Theresa May declares herself ‘aghast’ at reopening of Brexit debate",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "FTSE 100 catering giant Compass plans to move main listing to New York",
       "link": "https://www.ft.com/content/7b48ea5e-6372-4bb7-ae5c-8b7ddd020883?syn-25a6b1a6=1",
       "published_date": "Sun, 22 Nov 2026 16:43:09 GMT",
@@ -3794,11 +3783,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Switzerland votes to ease strict arms export laws",
+      "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 14:57:07 GMT",
+      "scrape_timestamp": "2026-11-29T15:02:26.568964+00:00",
+      "content": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "No breakthrough in Israel unity government talks",
+      "link": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 14:54:05 GMT",
+      "scrape_timestamp": "2026-11-29T15:02:26.969161+00:00",
+      "content": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T14:02:59.981272+00:00",
+  "last_updated": "2026-11-29T15:02:44.422445+00:00",
   "metadata": {
-    "total_runs": 3395,
+    "total_runs": 3396,
     "sources": [
       "Financial Times"
     ],
