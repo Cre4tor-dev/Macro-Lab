@@ -3816,11 +3816,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "British official’s consultancy worked with fake C4 supplier",
+      "link": "https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 21:00:03 GMT",
+      "scrape_timestamp": "2026-11-29T22:02:38.159489+00:00",
+      "content": "FT investigation found the UK continued to buy explosives after testing detected no RDX, the key chemical ingredient in C4",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Far right poised to join Spanish government as Sánchez faces defeat",
+      "link": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 21:39:43 GMT",
+      "scrape_timestamp": "2026-11-29T22:02:39.089179+00:00",
+      "content": "Also in today’s newsletter: Japan’s cyber security crisis and Australia’s PM under pressure after election catastrophe",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japanese companies hit by surge in cyber attacks",
+      "link": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 21:00:03 GMT",
+      "scrape_timestamp": "2026-11-29T22:02:39.689727+00:00",
+      "content": "Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T21:02:50.806726+00:00",
+  "last_updated": "2026-11-29T22:02:55.603637+00:00",
   "metadata": {
-    "total_runs": 3402,
+    "total_runs": 3403,
     "sources": [
       "Financial Times"
     ],
