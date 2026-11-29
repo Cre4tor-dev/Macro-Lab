@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "India’s $126bn insurance sector slams proposed commission cap",
-      "link": "https://www.ft.com/content/2e67313b-d6c5-4e62-bd50-14639fe5ef95?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 01:30:02 GMT",
-      "scrape_timestamp": "2026-11-22T02:03:46.427291+00:00",
-      "content": "Industry argues regulation would hamper growth of a market that only recently opened up fully to foreign investment",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Napoleon’s warning to Nvidia’s Jensen Huang",
       "link": "https://www.ft.com/content/f4a9e8ac-9ba2-40ac-8d27-8ce2b9639e2a?syn-25a6b1a6=1",
       "published_date": "Sun, 22 Nov 2026 05:00:06 GMT",
@@ -3904,11 +3893,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China’s green energy trading revolution",
+      "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 01:16:40 GMT",
+      "scrape_timestamp": "2026-11-29T02:03:35.467046+00:00",
+      "content": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T01:03:41.665508+00:00",
+  "last_updated": "2026-11-29T02:03:54.300452+00:00",
   "metadata": {
-    "total_runs": 3382,
+    "total_runs": 3383,
     "sources": [
       "Financial Times"
     ],
