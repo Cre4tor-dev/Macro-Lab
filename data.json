@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Climate talks fail after stand-off over fossil fuels",
-      "link": "https://www.ft.com/content/1b6089f6-2201-43b4-8ed4-0c689a916afa?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 13:50:41 GMT",
-      "scrape_timestamp": "2026-11-22T14:02:24.989758+00:00",
-      "content": "Geopolitical divides laid bare in fracture between Arab group and EU-led coalition",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "South Africa takes the low road after the ANC’s humiliation",
-      "link": "https://www.ft.com/content/26ba0881-5865-433e-8389-fa98f0b28e31?syn-25a6b1a6=1",
-      "published_date": "Sun, 22 Nov 2026 13:23:33 GMT",
-      "scrape_timestamp": "2026-11-22T14:02:25.189931+00:00",
-      "content": "Former liberation party is ignoring voters and jeopardising the national coalition",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Andy Burnham seeks quick tuition fees deal with the EU",
       "link": "https://www.ft.com/content/46e64bab-5444-484e-b735-d693c7e3f37e?syn-25a6b1a6=1",
       "published_date": "Sun, 22 Nov 2026 14:22:56 GMT",
@@ -3772,11 +3750,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe needs to learn to choose greed over fear",
+      "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 13:00:00 GMT",
+      "scrape_timestamp": "2026-11-29T14:02:40.969428+00:00",
+      "content": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The new ECB team could quickly be tested",
+      "link": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 12:11:05 GMT",
+      "scrape_timestamp": "2026-11-29T14:02:43.092530+00:00",
+      "content": "Pablo Hernández de Cos and his colleagues have no time to be complacent",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The trouble with net migration",
+      "link": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 12:00:01 GMT",
+      "scrape_timestamp": "2026-11-29T14:02:43.492904+00:00",
+      "content": "Who comes and goes, and whether the country has the capacity to absorb them, matters more than any headline figure",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will US jobs data ease calls for higher interest rates?",
+      "link": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 12:00:00 GMT",
+      "scrape_timestamp": "2026-11-29T14:02:43.693060+00:00",
+      "content": "Market Questions is the FT’s guide to the week ahead",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T13:02:50.405719+00:00",
+  "last_updated": "2026-11-29T14:02:59.981272+00:00",
   "metadata": {
-    "total_runs": 3394,
+    "total_runs": 3395,
     "sources": [
       "Financial Times"
     ],
