@@ -3805,11 +3805,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Rightwing parties take poll lead in Spain’s general election",
+      "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 20:53:43 GMT",
+      "scrape_timestamp": "2026-11-29T21:02:33.070546+00:00",
+      "content": "With more than one-third of the vote counted, it looks likely Pedro Sánchez will be ousted and the far-right Vox will secure a chance to enter government",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T20:03:05.379431+00:00",
+  "last_updated": "2026-11-29T21:02:50.806726+00:00",
   "metadata": {
-    "total_runs": 3401,
+    "total_runs": 3402,
     "sources": [
       "Financial Times"
     ],
