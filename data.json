@@ -3816,11 +3816,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Albanese under pressure after Labor wiped out in Australian state election",
+      "link": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 06:23:41 GMT",
+      "scrape_timestamp": "2026-11-29T07:02:56.648713+00:00",
+      "content": "Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Spain’s far right edges towards power as voters go to the polls",
+      "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-11-29T07:02:57.249253+00:00",
+      "content": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Geely aims to more than double UK sales despite trade barrier threat",
+      "link": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-11-29T07:02:57.449426+00:00",
+      "content": "Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Businesses are embracing AI — the UK hopes its economy will feel the benefit",
+      "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "scrape_timestamp": "2026-11-29T07:02:57.649610+00:00",
+      "content": "Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T06:04:36.168122+00:00",
+  "last_updated": "2026-11-29T07:03:13.639163+00:00",
   "metadata": {
-    "total_runs": 3387,
+    "total_runs": 3388,
     "sources": [
       "Financial Times"
     ],
