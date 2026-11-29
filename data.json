@@ -3805,11 +3805,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+      "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
+      "published_date": "Sun, 29 Nov 2026 15:52:17 GMT",
+      "scrape_timestamp": "2026-11-29T16:02:54.576118+00:00",
+      "content": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T15:02:44.422445+00:00",
+  "last_updated": "2026-11-29T16:03:13.876661+00:00",
   "metadata": {
-    "total_runs": 3396,
+    "total_runs": 3397,
     "sources": [
       "Financial Times"
     ],
