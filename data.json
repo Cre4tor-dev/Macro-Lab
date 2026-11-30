@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nepal’s rapper-turned-PM seals aid deal with India’s Narendra Modi",
-      "link": "https://www.ft.com/content/c2626635-ed45-492a-a300-5972f2db9fa9?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 09:51:39 GMT",
-      "scrape_timestamp": "2026-11-23T10:03:03.392223+00:00",
-      "content": "Balendra Shah meets his country’s most important ally for the first time since taking office in March",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Rejoining EU gets harder the longer Britain stays out",
-      "link": "https://www.ft.com/content/0c67d60c-d3e9-46b2-9c5e-5ed1f690d362?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 09:30:03 GMT",
-      "scrape_timestamp": "2026-11-23T10:03:03.992741+00:00",
-      "content": "As both sides diverge, more Britons will have something to lose from returning to the bloc",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "EU launches antitrust probe into Coca-Cola bottler",
       "link": "https://www.ft.com/content/a9686a35-ba71-4f5c-8fe8-ca3bc34a67b1?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 10:58:22 GMT",
@@ -3805,11 +3783,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
+      "link": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 09:30:31 GMT",
+      "scrape_timestamp": "2026-11-30T10:03:18.464793+00:00",
+      "content": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "DWP cyber attack will only make politics of AI more fraught",
+      "link": "https://www.ft.com/content/3d7fc602-af3c-4cfa-a9d9-893cb7550152?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 09:30:10 GMT",
+      "scrape_timestamp": "2026-11-30T10:03:19.542523+00:00",
+      "content": "Breaches by malign AI-assisted actors come as public fears about the technology rise",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T09:03:53.013092+00:00",
+  "last_updated": "2026-11-30T10:03:37.497556+00:00",
   "metadata": {
-    "total_runs": 3414,
+    "total_runs": 3415,
     "sources": [
       "Financial Times"
     ],
