@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Tech stock sell-off deepens in Asia",
-      "link": "https://www.ft.com/content/0f5a7285-fbf1-4120-86df-c9cca29644fc?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 01:37:46 GMT",
-      "scrape_timestamp": "2026-11-23T02:03:34.627951+00:00",
-      "content": "A more than 3% slide in Korea follows Friday’s heavy Wall Street declines",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Will Tata be able to list India’s biggest company?",
       "link": "https://www.ft.com/content/0f2e8392-8d51-440a-928c-e47402017128?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 03:36:27 GMT",
@@ -3838,11 +3827,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tech stocks climb as South Korea prepares $15bn backstop fund",
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 01:15:29 GMT",
+      "scrape_timestamp": "2026-11-30T02:03:57.287869+00:00",
+      "content": "Gains spurred by renewed optimism over AI trades followed rebound in US shares on Friday",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T01:03:32.113372+00:00",
+  "last_updated": "2026-11-30T02:04:16.445540+00:00",
   "metadata": {
-    "total_runs": 3406,
+    "total_runs": 3407,
     "sources": [
       "Financial Times"
     ],
