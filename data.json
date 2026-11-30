@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Will Tata be able to list India’s biggest company?",
-      "link": "https://www.ft.com/content/0f2e8392-8d51-440a-928c-e47402017128?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 03:36:27 GMT",
-      "scrape_timestamp": "2026-11-23T04:03:00.028470+00:00",
-      "content": "Bankers say feud between scion and chair makes initial public offering difficult as conglomerate faces pressure from regulators",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Asian regulators rush to support sagging markets as AI trade falters",
       "link": "https://www.ft.com/content/69459363-8299-4555-a39c-8980ee6c3590?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 04:54:47 GMT",
@@ -3829,9 +3818,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T03:03:38.760402+00:00",
+  "last_updated": "2026-11-30T04:03:32.429760+00:00",
   "metadata": {
-    "total_runs": 3408,
+    "total_runs": 3409,
     "sources": [
       "Financial Times"
     ],
