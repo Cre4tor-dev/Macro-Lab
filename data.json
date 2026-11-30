@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Inside the ‘war room’ that lobbied Trump to bring back Nvidia’s Huang",
-      "link": "https://www.ft.com/content/82d3be02-8ac7-4acb-aefa-6e3722ee05cc?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 22:46:14 GMT",
-      "scrape_timestamp": "2026-11-23T23:02:57.660477+00:00",
-      "content": "Silicon Valley titans enlisted US president and JD Vance to rescue the billionaire tech boss whom they viewed as critical for the AI industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump made up to $15mn on Nvidia shares after Huang’s return",
-      "link": "https://www.ft.com/content/67b0a070-c2a9-4229-885a-383cca657763?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 22:21:44 GMT",
-      "scrape_timestamp": "2026-11-23T23:02:58.661505+00:00",
-      "content": "Profit on 30% jump in chip group’s share price based on maximum amount US president could have owned in latest disclosure",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: Nvidia adds nearly $1tn in value after Jensen Huang reinstated",
-      "link": "https://www.ft.com/content/5fd14979-e239-4eaf-bbfb-cde969afb514?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 22:08:21 GMT",
-      "scrape_timestamp": "2026-11-23T23:03:00.391757+00:00",
-      "content": "Also in today’s newsletter: Ukraine blows up Russian warship in Libya’s Benghazi and Nepal’s PM seals aid deal with India’s Narendra Modi",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Top Fed official probed over whether she breached ‘blackout period’",
       "link": "https://www.ft.com/content/2c1fcdc0-eb16-4cee-9041-736527c2ae83?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 23:18:55 GMT",
@@ -3882,11 +3849,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US warns American companies of ‘heightened’ business risks in China",
+      "link": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 22:21:54 GMT",
+      "scrape_timestamp": "2026-11-30T23:02:55.638153+00:00",
+      "content": "Washington says Beijing’s rules around supply chains and compliance with foreign laws ‘fundamentally altered the landscape’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T22:03:32.947901+00:00",
+  "last_updated": "2026-11-30T23:03:14.831435+00:00",
   "metadata": {
-    "total_runs": 3427,
+    "total_runs": 3428,
     "sources": [
       "Financial Times"
     ],
