@@ -35,28 +35,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Was oddball inventor R Buckminster Fuller the first tech bro?",
-      "link": "https://www.ft.com/content/dd5a5607-b56e-468e-95a7-90d79805385a",
-      "published_date": "Mon, 23 Nov 2026 12:00:06 GMT",
-      "scrape_timestamp": "2026-11-23T13:02:57.820783+00:00",
-      "content": "From an air-deliverable home to an undersea island, the inventor’s flights of fancy generally overshot reality — and made him the direct ancestor of today’s Silicon Valley entrepreneurs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Should Ireland build flats on former mother-and-baby homes?",
-      "link": "https://www.ft.com/content/17f3db53-a065-4cd3-8ebc-37e03d211056?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 11:49:32 GMT",
-      "scrape_timestamp": "2026-11-23T13:02:58.020992+00:00",
-      "content": "Campaigners are fighting to halt construction at a site that could contain an unmarked mass grave",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Mercedes gets edge over Tesla in race for self-driving success in Europe",
       "link": "https://www.ft.com/content/d69b4757-1fd0-40f6-b131-63832fc8e4d0?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 13:40:19 GMT",
@@ -3772,11 +3750,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia’s Huang heads to Washington facing tough questions",
+      "link": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 11:00:04 GMT",
+      "scrape_timestamp": "2026-11-30T12:03:37.729484+00:00",
+      "content": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
+      "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 11:39:45 GMT",
+      "scrape_timestamp": "2026-11-30T12:03:38.780544+00:00",
+      "content": "Tehran-owned lender serves Iranian armed forces as well as the wider public",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ukraine funds war-risk cover as insurers’ appetite ‘dries up’",
+      "link": "https://www.ft.com/content/01ede88a-966f-4f24-8504-8de8f7e30cb6?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 11:28:10 GMT",
+      "scrape_timestamp": "2026-11-30T12:03:38.980729+00:00",
+      "content": "Kyiv to put almost $700mn into first-layer damage pot to remove ‘uninsurable’ tag from country",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will Texas Democrats stop Elon Musk’s building boom?",
+      "link": "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 11:00:04 GMT",
+      "scrape_timestamp": "2026-11-30T12:03:39.381110+00:00",
+      "content": "After a ‘blue wave’ victory, the permits and incentives enjoyed by SpaceX and Tesla are under new scrutiny",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T11:03:18.566437+00:00",
+  "last_updated": "2026-11-30T12:03:56.896221+00:00",
   "metadata": {
-    "total_runs": 3416,
+    "total_runs": 3417,
     "sources": [
       "Financial Times"
     ],
