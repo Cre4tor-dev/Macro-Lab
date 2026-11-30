@@ -189,17 +189,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Nvidia shares soar 30% after board reinstates Huang",
-      "link": "https://www.ft.com/content/20d2ebe3-e945-4659-a122-31bf85a4e4e5?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 08:22:00 GMT",
-      "scrape_timestamp": "2026-11-23T16:02:50.295530+00:00",
-      "content": "",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Why India isn’t embracing Starlink",
       "link": "https://www.ft.com/content/56e2a4a7-f604-4e32-afba-32016d5c8cd1",
       "published_date": "Mon, 23 Nov 2026 15:15:19 GMT",
@@ -3805,11 +3794,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Markets threaten to force hand of policymakers and companies",
+      "link": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 08:30:03 GMT",
+      "scrape_timestamp": "2026-11-30T09:03:35.021617+00:00",
+      "content": "The just ‘hold it together’ approach risks a disorderly reset in 2027",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T08:04:31.348456+00:00",
+  "last_updated": "2026-11-30T09:03:53.013092+00:00",
   "metadata": {
-    "total_runs": 3413,
+    "total_runs": 3414,
     "sources": [
       "Financial Times"
     ],
