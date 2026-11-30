@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US lawmakers vow to sharpen Huang probes as he returns to Nvidia",
-      "link": "https://www.ft.com/content/6b4e5bfb-d566-4a61-a12c-057881a261b8?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 19:11:29 GMT",
-      "scrape_timestamp": "2026-11-23T20:02:51.918344+00:00",
-      "content": "Democrats and Republicans insist tech CEO must testify in public",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Inside the ‘war room’ that lobbied Trump to bring back Nvidia’s Huang",
       "link": "https://www.ft.com/content/82d3be02-8ac7-4acb-aefa-6e3722ee05cc?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 22:46:14 GMT",
@@ -3827,11 +3816,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Netflix hires ex-Warner Bros executives to lead new film production unit",
+      "link": "https://www.ft.com/content/9b7e22a0-abbe-4929-ac11-dd3e754b7021?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 19:28:24 GMT",
+      "scrape_timestamp": "2026-11-30T20:03:02.657596+00:00",
+      "content": "Pam Abdy and Mike De Luca to join streaming group as it seeks to boost revenue growth and recapture viewer attention",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Board of Peace says ‘International Stablisation Force’ to enter Gaza",
+      "link": "https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 19:46:48 GMT",
+      "scrape_timestamp": "2026-11-30T20:03:03.083829+00:00",
+      "content": "Peacekeepers could deploy to the territory as soon as January after months of delays",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Analysts’ views: 2027 rate paths moved up in November",
+      "link": "https://www.ft.com/content/c02f0314-ed34-465e-a045-86b3c5cd7334",
+      "published_date": "Mon, 30 Nov 2026 19:33:15 GMT",
+      "scrape_timestamp": "2026-11-30T20:03:03.284040+00:00",
+      "content": "Our November consensus showed forecasters expect higher rate paths for Federal Reserve and Bank of England than in October",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "GCSE exam time will be cut 10% to reduce students’ stress",
+      "link": "https://www.ft.com/content/31dba5f2-82ea-4745-9cef-d0dd5c77ef46?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 17:59:11 GMT",
+      "scrape_timestamp": "2026-11-30T20:03:03.884675+00:00",
+      "content": "Many English 16-year-olds spend between 24 and 31 hours in external exams, roughly twice as long as those in Canada, New Zealand or Ireland",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T19:03:03.335350+00:00",
+  "last_updated": "2026-11-30T20:03:20.580044+00:00",
   "metadata": {
-    "total_runs": 3424,
+    "total_runs": 3425,
     "sources": [
       "Financial Times"
     ],
