@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "EU launches antitrust probe into Coca-Cola bottler",
-      "link": "https://www.ft.com/content/a9686a35-ba71-4f5c-8fe8-ca3bc34a67b1?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 10:58:22 GMT",
-      "scrape_timestamp": "2026-11-23T11:02:42.945127+00:00",
-      "content": "Coca-Cola Europacific Partners is one of the major bottlers that distribute and sell the soft drink in Europe",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "CrowdStrike to buy Zscaler in $44bn deal as cyber security disruptions mount",
-      "link": "https://www.ft.com/content/762bd05d-8e20-4abf-9bc5-4e6f9bf628cb?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 11:02:10 GMT",
-      "scrape_timestamp": "2026-11-23T12:03:45.107033+00:00",
-      "content": "All-stock acquisition comes as businesses and governments across the world grapple with wave of tech outages",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The trouble with the middle powers project",
       "link": "https://www.ft.com/content/cf3b03e3-3fbf-489b-a292-33596ea64eea?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 12:25:47 GMT",
@@ -73,28 +51,6 @@
       "published_date": "Mon, 23 Nov 2026 11:49:32 GMT",
       "scrape_timestamp": "2026-11-23T13:02:58.020992+00:00",
       "content": "Campaigners are fighting to halt construction at a site that could contain an unmarked mass grave",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Izumi Kato’s model universe",
-      "link": "https://www.ft.com/content/434ce7cb-7e86-4998-b6b8-6c365c2856fa",
-      "published_date": "Mon, 23 Nov 2026 11:00:09 GMT",
-      "scrape_timestamp": "2026-11-23T13:02:58.421364+00:00",
-      "content": "Meet the artist who gets his kicks building plastic hobby kits",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Palmer Luckey’s start-up bank hits $1bn in loans",
-      "link": "https://www.ft.com/content/a561a19d-fdd6-4cab-9ae9-58d8e0efbd0e?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 11:00:08 GMT",
-      "scrape_timestamp": "2026-11-23T13:02:58.621575+00:00",
-      "content": "Lender set up by Anduril founder expected to draw scrutiny from Democrats over his ties to Trump administration",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3805,11 +3761,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
+      "link": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 10:00:03 GMT",
+      "scrape_timestamp": "2026-11-30T11:02:59.429278+00:00",
+      "content": "Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T10:03:37.497556+00:00",
+  "last_updated": "2026-11-30T11:03:18.566437+00:00",
   "metadata": {
-    "total_runs": 3415,
+    "total_runs": 3416,
     "sources": [
       "Financial Times"
     ],
