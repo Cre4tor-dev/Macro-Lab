@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The tragedy — or is it farce? — of Jensen Huang",
-      "link": "https://www.ft.com/content/611430d0-9aec-4e5e-95d7-615e86f692ce?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 17:17:50 GMT",
-      "scrape_timestamp": "2026-11-23T18:03:06.579616+00:00",
-      "content": "Nvidia took Huang back because his failures left the company with no other options",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russian soldiers twice as likely to die by suicide than civilians",
-      "link": "https://www.ft.com/content/aa2855d5-1736-4d48-b9db-272c077ab72d?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 17:42:17 GMT",
-      "scrape_timestamp": "2026-11-23T18:03:08.807463+00:00",
-      "content": "FT analysis of leaked records suggests number of those taking their own lives has risen during the Ukraine war",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russia poised to put nuclear weapon in space within 60 days, Germany warns",
-      "link": "https://www.ft.com/content/dd00f616-1fef-4a26-a5f9-2b1bf83cc489?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 17:37:46 GMT",
-      "scrape_timestamp": "2026-11-23T18:03:09.007602+00:00",
-      "content": "Berlin is ‘taking seriously’ intelligence reports shared by western allies that Moscow could deploy ‘Sputnik-S’ armed satellite as soon as next month",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Capita’s pesky civil service pension mandate may be its saving grace",
-      "link": "https://www.ft.com/content/e99cf35e-7d96-4eff-8c50-cb66f7d55b48?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 17:22:20 GMT",
-      "scrape_timestamp": "2026-11-23T18:03:09.407940+00:00",
-      "content": "There are few competitors ready to take on the UK group",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US lawmakers vow to sharpen Huang probes as he returns to Nvidia",
       "link": "https://www.ft.com/content/6b4e5bfb-d566-4a61-a12c-057881a261b8?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 19:11:29 GMT",
@@ -3827,11 +3783,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia launches new measures to better comply with US export controls",
+      "link": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 17:14:49 GMT",
+      "scrape_timestamp": "2026-11-30T18:03:13.757681+00:00",
+      "content": "The tech giant has created three senior roles to improve its image in Washington and fend off scrutiny of its export practices",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The US financial system needs updating for the AI revolution",
+      "link": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+      "published_date": "Mon, 30 Nov 2026 17:04:52 GMT",
+      "scrape_timestamp": "2026-11-30T18:03:14.358261+00:00",
+      "content": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Accenture buys majority stake in Volkswagen-backed engineering group",
+      "link": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 17:01:41 GMT",
+      "scrape_timestamp": "2026-11-30T18:03:15.559392+00:00",
+      "content": "Acquisition is latest by 800,000-person consulting firm, which plans to integrate its AI into German business",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Making streaming customers pay BBC licence fee is an option, says Burnham",
+      "link": "https://www.ft.com/content/859c1938-61c3-47f0-bfa3-587c83694060?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 17:05:51 GMT",
+      "scrape_timestamp": "2026-11-30T18:03:16.618862+00:00",
+      "content": "UK prime minister says national broadcaster must be protected as government considers overhaul of funding model",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Riotous Rake’s Progress shows Stravinsky can still surprise",
+      "link": "https://www.ft.com/content/ee56101b-5fa2-474e-adb6-6ab4cde7aa2a",
+      "published_date": "Mon, 30 Nov 2026 16:55:03 GMT",
+      "scrape_timestamp": "2026-11-30T18:03:17.219435+00:00",
+      "content": "Seventy-five years on from its premiere, a boldly cast staging brings an American rake and a Thatcher-esque brothel keeper to Rome’s Teatro dell’Opera",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T17:03:04.482041+00:00",
+  "last_updated": "2026-11-30T18:03:34.093393+00:00",
   "metadata": {
-    "total_runs": 3422,
+    "total_runs": 3423,
     "sources": [
       "Financial Times"
     ],
