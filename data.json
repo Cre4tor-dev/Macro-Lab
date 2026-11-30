@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Jim O’Neill calls for Burnham to overhaul property taxes",
-      "link": "https://www.ft.com/content/7151f7cb-58eb-43ce-844d-05cd62a985ba?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 00:01:00 GMT",
-      "scrape_timestamp": "2026-11-23T01:02:51.978906+00:00",
-      "content": "Prime minister’s informal adviser adds to chorus of voices backing changes to stamp duty and council tax",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tech stock sell-off deepens in Asia",
       "link": "https://www.ft.com/content/0f5a7285-fbf1-4120-86df-c9cca29644fc?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 01:37:46 GMT",
@@ -3818,9 +3807,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-29T23:02:50.780464+00:00",
+  "last_updated": "2026-11-30T00:08:04.557952+00:00",
   "metadata": {
-    "total_runs": 3404,
+    "total_runs": 3405,
     "sources": [
       "Financial Times"
     ],
