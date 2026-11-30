@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The trouble with the middle powers project",
-      "link": "https://www.ft.com/content/cf3b03e3-3fbf-489b-a292-33596ea64eea?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 12:25:47 GMT",
-      "scrape_timestamp": "2026-11-23T13:02:55.160757+00:00",
-      "content": "Smaller nations are already dangerously dependent — and US and Chinese dominance of AI will only compound their problems",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Rene Haas affirms ‘long-term commitment’ to Arm after Nvidia approach",
-      "link": "https://www.ft.com/content/6f3e2cbe-9ce4-47e7-be69-a2e765da8f9c",
-      "published_date": "Mon, 23 Nov 2026 12:28:53 GMT",
-      "scrape_timestamp": "2026-11-23T13:02:55.961474+00:00",
-      "content": "UK chip company CEO signs new contract just weeks after being approached as possible candidate to replace Jensen Huang",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Joining the EU won’t save the UK economy by itself",
-      "link": "https://www.ft.com/content/e5a85fb7-d980-4c34-9857-c57eff52c3c7?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 12:31:02 GMT",
-      "scrape_timestamp": "2026-11-23T13:02:57.220194+00:00",
-      "content": "Andy Burnham is good at short-term politics but needs a long-term economic strategy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Mercedes gets edge over Tesla in race for self-driving success in Europe",
       "link": "https://www.ft.com/content/d69b4757-1fd0-40f6-b131-63832fc8e4d0?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 13:40:19 GMT",
@@ -3794,11 +3761,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe’s far right will not revive fascism",
+      "link": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 12:30:23 GMT",
+      "scrape_timestamp": "2026-11-30T13:03:01.345825+00:00",
+      "content": "Vox, the AfD and the RN won’t take the continent back to the 1930s — but they pose other economic and social dangers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s economy surges despite Iran war",
+      "link": "https://www.ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 12:48:58 GMT",
+      "scrape_timestamp": "2026-11-30T13:03:03.861604+00:00",
+      "content": "World’s fastest-growing major economy grew 7.9% year on year in three months to September",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Fed should kill calendar-based forecasting, not forward guidance",
+      "link": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
+      "published_date": "Mon, 30 Nov 2026 12:43:38 GMT",
+      "scrape_timestamp": "2026-11-30T13:03:04.061698+00:00",
+      "content": "Ending the central bank’s seasonal affective disorder",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK commits extra £2.2bn on troubled Ajax programme after damning report",
+      "link": "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 12:42:39 GMT",
+      "scrape_timestamp": "2026-11-30T13:03:04.261791+00:00",
+      "content": "Review identifies failures in quality control, safety oversight and military’s willingness to listen to its own personnel",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "All in all, it’s just Trump patching his wall",
+      "link": "https://www.ft.com/content/ca85eef3-1978-456d-9fb9-489e16216fc0?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 12:31:04 GMT",
+      "scrape_timestamp": "2026-11-30T13:03:04.461884+00:00",
+      "content": "The latest round of US tariffs does not mark a return to all-out trade war",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why is anyone running in Jakarta’s toxic air?",
+      "link": "https://www.ft.com/content/4cbda306-d44b-4954-915f-e1bd10cee145?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 12:14:44 GMT",
+      "scrape_timestamp": "2026-11-30T13:03:04.862069+00:00",
+      "content": "Fires that raged across Indonesia have created an environmental and public health crisis",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T12:03:56.896221+00:00",
+  "last_updated": "2026-11-30T13:03:22.553877+00:00",
   "metadata": {
-    "total_runs": 3417,
+    "total_runs": 3418,
     "sources": [
       "Financial Times"
     ],
