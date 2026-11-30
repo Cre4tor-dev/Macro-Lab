@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Why India isn’t embracing Starlink",
-      "link": "https://www.ft.com/content/56e2a4a7-f604-4e32-afba-32016d5c8cd1",
-      "published_date": "Mon, 23 Nov 2026 15:15:19 GMT",
-      "scrape_timestamp": "2026-11-23T16:02:52.538750+00:00",
-      "content": "Musk’s war of words against Ambani won’t help him win over a government focused on security and sovereignty",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The tragedy — or is it farce? — of Jensen Huang",
       "link": "https://www.ft.com/content/611430d0-9aec-4e5e-95d7-615e86f692ce?syn-25a6b1a6=1",
       "published_date": "Mon, 23 Nov 2026 17:17:50 GMT",
@@ -3816,11 +3805,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
+      "link": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 15:43:34 GMT",
+      "scrape_timestamp": "2026-11-30T16:02:59.039621+00:00",
+      "content": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+      "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 14:53:05 GMT",
+      "scrape_timestamp": "2026-11-30T16:03:01.907883+00:00",
+      "content": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T15:03:18.126443+00:00",
+  "last_updated": "2026-11-30T16:03:20.210238+00:00",
   "metadata": {
-    "total_runs": 3420,
+    "total_runs": 3421,
     "sources": [
       "Financial Times"
     ],
