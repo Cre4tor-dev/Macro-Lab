@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Singapore is no backdoor for US chips, PM says",
-      "link": "https://www.ft.com/content/6ca21b39-ff62-42e0-9695-9220b438f7eb?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 03:46:42 GMT",
-      "scrape_timestamp": "2026-11-24T05:02:42.025921+00:00",
-      "content": "Lawrence Wong vows city-state will not let companies break law by circumventing export controls",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The spies are coming for Big Tech",
       "link": "https://www.ft.com/content/c96c40c5-6b07-4433-b65f-19105e9ccb44?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 05:00:16 GMT",
@@ -3849,11 +3838,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+      "link": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+      "published_date": "Tue, 01 Dec 2026 03:42:20 GMT",
+      "scrape_timestamp": "2026-12-01T04:04:23.900928+00:00",
+      "content": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cyprus president seeks to reinvent island’s economic model",
+      "link": "https://www.ft.com/content/93272157-6501-4536-bb5f-8c1bb47c2ee7?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 03:00:07 GMT",
+      "scrape_timestamp": "2026-12-01T04:04:24.101071+00:00",
+      "content": "The country is attempting to shed its reliance on traditional industries, but high energy costs and geopolitical tensions pose challenges",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Economic revival faces familiar obstacles",
+      "link": "https://www.ft.com/content/5e380d1f-6b2d-4d2e-940f-1a4b995fadd2?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 03:00:07 GMT",
+      "scrape_timestamp": "2026-12-01T04:04:24.301232+00:00",
+      "content": "Strong growth and investment have transformed the country, but infrastructure weaknesses threaten further progress",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T03:04:09.657414+00:00",
+  "last_updated": "2026-12-01T04:04:41.984818+00:00",
   "metadata": {
-    "total_runs": 3432,
+    "total_runs": 3433,
     "sources": [
       "Financial Times"
     ],
