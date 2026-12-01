@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China extends pause in controls on critical mineral exports to US",
-      "link": "https://www.ft.com/content/9104866d-f69e-497d-aeb9-f7e0db59f143?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 10:21:16 GMT",
-      "scrape_timestamp": "2026-11-24T11:02:38.836945+00:00",
-      "content": "Beijing’s dominance of supply chains has given it leverage against Washington",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russian navy licks its wounds as another warship is sunk",
-      "link": "https://www.ft.com/content/ef3cfa29-4613-426c-9b87-dd76664e6859?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 11:00:04 GMT",
-      "scrape_timestamp": "2026-11-24T12:03:43.120247+00:00",
-      "content": "Ukrainian drones have struck Moscow’s warships and freighters in the Black Sea, Baltic and Mediterranean",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Untapping Chartreuse — the world’s most mysterious liqueur",
-      "link": "https://www.ft.com/content/cdc793c5-8735-4c02-bbe8-65e41f1358e4",
-      "published_date": "Tue, 24 Nov 2026 11:00:04 GMT",
-      "scrape_timestamp": "2026-11-24T12:03:45.492990+00:00",
-      "content": "The HTSI drinks expert uncovers the Carthusian distillery’s 400-year-old secrets",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "EU edges towards Made in Europe deal for UK cars",
       "link": "https://www.ft.com/content/b37579ba-a811-436b-bc00-95f5bfbb7fd9?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 12:07:48 GMT",
@@ -3871,11 +3838,88 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ford to end German car production after 100-year history",
+      "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 10:51:38 GMT",
+      "scrape_timestamp": "2026-12-01T11:03:35.777513+00:00",
+      "content": "US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lagarde set to be named World Economic Forum chair",
+      "link": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 10:35:30 GMT",
+      "scrape_timestamp": "2026-12-01T11:03:35.977739+00:00",
+      "content": "European Central Bank president’s appointment ends period of leadership uncertainty at body behind elite conference",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Eurozone inflation eases to 3.7% in November",
+      "link": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 10:43:20 GMT",
+      "scrape_timestamp": "2026-12-01T11:03:36.177954+00:00",
+      "content": "Consumer price growth remains far above the ECB’s 2% target",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jewish settlers attack West Bank churches",
+      "link": "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 10:49:45 GMT",
+      "scrape_timestamp": "2026-12-01T11:03:37.509041+00:00",
+      "content": "Arson attacks follow dramatic surge in settler violence under Benjamin Netanyahu’s far-right government",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
+      "link": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 10:43:49 GMT",
+      "scrape_timestamp": "2026-12-01T11:03:37.709204+00:00",
+      "content": "French industry minister says ‘Made in Europe makes no sense if it’s Made in the World’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Healey’s letter to households is symptom of larger malaise",
+      "link": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 09:30:10 GMT",
+      "scrape_timestamp": "2026-12-01T11:03:38.509946+00:00",
+      "content": "Focus on cost of living leads government to prioritise short-term measures at expense of longer-term reform",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Thames Water creditors offer government ‘golden share’ in rescue plan",
+      "link": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 07:55:51 GMT",
+      "scrape_timestamp": "2026-12-01T11:03:38.910304+00:00",
+      "content": "Embattled utility’s creditors include hedge funds Elliott Management and Silver Point Capital",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T10:04:17.350832+00:00",
+  "last_updated": "2026-12-01T11:03:57.721053+00:00",
   "metadata": {
-    "total_runs": 3439,
+    "total_runs": 3440,
     "sources": [
       "Financial Times"
     ],
