@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "EU edges towards Made in Europe deal for UK cars",
-      "link": "https://www.ft.com/content/b37579ba-a811-436b-bc00-95f5bfbb7fd9?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 12:07:48 GMT",
-      "scrape_timestamp": "2026-11-24T13:02:54.760302+00:00",
-      "content": "Inclusion in bloc’s subsidy scheme would be a significant diplomatic win for PM Andy Burnham",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Jensen Huang’s return should not stop tighter US chip controls",
-      "link": "https://www.ft.com/content/55a32e72-2cee-4a7f-874f-0936e2581a8a",
-      "published_date": "Tue, 24 Nov 2026 12:54:15 GMT",
-      "scrape_timestamp": "2026-11-24T14:03:00.111542+00:00",
-      "content": "Nvidia was wrong to think Chinese competitors would remain inside the company’s ecosystem",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "CrowdStrike bucks Silicon Valley’s infallible-founder trend",
-      "link": "https://www.ft.com/content/fda29491-ca21-4172-9889-52ffc6d4a25d?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 12:49:55 GMT",
-      "scrape_timestamp": "2026-11-24T14:03:02.745121+00:00",
-      "content": "The cyber security company’s share fall after its merger with peer Zscaler shows the limits of investor patience with charismatic leaders",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Dealing with an energy market both tight and loose",
-      "link": "https://www.ft.com/content/789a1d95-53fa-460a-9c91-ed16a3b8473a?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 12:30:04 GMT",
-      "scrape_timestamp": "2026-11-24T14:03:02.945473+00:00",
-      "content": "Inflationary pressures remain in diesel and jet fuel prices despite a glut of gasoline",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "MI5 warns UK companies supplying Ukraine military about Russian sabotage risk",
       "link": "https://www.ft.com/content/d9f17145-cdc0-424a-bace-7147a971d0ab?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 14:30:21 GMT",
@@ -3937,11 +3893,99 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump and Huang can’t save each other",
+      "link": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 12:38:55 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:42.315372+00:00",
+      "content": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "ECB warns Giorgia Meloni’s government over bank tax plans",
+      "link": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 12:36:08 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:44.608880+00:00",
+      "content": "Prime minister’s ruling coalition wants to increase the corporation tax rate for financial institutions in its final budget before next year’s general election",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The real challenge for Hernández de Cos at ECB",
+      "link": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 12:30:02 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:45.009215+00:00",
+      "content": "Eurozone’s new central bank president has opportunity to transform euro",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The ghosts that haunted postwar Japan",
+      "link": "https://www.ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
+      "published_date": "Tue, 01 Dec 2026 12:30:02 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:45.209384+00:00",
+      "content": "Two New York exhibitions trace how the country’s photographers confronted defeat and military occupation in the aftermath of the second world war",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Dip in inflation unlikely to deter ECB’s December rate rise",
+      "link": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+      "published_date": "Tue, 01 Dec 2026 12:22:40 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:45.609651+00:00",
+      "content": "Falling energy prices contributed heavily to 0.6% month-on-month decline in overall HICP",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Indonesian sovereign wealth fund’s investment boss steps down suddenly",
+      "link": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 12:07:43 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:45.809790+00:00",
+      "content": "Move adds to uncertainty over a fund that has quickly become a fixture of the largest economy in south-east Asia",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "In charts: Vox’s rise across Spain",
+      "link": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 12:00:50 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:46.009937+00:00",
+      "content": "The far-right party’s anti-immigration message won support across nearly 90% of Spanish municipalities",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Colombia’s oil and gas revival faces stiff competition",
+      "link": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 12:00:02 GMT",
+      "scrape_timestamp": "2026-12-01T13:04:46.210116+00:00",
+      "content": "Attracting companies may prove difficult in a region where Venezuela, Guyana and Brazil are increasing production",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T12:05:00.176766+00:00",
+  "last_updated": "2026-12-01T13:05:01.667613+00:00",
   "metadata": {
-    "total_runs": 3441,
+    "total_runs": 3442,
     "sources": [
       "Financial Times"
     ],
