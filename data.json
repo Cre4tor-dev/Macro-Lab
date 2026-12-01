@@ -13,44 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "Democrats widen graft investigation into Donald Trump Jr-linked groups",
-      "link": "https://www.ft.com/content/90858eba-0c00-4e10-bcca-31ae34bd835d?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 09:45:03 GMT",
-      "scrape_timestamp": "2026-11-24T11:02:39.237441+00:00",
-      "content": "Senior lawmaker demands information from companies backed by 1789 Capital, where the president’s eldest son is a partner",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Labour’s plans to take back control hit an old snag",
-      "link": "https://www.ft.com/content/5d42ba2d-88c2-494c-b794-8c883b735466?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 09:30:07 GMT",
-      "scrape_timestamp": "2026-11-24T11:02:39.437664+00:00",
-      "content": "A familiar tension over where power lies and who takes the blame emerges from Louise Haigh’s speech on reshaping the state",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Russian navy licks its wounds as another warship is sunk",
       "link": "https://www.ft.com/content/ef3cfa29-4613-426c-9b87-dd76664e6859?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 11:00:04 GMT",
       "scrape_timestamp": "2026-11-24T12:03:43.120247+00:00",
       "content": "Ukrainian drones have struck Moscow’s warships and freighters in the Black Sea, Baltic and Mediterranean",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Roche says breast cancer pill could be best-selling drug ever",
-      "link": "https://www.ft.com/content/6c2b8be7-2c74-4920-a4fa-5c90e164eae9?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 09:51:03 GMT",
-      "scrape_timestamp": "2026-11-24T12:03:43.920621+00:00",
-      "content": "Swiss group hails ‘new era of breast cancer treatment’ with newly approved medicine",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3906,9 +3873,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T09:04:27.976132+00:00",
+  "last_updated": "2026-12-01T10:04:17.350832+00:00",
   "metadata": {
-    "total_runs": 3438,
+    "total_runs": 3439,
     "sources": [
       "Financial Times"
     ],
