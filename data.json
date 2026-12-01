@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FirstFT: Huawei convicted of fraud and stealing trade secrets in US trial",
-      "link": "https://www.ft.com/content/6f89d7f9-563e-4c80-b071-e1bfeecbba7b?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 21:55:32 GMT",
-      "scrape_timestamp": "2026-11-24T23:02:30.172679+00:00",
-      "content": "Also in today’s newsletter: Nvidia’s Jensen Huang strikes a defiant tone and Trump readies a raft of new tariffs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Shein to pay $100mn to resolve US  allegations it deceived customers",
       "link": "https://www.ft.com/content/0128d44e-8ca1-49b8-868b-b8fe0e4824c6?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 23:48:33 GMT",
@@ -4093,9 +4082,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T21:03:59.562155+00:00",
+  "last_updated": "2026-12-01T22:04:18.608348+00:00",
   "metadata": {
-    "total_runs": 3450,
+    "total_runs": 3451,
     "sources": [
       "Financial Times"
     ],
