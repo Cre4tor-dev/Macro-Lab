@@ -3893,11 +3893,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Inside Rio Tinto’s big bet on lithium",
+      "link": "https://www.ft.com/content/ae41d056-add8-45ac-a164-3a07e828d7eb?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-01T09:04:07.953779+00:00",
+      "content": "Miner says low-cost direct extraction techniques will insulate it from volatile lithium market dominated by China",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T08:04:41.142180+00:00",
+  "last_updated": "2026-12-01T09:04:27.976132+00:00",
   "metadata": {
-    "total_runs": 3437,
+    "total_runs": 3438,
     "sources": [
       "Financial Times"
     ],
