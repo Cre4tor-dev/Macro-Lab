@@ -3838,11 +3838,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 02:05:39 GMT",
+      "scrape_timestamp": "2026-12-01T03:03:49.373783+00:00",
+      "content": "AI start-up’s announcement sparks security concerns from global cryptographers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T02:05:06.095493+00:00",
+  "last_updated": "2026-12-01T03:04:09.657414+00:00",
   "metadata": {
-    "total_runs": 3431,
+    "total_runs": 3432,
     "sources": [
       "Financial Times"
     ],
