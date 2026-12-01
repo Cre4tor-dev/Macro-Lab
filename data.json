@@ -4080,11 +4080,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The ‘intelligence explosion’ must be contained",
+      "link": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 18:04:16 GMT",
+      "scrape_timestamp": "2026-12-01T23:03:16.732867+00:00",
+      "content": "The prospect of recursive-self improvement raises new concerns over AI",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US baseball faces shutdown as team owners push for player salary cap",
+      "link": "https://www.ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 22:48:51 GMT",
+      "scrape_timestamp": "2026-12-01T23:03:18.334307+00:00",
+      "content": "Battle over the economics of Major League Baseball threatens to derail next year’s season despite commercial resurgence",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hizbollah supporters block Beirut’s streets in protest over cabinet ruling",
+      "link": "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 22:06:31 GMT",
+      "scrape_timestamp": "2026-12-01T23:03:19.050321+00:00",
+      "content": "Lebanese government refers case over truck containing explosives to special court amid attempts to disarm militant group",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Jensen Huang says he did not give sensitive information to alleged Chinese spy",
+      "link": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 21:53:04 GMT",
+      "scrape_timestamp": "2026-12-01T23:03:19.450658+00:00",
+      "content": "Also in today’s newsletter: Kim Jong Un visits China and Narendra Modi wins vote to expand India’s parliament",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T22:04:18.608348+00:00",
+  "last_updated": "2026-12-01T23:03:38.667921+00:00",
   "metadata": {
-    "total_runs": 3451,
+    "total_runs": 3452,
     "sources": [
       "Financial Times"
     ],
