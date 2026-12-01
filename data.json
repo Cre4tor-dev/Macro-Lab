@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Top Fed official probed over whether she breached ‘blackout period’",
-      "link": "https://www.ft.com/content/2c1fcdc0-eb16-4cee-9041-736527c2ae83?syn-25a6b1a6=1",
-      "published_date": "Mon, 23 Nov 2026 23:18:55 GMT",
-      "scrape_timestamp": "2026-11-24T00:07:04.101817+00:00",
-      "content": "Michelle Bowman spoke at an invitation-only Bank of America dinner just hours after a central bank meeting",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Asian tech stocks surge in wake of Jensen Huang’s return",
       "link": "https://www.ft.com/content/c0cb932a-076e-4471-8009-91749fde5f47?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 00:30:51 GMT",
@@ -3860,11 +3849,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+      "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
+      "published_date": "Mon, 30 Nov 2026 23:19:00 GMT",
+      "scrape_timestamp": "2026-12-01T00:08:19.311335+00:00",
+      "content": "Trump Media & Technology Group sells cryptocurrency assets and takes on new obligations to repay sum",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-11-30T23:03:14.831435+00:00",
+  "last_updated": "2026-12-01T00:08:39.023540+00:00",
   "metadata": {
-    "total_runs": 3428,
+    "total_runs": 3429,
     "sources": [
       "Financial Times"
     ],
