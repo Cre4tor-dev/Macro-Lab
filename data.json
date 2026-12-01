@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "BioNTech founders to raise $1bn for cancer start-up",
-      "link": "https://www.ft.com/content/00eace12-390a-492d-ae91-639ae0ac93f5?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 15:31:46 GMT",
-      "scrape_timestamp": "2026-11-24T16:03:17.276385+00:00",
-      "content": "Plural leads funding round for oncology company to be helmed by Uğur Şahin and Özlem Türeci",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Houthi attack on Saudi sovereign wealth fund HQ injures 11",
-      "link": "https://www.ft.com/content/ecdf59b6-c78b-4703-bc26-8d085d7b9d24?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 15:59:43 GMT",
-      "scrape_timestamp": "2026-11-24T16:03:19.163407+00:00",
-      "content": "Strike on Riyadh’s PIF Tower came as kingdom unveiled first budget since conflict restarted",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Shanghai’s powerful Communist Party boss toppled as Xi  escalates purge",
-      "link": "https://www.ft.com/content/02240d42-ccd8-4b4d-b0e3-49a04c950eea?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 15:55:20 GMT",
-      "scrape_timestamp": "2026-11-24T16:03:19.363627+00:00",
-      "content": "Chen Jining under investigation over suspected ‘severe violations of discipline and laws’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Iraqi government to take control of Kurdish-held oilfields",
-      "link": "https://www.ft.com/content/5b03bc34-79a5-4c90-8b92-17b27b19098e?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 15:47:33 GMT",
-      "scrape_timestamp": "2026-11-24T16:03:19.563838+00:00",
-      "content": "Move comes as PM works to assert power over the semi-autonomous Kurdish region and Iran-backed Shia militant groups",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump readies raft of new tariffs on major economies",
       "link": "https://www.ft.com/content/335b593d-1478-4550-ab0a-71fec6280eb0?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 16:30:35 GMT",
@@ -4069,11 +4025,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The three key questions facing Jensen Huang on Capitol Hill",
+      "link": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 15:39:27 GMT",
+      "scrape_timestamp": "2026-12-01T16:03:42.510419+00:00",
+      "content": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Tories must remember that London doesn’t always lean Labour",
+      "link": "https://www.ft.com/content/6bc44e04-7418-48b3-9a69-8bbf65facb57",
+      "published_date": "Tue, 01 Dec 2026 15:40:12 GMT",
+      "scrape_timestamp": "2026-12-01T16:03:45.043724+00:00",
+      "content": "Boris Johnson’s success as the capital’s mayor holds valuable lessons for James Cleverly",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK summons Chinese ambassador over guards’ apparent use of stun guns",
+      "link": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 15:09:09 GMT",
+      "scrape_timestamp": "2026-12-01T16:03:45.444146+00:00",
+      "content": "Police forced to drop investigation into security officers seeming to brandish illegal weapons",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Andy has gripped this now’: how Burnham learnt to start worrying about AI",
+      "link": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 15:05:44 GMT",
+      "scrape_timestamp": "2026-12-01T16:03:45.644341+00:00",
+      "content": "Prime minister’s latest moves in effect acknowledge the flaws in his government’s initial approach to the technology",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "First Citizens Bank strikes it lucky in the post-Thanksgiving bargain hunt",
+      "link": "https://www.ft.com/content/aea3fc74-0e1c-4219-a29c-07ed79a07072?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 15:03:04 GMT",
+      "scrape_timestamp": "2026-12-01T16:03:45.844547+00:00",
+      "content": "Rescuing troubled banks has been a good bet for the US lender, whose shares have almost tripled in five years",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T15:04:20.395889+00:00",
+  "last_updated": "2026-12-01T16:04:03.377855+00:00",
   "metadata": {
-    "total_runs": 3444,
+    "total_runs": 3445,
     "sources": [
       "Financial Times"
     ],
