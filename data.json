@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The expanding boundaries of the Ukraine war",
-      "link": "https://www.ft.com/content/bdc970b8-e99d-4668-8e64-dcefdc80bcd6?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 18:38:23 GMT",
-      "scrape_timestamp": "2026-11-24T19:02:29.095637+00:00",
-      "content": "Kyiv has a right to strike Russian targets but needs to choose them with care",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Huang says he still doesn’t believe in Nvidia succession planning",
       "link": "https://www.ft.com/content/cd1831d0-c3f1-4705-b8e2-badfb5e39764?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 19:37:01 GMT",
@@ -4102,11 +4091,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US borrowing costs rise to highest level in two weeks",
+      "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 18:41:37 GMT",
+      "scrape_timestamp": "2026-12-01T19:03:33.933345+00:00",
+      "content": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T18:04:43.425405+00:00",
+  "last_updated": "2026-12-01T19:03:53.164732+00:00",
   "metadata": {
-    "total_runs": 3447,
+    "total_runs": 3448,
     "sources": [
       "Financial Times"
     ],
