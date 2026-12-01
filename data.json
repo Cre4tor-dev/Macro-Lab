@@ -35,17 +35,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "How Trump helped orchestrate Huang’s return to Nvidia",
-      "link": "https://www.ft.com/content/98ec6911-bb0c-42c1-8c5e-5eebf40dc918?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 14:00:02 GMT",
-      "scrape_timestamp": "2026-11-24T15:02:54.567518+00:00",
-      "content": "Also in today’s newsletter, Democrats widen probe into Trump Jr-linked companies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "BioNTech founders to raise $1bn for cancer start-up",
       "link": "https://www.ft.com/content/00eace12-390a-492d-ae91-639ae0ac93f5?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 15:31:46 GMT",
@@ -3981,11 +3970,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jensen Huang says he did not give sensitive information to suspected Chinese spy",
+      "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 13:45:38 GMT",
+      "scrape_timestamp": "2026-12-01T14:04:03.592418+00:00",
+      "content": "Nvidia CEO to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T13:05:01.667613+00:00",
+  "last_updated": "2026-12-01T14:04:23.632367+00:00",
   "metadata": {
-    "total_runs": 3442,
+    "total_runs": 3443,
     "sources": [
       "Financial Times"
     ],
