@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Sanofi strikes $41bn deal to buy US biotech Insmed",
-      "link": "https://www.ft.com/content/94e3ca43-cf90-4566-90df-86dd6a1554b2?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 07:43:49 GMT",
-      "scrape_timestamp": "2026-11-24T08:03:33.092680+00:00",
-      "content": "French drugmaker looking for ready-made additions to commercial drug stable as it approaches patent cliff",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China extends pause in controls on critical mineral exports to US",
       "link": "https://www.ft.com/content/9104866d-f69e-497d-aeb9-f7e0db59f143?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 10:21:16 GMT",
@@ -3849,11 +3838,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The mysterious downfall of Shanghai’s party boss",
+      "link": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 07:08:47 GMT",
+      "scrape_timestamp": "2026-12-01T08:04:20.860083+00:00",
+      "content": "Chen Jining was a model technocrat on track for the highest echelons of China’s leadership",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK house prices fall for third consecutive month, Nationwide says",
+      "link": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 07:54:05 GMT",
+      "scrape_timestamp": "2026-12-01T08:04:22.953563+00:00",
+      "content": "Mortgage lender’s figures are latest sign of housing market slowdown",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kevin Warsh and the ghost of Christmas past",
+      "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 06:30:08 GMT",
+      "scrape_timestamp": "2026-12-01T08:04:23.353929+00:00",
+      "content": "2018 redux?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Von der Leyen enters the fray in bid to strike year-end EU budget deal",
+      "link": "https://www.ft.com/content/475794c9-b5db-4b45-994a-93624d2d7c20?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 06:00:08 GMT",
+      "scrape_timestamp": "2026-12-01T08:04:23.554109+00:00",
+      "content": "Also in this newsletter: Brussels set to delay US fish import controls again",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wealth distribution trends are annoyingly messy",
+      "link": "https://www.ft.com/content/9d29ebc7-a545-4b7a-8720-fd628847d4bd",
+      "published_date": "Tue, 01 Dec 2026 06:00:08 GMT",
+      "scrape_timestamp": "2026-12-01T08:04:23.754287+00:00",
+      "content": "K popped?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T07:10:30.237135+00:00",
+  "last_updated": "2026-12-01T08:04:41.142180+00:00",
   "metadata": {
-    "total_runs": 3436,
+    "total_runs": 3437,
     "sources": [
       "Financial Times"
     ],
