@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "OpenAI engineer possessed dozens of meeting recordings, say US prosecutors",
-      "link": "https://www.ft.com/content/f860152a-6bd6-43f7-8ba1-4a6ae94d6565?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 01:31:42 GMT",
-      "scrape_timestamp": "2026-11-24T02:03:32.619959+00:00",
-      "content": "Saudi national is also alleged to have photographed confidential documents",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Modi rebukes India Inc",
-      "link": "https://www.ft.com/content/eefd9be8-828e-4a75-a661-b2a4893062e7?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 01:30:02 GMT",
-      "scrape_timestamp": "2026-11-24T02:03:33.553014+00:00",
-      "content": "Also, Sebi proposes concessions for foreign portfolio investors",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Singapore is no backdoor for US chips, PM says",
       "link": "https://www.ft.com/content/6ca21b39-ff62-42e0-9695-9220b438f7eb?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 03:46:42 GMT",
@@ -3838,11 +3816,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
+      "link": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 01:19:41 GMT",
+      "scrape_timestamp": "2026-12-01T02:04:46.430161+00:00",
+      "content": "Managing partner David Gross says technology has helped expand potential buyout targets for private equity firms",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Modi’s government pushes for a bigger parliament",
+      "link": "https://www.ft.com/content/f6a3a5f3-ebcb-41af-88c3-736fa716db2b?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 01:30:06 GMT",
+      "scrape_timestamp": "2026-12-01T02:04:48.740826+00:00",
+      "content": "Also, more trouble for Meta",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T01:17:14.998016+00:00",
+  "last_updated": "2026-12-01T02:05:06.095493+00:00",
   "metadata": {
-    "total_runs": 3430,
+    "total_runs": 3431,
     "sources": [
       "Financial Times"
     ],
