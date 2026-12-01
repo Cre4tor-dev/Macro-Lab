@@ -13,39 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "COP31’s fossil fuels fight and the limits of carbon capture",
-      "link": "https://www.ft.com/content/76791e9d-c24a-4a81-89a5-70bd757aa583?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 12:00:05 GMT",
-      "scrape_timestamp": "2026-11-24T13:02:55.921929+00:00",
-      "content": "Also in today’s newsletter, China’s dream of hydrogen-powered transport falters",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Bank of Japan to continue rate normalisation in 2027",
-      "link": "https://www.ft.com/content/94863aab-4c10-4e93-b3d8-63a764efa409",
-      "published_date": "Tue, 24 Nov 2026 12:00:05 GMT",
-      "scrape_timestamp": "2026-11-24T13:02:56.122143+00:00",
-      "content": "Read the BoJ’s November forecast from the FT’s Monetary Policy Radar team",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Iran flogs singer who performed without hijab",
-      "link": "https://www.ft.com/content/d4902274-2e3d-447a-83b8-312cf7306d56?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 11:59:09 GMT",
-      "scrape_timestamp": "2026-11-24T13:02:56.322332+00:00",
-      "content": "Sentence of 74 lashes carried out on female performer Parastoo Ahmadi and male members of her band",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Jensen Huang’s return should not stop tighter US chip controls",
       "link": "https://www.ft.com/content/55a32e72-2cee-4a7f-874f-0936e2581a8a",
       "published_date": "Tue, 24 Nov 2026 12:54:15 GMT",
@@ -3915,11 +3882,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Prada Group changes its name to 1913",
+      "link": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 11:07:35 GMT",
+      "scrape_timestamp": "2026-12-01T12:04:41.150119+00:00",
+      "content": "New corporate name refers to  year the Italian luxury brand was founded",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US population set to fall after Trump’s immigration crackdown",
+      "link": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 11:00:01 GMT",
+      "scrape_timestamp": "2026-12-01T12:04:41.350333+00:00",
+      "content": "The number of people in the country has declined only once before since census records began in 1790",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s big healthcare cuts begin to bite",
+      "link": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
+      "published_date": "Tue, 01 Dec 2026 11:00:01 GMT",
+      "scrape_timestamp": "2026-12-01T12:04:41.550539+00:00",
+      "content": "Democrats say reversing Medicaid reforms will be a top priority after midterm elections rout",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
+      "link": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 11:49:02 GMT",
+      "scrape_timestamp": "2026-12-01T12:04:42.222396+00:00",
+      "content": "Float draws millions of ordinary Nigerians after advertising blitz",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why was 2016 the best year for restaurants?",
+      "link": "https://www.ft.com/content/e77c8795-d9da-4941-bf60-cea7ffdf39f8",
+      "published_date": "Tue, 01 Dec 2026 11:00:01 GMT",
+      "scrape_timestamp": "2026-12-01T12:04:42.622839+00:00",
+      "content": "Revisiting the greatest hits of the past decade’s dining boom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T11:03:57.721053+00:00",
+  "last_updated": "2026-12-01T12:05:00.176766+00:00",
   "metadata": {
-    "total_runs": 3440,
+    "total_runs": 3441,
     "sources": [
       "Financial Times"
     ],
