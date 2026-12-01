@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The Jensen put",
-      "link": "https://www.ft.com/content/74408261-9cb4-41ae-8d4f-3a1a9ce72930?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 06:30:04 GMT",
-      "scrape_timestamp": "2026-11-24T07:02:54.186471+00:00",
-      "content": "Plus, Capex or die trying",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Sanofi strikes $41bn deal to buy US biotech Insmed",
       "link": "https://www.ft.com/content/94e3ca43-cf90-4566-90df-86dd6a1554b2?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 07:43:49 GMT",
@@ -3862,9 +3851,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T06:06:43.554213+00:00",
+  "last_updated": "2026-12-01T07:10:30.237135+00:00",
   "metadata": {
-    "total_runs": 3435,
+    "total_runs": 3436,
     "sources": [
       "Financial Times"
     ],
