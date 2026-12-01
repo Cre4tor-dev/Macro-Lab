@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "MI5 warns UK companies supplying Ukraine military about Russian sabotage risk",
-      "link": "https://www.ft.com/content/d9f17145-cdc0-424a-bace-7147a971d0ab?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 14:30:21 GMT",
-      "scrape_timestamp": "2026-11-24T15:02:52.605238+00:00",
-      "content": "Acts could include arson attacks carried out by proxy agents, say security chiefs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Banks regain some ground in the private credit tug of war",
-      "link": "https://www.ft.com/content/bf403337-6e87-4aba-a306-17d63fbf1a81?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 14:46:28 GMT",
-      "scrape_timestamp": "2026-11-24T15:02:53.966973+00:00",
-      "content": "For borrowers, the coexistence of bank and non-bank lenders is creating a window of opporunity",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Yes, pay disclosure rules need a rethink. But the SEC is not helping investors",
-      "link": "https://www.ft.com/content/3740b4ad-0ab2-47cb-8369-a0a3562e370a?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 14:12:02 GMT",
-      "scrape_timestamp": "2026-11-24T15:02:54.367339+00:00",
-      "content": "The slimmed-down proposal will please corporate executives, but what about shareholders?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "BioNTech founders to raise $1bn for cancer start-up",
       "link": "https://www.ft.com/content/00eace12-390a-492d-ae91-639ae0ac93f5?syn-25a6b1a6=1",
       "published_date": "Tue, 24 Nov 2026 15:31:46 GMT",
@@ -3981,11 +3948,132 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "French far left strikes deal with Greens",
+      "link": "https://www.ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 14:41:08 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:02.753120+00:00",
+      "content": "Agreement is a sign of growing momentum behind Jean-Luc Mélenchon’s La France Insoumise as his far-right rival leads polls for 2027 election",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Spain’s next PM vows to leave behind ‘dark years’ of Sánchez",
+      "link": "https://www.ft.com/content/6a749eb1-3abe-4aeb-91ea-098fa0120eae?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 14:40:49 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:02.953317+00:00",
+      "content": "Alberto Núñez Feijóo pledges to curb immigration as he prepares to take power with the support of the far right",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Eisenkot moves closer to forming government after coalition deals",
+      "link": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 14:33:17 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:03.153501+00:00",
+      "content": "Yashar party leader aims to ‘move quickly to present a government to Knesset for its approval’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ex-wife of Russian oligarch ‘came to claim’, says lawyer in Britain’s biggest divorce battle",
+      "link": "https://www.ft.com/content/1a9133b5-39e4-44fc-a45a-6c6992003e66?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 14:30:24 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:03.353685+00:00",
+      "content": "Natalia Potanina is demanding a £2.2bn share of her former husband’s assets with a  £600mn fallback if rejected by the judge",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UN finds evidence of Israeli war crimes in Lebanon",
+      "link": "https://www.ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 14:17:29 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:03.553863+00:00",
+      "content": "Israel dismisses results of inquiry that finds lethal drone strikes deliberately targeted Red Cross paramedics and ambulances",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Modi wins vote to expand India’s parliament as opposition cries foul",
+      "link": "https://www.ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 14:15:55 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:03.754034+00:00",
+      "content": "Contentious plan to redraw constituency boundaries sparks fears of gerrymandering",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Huang to be grilled by Congress over affair with suspected spy",
+      "link": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 14:00:02 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:03.954203+00:00",
+      "content": "Also in today’s newsletter, is America’s fracking boom over?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russian attack hits UK ambassador’s residence in Kyiv",
+      "link": "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 13:52:45 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:04.154378+00:00",
+      "content": "Andy Burnham condemns ‘reckless’ attack and says it shows ‘complete disregard for peace’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The very thin promise of Heal",
+      "link": "https://www.ft.com/content/c06c7c5f-884e-45db-a723-be63adacee34?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 13:23:13 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:04.354563+00:00",
+      "content": "You’d need a hard heart to be unmoved by the Princess of Wales’s cancer film. But was it really a documentary — or a faultless performance?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tories pause candidate selection after Badenoch’s allies lose out",
+      "link": "https://www.ft.com/content/b1f7ccc4-745a-497a-95c9-3481d7b9cdae?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 13:18:27 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:04.554746+00:00",
+      "content": "Former cabinet minister Simon Clarke and economist Rupert Harrison both recently failed to be chosen to contest target seats",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "North Korea’s Kim Jong Un holds talks with Xi Jinping in China",
+      "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 12:30:44 GMT",
+      "scrape_timestamp": "2026-12-01T15:04:05.355517+00:00",
+      "content": "Analysts say dictator’s first state visit to giant neighbour aims to deepen countries’ economic and geopolitical partnership",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T14:04:23.632367+00:00",
+  "last_updated": "2026-12-01T15:04:20.395889+00:00",
   "metadata": {
-    "total_runs": 3443,
+    "total_runs": 3444,
     "sources": [
       "Financial Times"
     ],
