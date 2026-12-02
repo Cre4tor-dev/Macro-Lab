@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "India as AI play",
-      "link": "https://www.ft.com/content/f3e59769-6b74-4dfc-913a-985286847ff0?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 06:30:02 GMT",
-      "scrape_timestamp": "2026-11-25T08:03:34.810322+00:00",
-      "content": "The downsides are overstated, the upside overlooked",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "North Korea closes Swiss diplomatic office in row over children’s camp",
       "link": "https://www.ft.com/content/5b320dc9-ff58-4036-9f84-b4cb66cf9556",
       "published_date": "Wed, 25 Nov 2026 08:27:12 GMT",
@@ -4146,11 +4135,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How tight are US financial conditions, actually?",
+      "link": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 06:30:01 GMT",
+      "scrape_timestamp": "2026-12-02T07:08:57.800705+00:00",
+      "content": "The Federal Reserve can’t outsource monetary policy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nato looks to bolster its deterrence as Russia escalates attacks on Europe",
+      "link": "https://www.ft.com/content/fb3f3669-50b9-4974-9987-13cd34cb9053?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 06:00:01 GMT",
+      "scrape_timestamp": "2026-12-02T07:08:58.000912+00:00",
+      "content": "Also in this newsletter: Brussels set to overhaul energy security plans",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China hits back at US over business ‘risk’ warning",
+      "link": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:57:52 GMT",
+      "scrape_timestamp": "2026-12-02T07:08:58.201112+00:00",
+      "content": "Tensions have been building between the superpowers over access to rare earths and export controls",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T06:06:32.968874+00:00",
+  "last_updated": "2026-12-02T07:09:15.228446+00:00",
   "metadata": {
-    "total_runs": 3459,
+    "total_runs": 3460,
     "sources": [
       "Financial Times"
     ],
