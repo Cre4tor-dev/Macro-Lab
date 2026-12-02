@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Asian markets lose ground as AI fears return",
-      "link": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 01:41:03 GMT",
-      "scrape_timestamp": "2026-11-25T02:03:48.565564+00:00",
-      "content": "Tech stocks in Tokyo and Seoul suffer after Wall Street’s Jensen Huang bounce fades",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Will the Nvidia fallout kill off Asia’s data centre boom?",
-      "link": "https://www.ft.com/content/e5df32d1-1801-4d81-b2f5-b83e93377c1c?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 02:04:15 GMT",
-      "scrape_timestamp": "2026-11-25T03:03:05.573660+00:00",
-      "content": "Projects that touted chip access to Chinese customers face tighter US scrutiny",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China launches first space mission with foreign astronaut",
       "link": "https://www.ft.com/content/a1d7d4bd-ecd0-4726-8f62-de75ce2b034c?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 03:28:02 GMT",
@@ -4135,11 +4113,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FT series: Berkshire after Buffett",
+      "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 01:16:14 GMT",
+      "scrape_timestamp": "2026-12-02T02:05:42.399799+00:00",
+      "content": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sometimes 8% growth is better than 10%",
+      "link": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "scrape_timestamp": "2026-12-02T02:05:42.800177+00:00",
+      "content": "Vietnam is developing fast, but the quality of growth matters, not just the quantity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Asian stocks pick up as AI demand resumes",
+      "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+      "published_date": "Wed, 02 Dec 2026 01:18:39 GMT",
+      "scrape_timestamp": "2026-12-02T02:05:43.601016+00:00",
+      "content": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T01:14:31.172724+00:00",
+  "last_updated": "2026-12-02T02:06:03.934532+00:00",
   "metadata": {
-    "total_runs": 3454,
+    "total_runs": 3455,
     "sources": [
       "Financial Times"
     ],
