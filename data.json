@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Turkish leader Erdoğan’s biggest rival barred from running for president",
-      "link": "https://www.ft.com/content/88740333-b683-4f86-8dd2-65bf9d231ff9?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 13:47:22 GMT",
-      "scrape_timestamp": "2026-11-25T14:03:04.286767+00:00",
-      "content": "Invalidation of opposition leader Ekrem İmamoğlu’s university degree comes as $20bn Fonzi scandal ensnares more senior government officials",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Spanish defence giant Indra joins Europe’s push for ‘sovereign AI’",
       "link": "https://www.ft.com/content/05d6c6b6-80ce-4331-9bed-5835991fba2e?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 14:22:29 GMT",
@@ -4179,11 +4168,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How did Warren Buffett stack up against the world’s mightiest hedge funds?",
+      "link": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+      "published_date": "Wed, 02 Dec 2026 13:00:32 GMT",
+      "scrape_timestamp": "2026-12-02T14:03:59.729101+00:00",
+      "content": "RIP the Oracle of Omaha",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK Supreme Court overturns Apple’s $500mn patent bill",
+      "link": "https://www.ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 13:24:02 GMT",
+      "scrape_timestamp": "2026-12-02T14:04:01.878129+00:00",
+      "content": "Judgment is latest twist in bitter dispute over standards that underpin key mobile technologies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Healey’s defence plan is too reliant on other people’s war chests",
+      "link": "https://www.ft.com/content/39f74159-f6e3-499c-a2cf-f470f5ca7a1b?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 13:18:14 GMT",
+      "scrape_timestamp": "2026-12-02T14:04:02.078269+00:00",
+      "content": "Constraints over long-term procurement pose a big pitfall for the UK’s spending strategy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
+      "link": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 13:00:08 GMT",
+      "scrape_timestamp": "2026-12-02T14:04:02.678700+00:00",
+      "content": "US firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What remains of Trumpism?",
+      "link": "https://www.ft.com/content/598869c4-7be9-42b0-aee5-51fe05a0c1ee?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 12:52:46 GMT",
+      "scrape_timestamp": "2026-12-02T14:04:02.878837+00:00",
+      "content": "Not opposition to wars of choice, not economic populism and now not China hawkishness either",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T13:04:25.952689+00:00",
+  "last_updated": "2026-12-02T14:04:20.921224+00:00",
   "metadata": {
-    "total_runs": 3466,
+    "total_runs": 3467,
     "sources": [
       "Financial Times"
     ],
