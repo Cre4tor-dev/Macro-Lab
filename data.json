@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China launches first space mission with foreign astronaut",
-      "link": "https://www.ft.com/content/a1d7d4bd-ecd0-4726-8f62-de75ce2b034c?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 03:28:02 GMT",
-      "scrape_timestamp": "2026-11-25T04:03:14.459480+00:00",
-      "content": "Pakistani fighter pilot heads for week on Chinese space station in projection of Beijing’s outreach to Islamabad",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump shelves plans for business deals with Russia",
       "link": "https://www.ft.com/content/36e342f2-17d4-48a7-80f6-2456dfdd6f91?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 05:00:12 GMT",
@@ -4168,11 +4157,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Buffett called Japan’s rally and BYD’s rise",
+      "link": "https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 03:18:55 GMT",
+      "scrape_timestamp": "2026-12-02T04:04:04.429834+00:00",
+      "content": "Early investments in Japanese trading houses and Chinese carmaker paid off handily",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T03:04:30.787464+00:00",
+  "last_updated": "2026-12-02T04:04:25.576324+00:00",
   "metadata": {
-    "total_runs": 3456,
+    "total_runs": 3457,
     "sources": [
       "Financial Times"
     ],
