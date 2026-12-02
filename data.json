@@ -13,28 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Timms review takes aim at state’s weaponised incompetence",
-      "link": "https://www.ft.com/content/e3b9cc16-25b1-46a0-b64b-19f511f3979b?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 09:30:03 GMT",
-      "scrape_timestamp": "2026-11-25T11:02:59.104670+00:00",
-      "content": "Fast-tracked Pip assessments and fewer reviews will target difficult processes state uses to control costs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nationwide launches 99% mortgage for first-time buyers",
-      "link": "https://www.ft.com/content/f1041850-1ba9-443a-8d9e-76c4c3d1bec9?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 09:30:03 GMT",
-      "scrape_timestamp": "2026-11-25T11:02:59.304810+00:00",
-      "content": "Aspiring property owners can borrow up to six times their income.",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The investigations facing Nvidia and Jensen Huang",
       "link": "https://www.ft.com/content/b68742ac-f7b9-4aca-b4d9-48245e749b60?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 11:25:34 GMT",
@@ -4168,11 +4146,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
+      "link": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 09:55:52 GMT",
+      "scrape_timestamp": "2026-12-02T10:03:32.531487+00:00",
+      "content": "Nato foreign ministers meet in Brussels to discuss response to Moscow’s increasingly deadly attacks on European soil",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Licence fee expansion to fund BBC is in everyone’s interests",
+      "link": "https://www.ft.com/content/0ff901c2-8a0c-41cf-8cb8-77bda1c34413?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 09:30:03 GMT",
+      "scrape_timestamp": "2026-12-02T10:03:33.759259+00:00",
+      "content": "Extending the TV licence to include streaming services is a no-brainer, given all Britons benefit from a well-financed national broadcaster",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T09:04:05.765685+00:00",
+  "last_updated": "2026-12-02T10:03:52.600069+00:00",
   "metadata": {
-    "total_runs": 3462,
+    "total_runs": 3463,
     "sources": [
       "Financial Times"
     ],
