@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Beige Book confirms hot US economy and signs of wage pressure building",
-      "link": "https://www.ft.com/content/fb4f6707-274e-4f93-bcfb-7cce28d4a4ea",
-      "published_date": "Wed, 25 Nov 2026 22:17:53 GMT",
-      "scrape_timestamp": "2026-11-25T23:02:41.586690+00:00",
-      "content": "The report will help cement the coming December Federal Reserve interest rate rise",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Israeli judges advise prosecutors to drop some charges against Netanyahu",
       "link": "https://www.ft.com/content/db700af5-22b2-4903-ae2e-124513681071?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 23:18:48 GMT",
@@ -4289,11 +4278,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump administration blames contractor L3Harris for huge air traffic outage",
+      "link": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 22:19:50 GMT",
+      "scrape_timestamp": "2026-12-02T23:03:54.152698+00:00",
+      "content": "Transportation secretary excoriated by lawmakers for failing to properly manage modernisation work while seeking extra funding",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T22:04:14.372534+00:00",
+  "last_updated": "2026-12-02T23:04:13.370312+00:00",
   "metadata": {
-    "total_runs": 3475,
+    "total_runs": 3476,
     "sources": [
       "Financial Times"
     ],
