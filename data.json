@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China issues list of demands to Brussels over EU trade talks",
-      "link": "https://www.ft.com/content/b32f9488-aa02-47f8-bebf-a97805a076e4?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 06:00:02 GMT",
-      "scrape_timestamp": "2026-11-25T06:04:52.548851+00:00",
-      "content": "Also in this newsletter: Serbia’s deafening absence in Brussels",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Anthropic has pulled up the ladder",
-      "link": "https://www.ft.com/content/1c62dcfe-826f-4638-a9ee-c3b3009bc45d",
-      "published_date": "Wed, 25 Nov 2026 06:00:02 GMT",
-      "scrape_timestamp": "2026-11-25T06:04:52.749020+00:00",
-      "content": "By pushing its IPO to the limit, the Claude maker has made itself a hard act to follow",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Further tightening to come from the ECB to prevent inflation persistence",
-      "link": "https://www.ft.com/content/f805c4ef-be16-4c10-9d62-47a7c6675b5f",
-      "published_date": "Wed, 25 Nov 2026 05:30:02 GMT",
-      "scrape_timestamp": "2026-11-25T06:04:53.149452+00:00",
-      "content": "Read the November scenario by the FT’s Monetary Policy Radar team",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "British household energy bills to soar 26% from January",
       "link": "https://www.ft.com/content/e9dea6f2-dcf8-4ec5-96ec-0415694bf897?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 07:58:42 GMT",
@@ -4014,11 +3981,176 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jensen Huang admits Nvidia chips were smuggled into China",
+      "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:14:33 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:12.903958+00:00",
+      "content": "Foreign affairs committee chair said reinstated boss had demonstrated ‘wilful blindness’ in Congressional hearing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+      "link": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:01:01 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:13.504591+00:00",
+      "content": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Palantir chief’s tax residency in Liechtenstein draws scrutiny",
+      "link": "https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:13.704761+00:00",
+      "content": "Alex Karp benefits from a ‘lump sum’ regime based on living expenses and has secured an exemption from restrictive property laws",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Donor to Angela Rayner has a stake in freehold investment company",
+      "link": "https://www.ft.com/content/f816ba1b-e538-450c-b1bf-1bc3239eab94?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:14.653760+00:00",
+      "content": "Soha Alsadek made the £25,000 donation in April before the MP returned to cabinet as housing secretary",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The sound and the fury of Weil’s collapse",
+      "link": "https://www.ft.com/content/833ce6dd-e6d3-418a-9f14-eb5bc382ae10?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:15.054167+00:00",
+      "content": "The law firm’s internal issues left it utterly unable to cope with the new realities of Big Law",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Business hopes rise from Spain’s political shift but there is a problem",
+      "link": "https://www.ft.com/content/d5533585-8387-4584-a663-ba3d428e0ccd?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:15.254362+00:00",
+      "content": "Plans to restrict immigration might affect growth of the economy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Qantas turns to weight-saving hollow cutlery on 22-hour Sydney-London flight",
+      "link": "https://www.ft.com/content/7f63f62b-31d9-4dcb-a8f5-f060589c21f5?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:15.454562+00:00",
+      "content": "Innovation is the latest attempt by carriers to save fuel as Iran war drives prices higher",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Stamp duty is just another reason to avoid UK shares",
+      "link": "https://www.ft.com/content/bf0f3557-548e-42e6-8d6f-b21b229f9808",
+      "published_date": "Wed, 02 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:15.654781+00:00",
+      "content": "The planned departure of caterer Compass to the US market reminds investors like me why we hate the damaging transaction tax",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ukraine’s shadow war in the Mediterranean",
+      "link": "https://www.ft.com/content/e1856f52-c546-4e3a-b7d9-59169351ee94?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:15.854974+00:00",
+      "content": "The sinking of Russian corvette Merkury exposes covert conflict between Moscow and Kyiv in fractured Libya",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How to stop the scam surge",
+      "link": "https://www.ft.com/content/abe6407a-617b-4e3d-a32b-5d0f31110e30?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:16.055188+00:00",
+      "content": "Challenging fraud demands closer co-operation between banks and social media companies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI makes Black Friday an even darker moment for retailers",
+      "link": "https://www.ft.com/content/3386b6f1-619d-4fa9-9600-846649e1ee1b?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:16.255370+00:00",
+      "content": "Advent of discount-hunting agents could make seasonal spend-fest more painful for sector",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Made in Singapore: meet the local artisans carving out their own space",
+      "link": "https://www.ft.com/content/2aad918e-e758-4023-a3f3-a497cbaad1d0",
+      "published_date": "Wed, 02 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:16.455569+00:00",
+      "content": "From ceramics and luxury leather goods to bean-to-bar chocolate, the city-state’s independent makers are giving traditional craftsmanship a contemporary twist",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Carrickmacross lace: a centuries-old craft with a future",
+      "link": "https://www.ft.com/content/b0650137-6421-4452-b14e-d34173ba79d5",
+      "published_date": "Wed, 02 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:16.655760+00:00",
+      "content": "Ireland’s lace heritage is being reimagined in couture, thanks to the women devoted to making it by hand",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The UK university courses filled entirely by Chinese students",
+      "link": "https://www.ft.com/content/23d9e67e-d274-4065-a10e-005d265b7cea?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:16.855946+00:00",
+      "content": "Cohort now makes up more than 90 per cent of enrolments on around 20 postgraduate programmes each year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Downsizing? No, we’re retired and upsizing",
+      "link": "https://www.ft.com/content/c0f131d9-9749-49d4-bd5a-489e5ef91d5a",
+      "published_date": "Wed, 02 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-02T06:06:17.056133+00:00",
+      "content": "The full family descending for the festive season is just one argument in the case for more, not less, space",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T05:04:01.341131+00:00",
+  "last_updated": "2026-12-02T06:06:32.968874+00:00",
   "metadata": {
-    "total_runs": 3458,
+    "total_runs": 3459,
     "sources": [
       "Financial Times"
     ],
