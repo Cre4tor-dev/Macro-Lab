@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Shein to pay $100mn to resolve US  allegations it deceived customers",
-      "link": "https://www.ft.com/content/0128d44e-8ca1-49b8-868b-b8fe0e4824c6?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 23:48:33 GMT",
-      "scrape_timestamp": "2026-11-25T00:07:03.283118+00:00",
-      "content": "Federal Trade Commission claims cotton that the retailer’s suppliers said was US-grown was harvested in China.",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI powers double-digit jump in ‘authorised’ fraud",
-      "link": "https://www.ft.com/content/eb6f11e6-f16a-4a2c-92db-0e4731731018?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 00:01:10 GMT",
-      "scrape_timestamp": "2026-11-25T01:03:01.446357+00:00",
-      "content": "‘Industrialised nature’ of scams sees criminals extract £659mn from UK victims in first half of 2026",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Contraceptive pill use plunges among young British women",
-      "link": "https://www.ft.com/content/48727f80-4ab3-4485-aa9b-07aabcf71f71?syn-25a6b1a6=1",
-      "published_date": "Tue, 24 Nov 2026 23:30:10 GMT",
-      "scrape_timestamp": "2026-11-25T01:03:01.846755+00:00",
-      "content": "Survey finds young females are less likely to use any contraception or to want children, while overall the nation is having less sex",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Asian markets lose ground as AI fears return",
       "link": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 01:41:03 GMT",
@@ -4124,11 +4091,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Warren Buffett dies at 96",
+      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 23:20:23 GMT",
+      "scrape_timestamp": "2026-12-02T00:08:09.903958+00:00",
+      "content": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "BoE needs a broader range of experience on rate-setting panel, say economists",
+      "link": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 23:28:14 GMT",
+      "scrape_timestamp": "2026-12-02T00:08:12.642150+00:00",
+      "content": "Calls are made to overhaul the Monetary Policy Committee in submissions to parliamentary inquiry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Investigators probe ‘unknown substance’ found at UK-US military base",
+      "link": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1",
+      "published_date": "Tue, 01 Dec 2026 23:12:04 GMT",
+      "scrape_timestamp": "2026-12-02T00:08:13.042514+00:00",
+      "content": "Discovery of suspicious package at RAF Molesworth is the latest in a series of security incidents affecting British facilities shared with American armed forces",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-01T23:03:38.667921+00:00",
+  "last_updated": "2026-12-02T00:08:30.318476+00:00",
   "metadata": {
-    "total_runs": 3452,
+    "total_runs": 3453,
     "sources": [
       "Financial Times"
     ],
