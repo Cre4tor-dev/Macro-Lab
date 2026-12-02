@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The investigations facing Nvidia and Jensen Huang",
-      "link": "https://www.ft.com/content/b68742ac-f7b9-4aca-b4d9-48245e749b60?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 11:25:34 GMT",
-      "scrape_timestamp": "2026-11-25T12:03:39.455944+00:00",
-      "content": "Returning CEO and chipmaker face scrutiny from federal and state authorities, Congress and shareholders",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russia is escalating conflict in Europe and space, warns Merz",
-      "link": "https://www.ft.com/content/afdac003-51b0-43da-8c7c-b5675f9b7c1b?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 11:56:23 GMT",
-      "scrape_timestamp": "2026-11-25T13:02:45.762152+00:00",
-      "content": "German chancellor seeks to convince increasingly sceptical population to maintain support for Ukraine",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "South Africa’s Ramaphosa wins battle to halt impeachment push",
       "link": "https://www.ft.com/content/e8081338-7139-4fcb-9643-73079d4913c4?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 12:50:10 GMT",
       "scrape_timestamp": "2026-11-25T13:02:47.050305+00:00",
       "content": "Court ruling stops inquiry into long-running stolen cash scandal involving president",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Where did Vermeer find his hat? Artist Kent Monkman hunts for an answer",
-      "link": "https://www.ft.com/content/84bc3238-c48b-4007-8ca4-48c95a7a70bf",
-      "published_date": "Wed, 25 Nov 2026 12:00:04 GMT",
-      "scrape_timestamp": "2026-11-25T13:02:47.250427+00:00",
-      "content": "The First Nations artist has made a mischievous suite of paintings in response to the Dutch master — riffing on the violent trade networks that underpinned his scenes",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4168,11 +4135,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Buffett proved you don’t need to be a genius to get rich",
+      "link": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 11:02:43 GMT",
+      "scrape_timestamp": "2026-12-02T12:04:53.530904+00:00",
+      "content": "While Silicon Valley promises trillion-dollar moonshots, the Berkshire Hathaway boss taught investors how to accumulate rather than speculate",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
+      "link": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 11:17:40 GMT",
+      "scrape_timestamp": "2026-12-02T12:04:54.131533+00:00",
+      "content": "Chip group’s general counsel faces questions over Jensen Huang’s affairs and suspected chip smuggling by Nvidia customers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "In Paris, leftwing economists feel they are winning the battle",
+      "link": "https://www.ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833",
+      "published_date": "Wed, 02 Dec 2026 11:14:00 GMT",
+      "scrape_timestamp": "2026-12-02T12:04:55.968664+00:00",
+      "content": "The first Summit Against International Oligarchy was an upbeat affair with calls for media protection, wealth taxes and deprivatised AI ownership",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+      "link": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 11:00:57 GMT",
+      "scrape_timestamp": "2026-12-02T12:04:56.569309+00:00",
+      "content": "Moscow will spend more on servicing its debt next year than on healthcare and education combined",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T11:04:06.124619+00:00",
+  "last_updated": "2026-12-02T12:05:14.183123+00:00",
   "metadata": {
-    "total_runs": 3464,
+    "total_runs": 3465,
     "sources": [
       "Financial Times"
     ],
