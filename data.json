@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "North Korea closes Swiss diplomatic office in row over children’s camp",
-      "link": "https://www.ft.com/content/5b320dc9-ff58-4036-9f84-b4cb66cf9556",
-      "published_date": "Wed, 25 Nov 2026 08:27:12 GMT",
-      "scrape_timestamp": "2026-11-25T09:03:04.184938+00:00",
-      "content": "Sanctions on Songdowon International Children’s Camp were a ‘blatant hostile act’, says Pyongyang",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Heathrow seeks to pass on £300mn third runway planning costs to passengers",
-      "link": "https://www.ft.com/content/800abc68-933a-40f5-be6a-3e2f4a55ff88?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 08:12:51 GMT",
-      "scrape_timestamp": "2026-11-25T09:03:04.385141+00:00",
-      "content": "Airport wants permission from regulator to claw back money through higher traveller charges",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "An $87bn debt gamble tests the limits of the Ellison family fortune",
       "link": "https://www.ft.com/content/f269760e-e9e4-4bf9-b88b-a5daaa5b5b52?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 11:00:04 GMT",
@@ -4168,11 +4146,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US futures fall after Huang’s testimony in Washington",
+      "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 07:00:51 GMT",
+      "scrape_timestamp": "2026-12-02T09:03:45.673883+00:00",
+      "content": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The equity bears have it wrong — a collapse is not on the cards",
+      "link": "https://www.ft.com/content/9bca0c8c-2f1f-4f63-9473-44d0ed1256a5",
+      "published_date": "Wed, 02 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-02T09:03:46.474633+00:00",
+      "content": "Shares look attractive again after the recent correction, given growth expected next year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T08:04:41.723843+00:00",
+  "last_updated": "2026-12-02T09:04:05.765685+00:00",
   "metadata": {
-    "total_runs": 3461,
+    "total_runs": 3462,
     "sources": [
       "Financial Times"
     ],
