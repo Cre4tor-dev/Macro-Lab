@@ -4124,11 +4124,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+      "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 00:13:22 GMT",
+      "scrape_timestamp": "2026-12-02T01:14:09.693288+00:00",
+      "content": "Singular force in the US economy and markets became a hero to followers around the world",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T00:08:30.318476+00:00",
+  "last_updated": "2026-12-02T01:14:31.172724+00:00",
   "metadata": {
-    "total_runs": 3453,
+    "total_runs": 3454,
     "sources": [
       "Financial Times"
     ],
