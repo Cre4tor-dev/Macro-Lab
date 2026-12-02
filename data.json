@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "British household energy bills to soar 26% from January",
-      "link": "https://www.ft.com/content/e9dea6f2-dcf8-4ec5-96ec-0415694bf897?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 07:58:42 GMT",
-      "scrape_timestamp": "2026-11-25T08:03:34.610186+00:00",
-      "content": "Energy regulator Ofgem says new three-month price cap reflects surge in wholesale cost of gas",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "North Korea closes Swiss diplomatic office in row over children’s camp",
       "link": "https://www.ft.com/content/5b320dc9-ff58-4036-9f84-b4cb66cf9556",
       "published_date": "Wed, 25 Nov 2026 08:27:12 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Wed, 25 Nov 2026 08:12:51 GMT",
       "scrape_timestamp": "2026-11-25T09:03:04.385141+00:00",
       "content": "Airport wants permission from regulator to claw back money through higher traveller charges",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Britain’s schoolchildren need AI guidance",
-      "link": "https://www.ft.com/content/c94bb595-e83f-45c6-98d6-d09a3183c13b",
-      "published_date": "Wed, 25 Nov 2026 08:00:02 GMT",
-      "scrape_timestamp": "2026-11-25T09:03:04.585345+00:00",
-      "content": "Children’s protection charity sets out checklist for use of technology in UK, world’s third-largest AI market",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4168,11 +4146,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The six deals that shaped Warren Buffett’s career",
+      "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 07:33:28 GMT",
+      "scrape_timestamp": "2026-12-02T08:04:21.966162+00:00",
+      "content": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Death of a law firm",
+      "link": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-02T08:04:22.767065+00:00",
+      "content": "How a Wall Street legal empire imploded",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T07:09:15.228446+00:00",
+  "last_updated": "2026-12-02T08:04:41.723843+00:00",
   "metadata": {
-    "total_runs": 3460,
+    "total_runs": 3461,
     "sources": [
       "Financial Times"
     ],
