@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Upgrade to US GDP figures keeps December rate rise in play for Fed",
-      "link": "https://www.ft.com/content/a1aaf5be-176c-4c4c-99d6-00875f6933f3?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 16:07:13 GMT",
-      "scrape_timestamp": "2026-11-25T17:02:35.817398+00:00",
-      "content": "Bureau of Economic Analysis said economy grew at annualised rate of 4.3% in third quarter, up from initial estimate of 3.4%",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US Treasury financial crime watchdog hit by suspected cyber attack",
-      "link": "https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 16:43:56 GMT",
-      "scrape_timestamp": "2026-11-25T17:02:38.557616+00:00",
-      "content": "FinCen takes systems offline after detecting unauthorised access amid growing fears over vulnerability of technology systems",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Billionaire financier Todd Boehly strikes deal for Lukoil assets",
       "link": "https://www.ft.com/content/643dc287-d112-4715-bdf1-aa49b98a4af7?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 18:03:33 GMT",
@@ -4146,11 +4124,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Huang urges faster AI development in first public appearance since Nvidia crisis",
+      "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb",
+      "published_date": "Wed, 02 Dec 2026 16:14:02 GMT",
+      "scrape_timestamp": "2026-12-02T17:03:25.920279+00:00",
+      "content": "Chief executive appeared to make light of brief exile from chipmaker at Washington conference",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Google’s former top scientist raises $1.2bn for AI start-up",
+      "link": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 15:01:42 GMT",
+      "scrape_timestamp": "2026-12-02T17:03:26.721115+00:00",
+      "content": "Investor in Jeffrey Dean’s Discovery Loop predicts it could be ‘the most valuable company in the world’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Pervert glasses’ and my part in their (I hope) downfall",
+      "link": "https://www.ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 16:26:45 GMT",
+      "scrape_timestamp": "2026-12-02T17:03:27.882914+00:00",
+      "content": "Images and videos taken without consent on smart glasses are a gift for those who want to exploit women and girls online",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ministry of Defence says it did not overpay for falsely marketed explosives",
+      "link": "https://www.ft.com/content/3e454289-e7b8-4d50-bb81-9ef526a6cfca?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 15:42:54 GMT",
+      "scrape_timestamp": "2026-12-02T17:03:28.283298+00:00",
+      "content": "Top civil servant writes to MPs following FT investigation into procurement for Ukraine",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T16:04:21.735037+00:00",
+  "last_updated": "2026-12-02T17:03:46.532298+00:00",
   "metadata": {
-    "total_runs": 3469,
+    "total_runs": 3470,
     "sources": [
       "Financial Times"
     ],
