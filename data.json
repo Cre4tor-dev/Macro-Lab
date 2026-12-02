@@ -4245,11 +4245,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US Supreme Court appears split on striking down assault weapon bans",
+      "link": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 20:12:36 GMT",
+      "scrape_timestamp": "2026-12-02T21:03:51.256230+00:00",
+      "content": "Justices hear challenges to laws in Connecticut and the Chicago area that ban semi-automatic rifles, including the AR-15",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham plans 150 cost-of-living ‘micro policies’",
+      "link": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 21:00:01 GMT",
+      "scrape_timestamp": "2026-12-02T21:03:52.613143+00:00",
+      "content": "UK prime minister has stressed his commitment to ‘everyday fixes’ that alleviate household economic pressures",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T20:04:18.652528+00:00",
+  "last_updated": "2026-12-02T21:04:22.736234+00:00",
   "metadata": {
-    "total_runs": 3473,
+    "total_runs": 3474,
     "sources": [
       "Financial Times"
     ],
