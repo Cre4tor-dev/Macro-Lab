@@ -4146,11 +4146,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
+      "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 02:17:14 GMT",
+      "scrape_timestamp": "2026-12-02T03:04:08.987884+00:00",
+      "content": "America’s most influential business leaders reflect on the investor’s legacy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Warren Buffett in his own words",
+      "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 01:58:41 GMT",
+      "scrape_timestamp": "2026-12-02T03:04:09.188083+00:00",
+      "content": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T02:06:03.934532+00:00",
+  "last_updated": "2026-12-02T03:04:30.787464+00:00",
   "metadata": {
-    "total_runs": 3455,
+    "total_runs": 3456,
     "sources": [
       "Financial Times"
     ],
