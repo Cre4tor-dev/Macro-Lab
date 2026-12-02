@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Billionaire financier Todd Boehly strikes deal for Lukoil assets",
-      "link": "https://www.ft.com/content/643dc287-d112-4715-bdf1-aa49b98a4af7?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 18:03:33 GMT",
-      "scrape_timestamp": "2026-11-25T19:01:59.589744+00:00",
-      "content": "Boehly’s Eldridge will swap Russia-listed shares in Lukoil and other businesses for the oil company’s international business",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The fund manager’s dilemma over AI",
       "link": "https://www.ft.com/content/c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a?syn-25a6b1a6=1",
       "published_date": "Wed, 25 Nov 2026 18:05:53 GMT",
       "scrape_timestamp": "2026-11-25T19:02:01.140464+00:00",
       "content": "Assessing concentration risks may be more complicated than it seems",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK inflation may peak at lower rate than BoE forecast, says governor",
-      "link": "https://www.ft.com/content/402e640b-8933-4b3c-bb4c-ce12a7994ac6?syn-25a6b1a6=1",
-      "published_date": "Wed, 25 Nov 2026 17:55:48 GMT",
-      "scrape_timestamp": "2026-11-25T19:02:01.340651+00:00",
-      "content": "But Andrew Bailey refuses to rule out another interest rate increase next month",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4168,11 +4146,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK decision on Rosebank oilfield unlikely until next year",
+      "link": "https://www.ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 17:38:10 GMT",
+      "scrape_timestamp": "2026-12-02T18:04:11.381794+00:00",
+      "content": "Controversial project has become a symbol of clash between priorities of economic growth and tackling climate change",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Prudent banking is undermining our national security",
+      "link": "https://www.ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
+      "published_date": "Wed, 02 Dec 2026 17:30:33 GMT",
+      "scrape_timestamp": "2026-12-02T18:04:11.582012+00:00",
+      "content": "Defence companies can struggle to access credit, despite the urgent need to upgrade kit and capacity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK and EU plan to award youth mobility places by lottery",
+      "link": "https://www.ft.com/content/e00db682-3482-4730-8f94-d69b71628f97?syn-25a6b1a6=1",
+      "published_date": "Wed, 02 Dec 2026 16:54:08 GMT",
+      "scrape_timestamp": "2026-12-02T18:04:12.182611+00:00",
+      "content": "Unpublished text of Youth Experience Scheme says capitals could allocate visas either by ballot or on a first-come, first-served basis",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-02T17:03:46.532298+00:00",
+  "last_updated": "2026-12-02T18:04:32.684141+00:00",
   "metadata": {
-    "total_runs": 3470,
+    "total_runs": 3471,
     "sources": [
       "Financial Times"
     ],
