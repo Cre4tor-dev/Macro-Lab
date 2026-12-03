@@ -4223,11 +4223,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Huang hammered by Senators over AI chip smuggling and national security",
+      "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 19:51:59 GMT",
+      "scrape_timestamp": "2026-12-03T20:03:37.102278+00:00",
+      "content": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Syrian navy chief and military officers killed in Saudi Arabia",
+      "link": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 18:57:27 GMT",
+      "scrape_timestamp": "2026-12-03T20:03:38.503204+00:00",
+      "content": "Incident comes weeks after Damascus began military co-operation with Riyadh as it fights back against Houthi rebels",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T19:03:20.141976+00:00",
+  "last_updated": "2026-12-03T20:03:57.158894+00:00",
   "metadata": {
-    "total_runs": 3496,
+    "total_runs": 3497,
     "sources": [
       "Financial Times"
     ],
