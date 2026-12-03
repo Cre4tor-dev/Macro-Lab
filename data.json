@@ -13,28 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "UK net migration falls by more than half to 77,000",
-      "link": "https://www.ft.com/content/3f5ea9f4-064c-4547-9cf2-1140516c8002?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 09:39:47 GMT",
-      "scrape_timestamp": "2026-11-26T11:02:40.453400+00:00",
-      "content": "Drop during the 12 months to June follows the introduction of stricter rules for workers, students and refugees",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘Chicken nuggets’ meme ensnares both Burnham and Badenoch",
-      "link": "https://www.ft.com/content/bddce920-71a7-40b5-9c03-e01a4102a341?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 09:30:00 GMT",
-      "scrape_timestamp": "2026-11-26T11:02:40.653580+00:00",
-      "content": "Row over influencer’s video has exposed both leaders’ inability to handle online misinformation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK government has ‘failed’ to make case for third Heathrow runway, say MPs",
       "link": "https://www.ft.com/content/9c271b6d-3280-4abc-9e8f-a93caf594d21?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 11:05:07 GMT",
@@ -4267,11 +4245,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Pablo Hernández de Cos is the right choice for the ECB",
+      "link": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 09:58:52 GMT",
+      "scrape_timestamp": "2026-12-03T10:03:42.625511+00:00",
+      "content": "Incoming central bank president will face multiple challenges from the start",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Powell’s education proposals remove vital measures of accountability",
+      "link": "https://www.ft.com/content/d60ea332-84f3-4c27-b123-6a77f12af4a8?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 09:44:20 GMT",
+      "scrape_timestamp": "2026-12-03T10:03:43.025713+00:00",
+      "content": "While vocational GCSEs are a welcome measure, removing spelling and grammar tests will inevitably result in a dilution of standards",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T09:04:08.656054+00:00",
+  "last_updated": "2026-12-03T10:03:59.151401+00:00",
   "metadata": {
-    "total_runs": 3486,
+    "total_runs": 3487,
     "sources": [
       "Financial Times"
     ],
