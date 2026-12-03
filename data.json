@@ -46,17 +46,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "UK to pay additional ‘participation fee’ as price of EU reset deal",
-      "link": "https://www.ft.com/content/00e41702-b11f-4a28-9233-16ce4cff99c7?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 12:58:59 GMT",
-      "scrape_timestamp": "2026-11-26T14:02:57.900711+00:00",
-      "content": "Terms of agreement signed with Brussels last week include what EU diplomats call a ‘pay-to-play’ financial settlement",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Hawkish Fed poised to raise rates despite stock market turmoil",
       "link": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 14:58:45 GMT",
@@ -271,17 +260,6 @@
       "published_date": "Fri, 27 Nov 2026 00:01:00 GMT",
       "scrape_timestamp": "2026-11-27T02:03:31.929904+00:00",
       "content": "Douglas Alexander to say PM will reject warnings from opposition parties and push ahead with plans to rebuild ties with Brussels",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Can AI replace economics PhDs?",
-      "link": "https://www.ft.com/content/e4d14f96-c223-4c80-ad93-28a8a545beb1?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 12:30:06 GMT",
-      "scrape_timestamp": "2026-11-27T03:03:10.585547+00:00",
-      "content": "An interview with Jason Furman, economics professor at Harvard University and former chair of President Obama’s Council of Economic Advisors",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4212,11 +4190,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The AI dilemma: should I speed or should I slow?",
+      "link": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 12:10:27 GMT",
+      "scrape_timestamp": "2026-12-03T13:04:25.662363+00:00",
+      "content": "Investors and tech companies themselves seem confused about the answer",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
+      "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 12:37:19 GMT",
+      "scrape_timestamp": "2026-12-03T13:04:25.862601+00:00",
+      "content": "CEO faces questions over alleged affair with suspected Chinese spy in televised Senate testimony",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "ICE detains Russian state journalist",
+      "link": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 12:06:19 GMT",
+      "scrape_timestamp": "2026-12-03T13:04:26.663545+00:00",
+      "content": "Russian embassy in the US has demanded immediate release of Channel One correspondent",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Head of Britain’s electricity system operator quits after grid strains",
+      "link": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 12:04:14 GMT",
+      "scrape_timestamp": "2026-12-03T13:04:28.298902+00:00",
+      "content": "Fintan Slye’s resignation comes after a report raised doubts about the organisation’s internal culture",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How much of US power demand is actually real?",
+      "link": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 12:00:07 GMT",
+      "scrape_timestamp": "2026-12-03T13:04:28.499092+00:00",
+      "content": "The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "It ain’t easy being a European social democrat",
+      "link": "https://www.ft.com/content/fb10e933-770c-4397-b086-2d0b47e04bce?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 11:00:06 GMT",
+      "scrape_timestamp": "2026-12-03T13:04:28.699371+00:00",
+      "content": "Their hold on power is becoming untethered from how many votes they actually get",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T12:04:59.896894+00:00",
+  "last_updated": "2026-12-03T13:04:44.780505+00:00",
   "metadata": {
-    "total_runs": 3489,
+    "total_runs": 3490,
     "sources": [
       "Financial Times"
     ],
