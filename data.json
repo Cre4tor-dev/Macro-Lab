@@ -2,55 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Franco-German clash over ‘Made in Europe’ in EU defence budget",
-      "link": "https://www.ft.com/content/c9e569cd-d9c7-43ea-877e-7fa6d1e91ea7?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 10:11:49 GMT",
-      "scrape_timestamp": "2026-11-26T11:02:40.253228+00:00",
-      "content": "Berlin leads pushback against French demands for European preference in buying military equipment",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK government has ‘failed’ to make case for third Heathrow runway, say MPs",
       "link": "https://www.ft.com/content/9c271b6d-3280-4abc-9e8f-a93caf594d21?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 11:05:07 GMT",
       "scrape_timestamp": "2026-11-26T12:03:32.272226+00:00",
       "content": "Transport committee warns ambitious scheme would only create ‘modest’ economic growth as PM Andy Burnham weighs decision on £33bn project",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The space economy and European common goods",
-      "link": "https://www.ft.com/content/0b69fa9a-7e15-4993-acfb-7fc93b81f2d7?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 11:00:07 GMT",
-      "scrape_timestamp": "2026-11-26T12:03:32.472403+00:00",
-      "content": "With its formal budget kept small, the EU should think outside the box on ‘club goods’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "NextEra-Dominion utility deal caught up in backlash over AI power costs",
-      "link": "https://www.ft.com/content/1f4095cb-c032-414f-9858-554c8b82b145?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 11:00:06 GMT",
-      "scrape_timestamp": "2026-11-26T12:03:32.672556+00:00",
-      "content": "Tie-up faces fierce opposition as anger over soaring electricity bills spills into Wall Street dealmaking",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "VC investors dump old funds at steep discounts to chase AI riches",
-      "link": "https://www.ft.com/content/0278cbea-a0b6-4a30-80f2-f31ac6657f11?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 11:00:06 GMT",
-      "scrape_timestamp": "2026-11-26T12:03:32.872740+00:00",
-      "content": "Pension funds and endowments ditch legacy stakes at knockdown prices to free up cash for next-generation tech start-ups",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4267,11 +4223,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+      "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 10:39:51 GMT",
+      "scrape_timestamp": "2026-12-03T11:03:43.004262+00:00",
+      "content": "Circle and other US digital asset firms down in pre-market trading",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Israeli opposition party at odds over plan to oust Netanyahu",
+      "link": "https://www.ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 10:41:47 GMT",
+      "scrape_timestamp": "2026-12-03T11:03:44.606109+00:00",
+      "content": "Naftali Bennett’s B’Yachad splits over proposed co-operation with Arab lawmakers as Gadi Eisenkot pushes to form new government",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T10:03:59.151401+00:00",
+  "last_updated": "2026-12-03T11:04:02.529540+00:00",
   "metadata": {
-    "total_runs": 3487,
+    "total_runs": 3488,
     "sources": [
       "Financial Times"
     ],
