@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Hawkish Fed poised to raise rates despite stock market turmoil",
-      "link": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 14:58:45 GMT",
-      "scrape_timestamp": "2026-11-26T15:03:07.761688+00:00",
-      "content": "Inflation is top concern for US central bank officials even as tech-led sell-off triggers fears for economy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "New allegations surface of Jordan Bardella’s teenage antisemitism",
-      "link": "https://www.ft.com/content/095d57ac-9f61-4d22-8358-7b6fafbf19bc?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 14:22:01 GMT",
-      "scrape_timestamp": "2026-11-26T15:03:08.962836+00:00",
-      "content": "Far-right French politician says he never sent such messages and accuses media of ‘witch-hunts’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The new ECB team is set for a baptism of fire",
-      "link": "https://www.ft.com/content/441dbda3-38be-48b9-9603-3b68f1ed3a48",
-      "published_date": "Thu, 26 Nov 2026 14:11:40 GMT",
-      "scrape_timestamp": "2026-11-26T15:03:09.163075+00:00",
-      "content": "The tail-end of the ECB’s tightening cycle and the fallout of a consequential election in France will provide an early test",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Want more apprentices? Start by upskilling the trainers",
-      "link": "https://www.ft.com/content/bbc6102c-832c-4a63-86e9-0748023c49e8?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 14:08:45 GMT",
-      "scrape_timestamp": "2026-11-26T15:03:09.563495+00:00",
-      "content": "Abundance of further education and skills providers in UK means huge diversity in heft and quality",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bringing data to the Thanksgiving table",
       "link": "https://www.ft.com/content/1c91974e-8b52-4bd6-a9c3-fb42c1d02cf4?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 15:26:58 GMT",
@@ -4223,11 +4179,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Delayed Leeds tram project estimated to cost up to £5.1bn",
+      "link": "https://www.ft.com/content/584f685f-59b6-4023-be1c-fd1cebae8554?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 14:34:19 GMT",
+      "scrape_timestamp": "2026-12-03T15:03:37.597993+00:00",
+      "content": "Government report raises serious concerns about the way the project is being run at mayoral level",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Johannesburg water outage presents new mayor with first test",
+      "link": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 14:19:50 GMT",
+      "scrape_timestamp": "2026-12-03T15:03:37.998454+00:00",
+      "content": "Herman Mashaba has placed overhauling broken services at the centre of his rescue plan for Africa’s richest city",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can the UAE distance itself from the war in Sudan?",
+      "link": "https://www.ft.com/content/91aeba3b-6bfb-4ba9-9973-b62e212ec603?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 14:14:37 GMT",
+      "scrape_timestamp": "2026-12-03T15:03:38.198688+00:00",
+      "content": "With an Emirati bidding to lead the UN and an incoming Democrat-controlled Congress, the Gulf state is under growing scrutiny over its ties to ruthless paramilitaries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Data reveals Reform UK’s reliance on its two crypto mega donors",
+      "link": "https://www.ft.com/content/a3a75ef3-eba3-4ca8-98af-a6fae7d6797e?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 14:03:43 GMT",
+      "scrape_timestamp": "2026-12-03T15:03:38.599207+00:00",
+      "content": "Electoral Commission figures show party received more than £72mn between July and September",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T14:04:26.078188+00:00",
+  "last_updated": "2026-12-03T15:03:54.609613+00:00",
   "metadata": {
-    "total_runs": 3491,
+    "total_runs": 3492,
     "sources": [
       "Financial Times"
     ],
