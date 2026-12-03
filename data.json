@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
-      "link": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 17:13:40 GMT",
-      "scrape_timestamp": "2026-11-26T18:03:01.340773+00:00",
-      "content": "Breakthroughs in mathematics have stoked fears that data across financial systems is under threat",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump doubles down on his tariff agenda",
       "link": "https://www.ft.com/content/17a849f1-7e64-4f56-b756-ccf12662ebff?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 18:31:18 GMT",
@@ -4212,11 +4201,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jared Kushner sues book publisher over alleged billions in Gulf payments",
+      "link": "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 17:46:50 GMT",
+      "scrape_timestamp": "2026-12-03T18:03:56.445947+00:00",
+      "content": "Donald Trump’s son-in-law seeking damages over what he calls ‘preposterous’ bribery claims",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Could AI fix the public finances?",
+      "link": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 17:30:09 GMT",
+      "scrape_timestamp": "2026-12-03T18:03:57.764943+00:00",
+      "content": "It would take spectacular growth or spectacular restraint",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Criminal gangs trying to run children’s homes, warns England’s education regulator",
+      "link": "https://www.ft.com/content/1872be17-9d64-4937-bb82-a73832eebf01?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 17:09:07 GMT",
+      "scrape_timestamp": "2026-12-03T18:03:57.965139+00:00",
+      "content": "Ofsted raises alarm about quality of provision and motives of some operators",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T17:03:51.516734+00:00",
+  "last_updated": "2026-12-03T18:04:14.726205+00:00",
   "metadata": {
-    "total_runs": 3494,
+    "total_runs": 3495,
     "sources": [
       "Financial Times"
     ],
