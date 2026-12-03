@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Pablo Hernández de Cos wins race for ECB presidency",
-      "link": "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 13:27:22 GMT",
-      "scrape_timestamp": "2026-11-26T14:02:52.282654+00:00",
-      "content": "Spanish economist set to succeed Christine Lagarde after Dutch government ends support for rival candidate Klass Knot",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Altria explores takeover bid for Imperial Brands",
-      "link": "https://www.ft.com/content/696e99b0-f6d1-4a1a-95b0-f68de88520d9",
-      "published_date": "Thu, 26 Nov 2026 13:57:45 GMT",
-      "scrape_timestamp": "2026-11-26T14:02:57.099999+00:00",
-      "content": "Takeover would see another of the UK’s large listed companies leave London market",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mandelson softened China speech on advice from firm he founded",
-      "link": "https://www.ft.com/content/2f5970e6-fe6c-416c-aff8-3f8b889802de?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 13:55:05 GMT",
-      "scrape_timestamp": "2026-11-26T14:02:57.300172+00:00",
-      "content": "Files show former ambassador to US who was sacked over friendship with Epstein kept close links with Global Counsel",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "British and European banks have taken on a lot of France risk",
-      "link": "https://www.ft.com/content/022fcf0c-9a7a-4bf0-b853-4de8b2ba88b9",
-      "published_date": "Thu, 26 Nov 2026 13:32:02 GMT",
-      "scrape_timestamp": "2026-11-26T14:02:57.500350+00:00",
-      "content": "Toulouse or not Toulouse",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Hawkish Fed poised to raise rates despite stock market turmoil",
       "link": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 14:58:45 GMT",
@@ -4256,11 +4212,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "French government bonds rally on Lisnard polling surge",
+      "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 13:39:51 GMT",
+      "scrape_timestamp": "2026-12-03T14:04:08.715241+00:00",
+      "content": "Emergence of rightwing presidential hopeful has sparked investor hopes of avoiding Le Pen-Mélenchon run-off and pushes yields to lowest point since September",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T13:04:44.780505+00:00",
+  "last_updated": "2026-12-03T14:04:26.078188+00:00",
   "metadata": {
-    "total_runs": 3490,
+    "total_runs": 3491,
     "sources": [
       "Financial Times"
     ],
