@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-03 06:06 UTC</title>
+  <title>Macro Lab — 2026-12-03 07:10 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-03 06:06 UTC<br>Seuil alerte: 5.0 · 89 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-03 07:10 UTC<br>Seuil alerte: 5.0 · 90 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">394</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">89</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">90</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -780,6 +780,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-02">Wed, 02 Dec 2026 23:05:45</time>
     <span class="kw-hint">🔑 war, oil</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="10.70" data-date="2026-12-03" data-themes="war_conflict" data-text="tech firms and us warn of urgent encryption threat national security agency says discoveries by ai companies show ‘significant’ threat to cryptographic systems">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 10.70 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, crypto">10.7 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1" target="_blank" rel="noopener">Tech firms and US warn of urgent encryption threat</a></h3>
+  <p class="preview card-detail">National Security Agency says discoveries by AI companies show ‘significant’ threat to cryptographic systems</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-03">Thu, 03 Dec 2026 06:33:04</time>
+    <span class="kw-hint">🔑 war, crypto</span>
   </div>
 </article>
 <article class="card card-alert" data-score="10.51" data-date="2026-11-30" data-themes="war_conflict" data-text="china widens lead in clinical trials as west falls behind european drugmakers warn that the continent risks losing out on medical innovation">
@@ -1690,20 +1704,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-11-27">Fri, 27 Nov 2026 05:01:01</time>
     <span class="kw-hint">🔑 oil</span>
-  </div>
-</article>
-<article class="card" data-score="4.79" data-date="2026-11-26" data-themes="" data-text="asian trade partners of us hit back at trump’s latest tariffs levies follow investigation into whether countries give their own companies unfair subsidies">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 4.79 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: tariff">4.8 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/31ae0162-f946-4e2c-b656-1930baea19d0?syn-25a6b1a6=1" target="_blank" rel="noopener">Asian trade partners of US hit back at Trump’s latest tariffs</a></h3>
-  <p class="preview card-detail">Levies follow investigation into whether countries give their own companies unfair subsidies</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-11-26">Thu, 26 Nov 2026 06:57:10</time>
-    <span class="kw-hint">🔑 tariff</span>
   </div>
 </article>
 <article class="card" data-score="4.78" data-date="2026-11-28" data-themes="" data-text="the russian billionaire with a secret stake in tether little-known venture capitalist vitaly bezrodnykh was an early investor in the private crypto giant">
@@ -6103,7 +6103,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03"],
     datasets: [{
-      data: [58, 25, 27, 65, 83, 69, 25],
+      data: [58, 25, 27, 65, 83, 69, 26],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -6117,7 +6117,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [59, 6, 1, 5, 1, 1, 1];
+const themeValues = [60, 6, 1, 5, 1, 1, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
