@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Global stocks steady after volatile US trading over AI risks",
-      "link": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 08:31:48 GMT",
-      "scrape_timestamp": "2026-11-26T09:03:11.212181+00:00",
-      "content": "Tech shares hit this month by fears over whether an AI boom can be sustained",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "China made Shenzhen a showcase for tech prowess at Apec summit",
-      "link": "https://www.ft.com/content/05a51863-48f4-44f5-90a0-3fbaebb72c79?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 08:27:59 GMT",
-      "scrape_timestamp": "2026-11-26T09:03:12.447044+00:00",
-      "content": "The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Tata Trusts launch first legal salvo in boardroom battle",
-      "link": "https://www.ft.com/content/722ecb81-51cc-4897-baa9-cb80c4d2fe4a?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 08:16:36 GMT",
-      "scrape_timestamp": "2026-11-26T09:03:12.647221+00:00",
-      "content": "Charitable bodies controlling Tata Sons file court challenge against N Chandrasekaran’s reappointment as chair",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Babcock secures record £8.7bn contract to support Royal Navy submarines",
-      "link": "https://www.ft.com/content/b6db41b9-5af1-4105-a063-7dbf40e7fb2c?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 09:03:42 GMT",
-      "scrape_timestamp": "2026-11-26T10:02:56.393046+00:00",
-      "content": "Five-year deal comes amid concerns over fleet’s readiness and increased Russian activity in north Atlantic",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FCA admits miscalculating compensation in £9bn car mis-selling redress scheme",
-      "link": "https://www.ft.com/content/b7eb2472-557a-4c0f-b625-f6dbbb7391a8?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 08:40:24 GMT",
-      "scrape_timestamp": "2026-11-26T10:02:56.593219+00:00",
-      "content": "UK financial regulator’s error risks further delays to payments for millions of consumers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Franco-German clash over ‘Made in Europe’ in EU defence budget",
       "link": "https://www.ft.com/content/c9e569cd-d9c7-43ea-877e-7fa6d1e91ea7?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 10:11:49 GMT",
@@ -4311,11 +4256,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese robots miss Humanoids Summit, Jensen grilled",
+      "link": "https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 07:53:41 GMT",
+      "scrape_timestamp": "2026-12-03T09:03:51.513028+00:00",
+      "content": "The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T08:04:28.172209+00:00",
+  "last_updated": "2026-12-03T09:04:08.656054+00:00",
   "metadata": {
-    "total_runs": 3485,
+    "total_runs": 3486,
     "sources": [
       "Financial Times"
     ],
