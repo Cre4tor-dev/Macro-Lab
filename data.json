@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Bank of Korea raises interest rates amid AI chip boom",
-      "link": "https://www.ft.com/content/823af978-e22b-49a4-a2a1-52867a6520fa",
-      "published_date": "Thu, 26 Nov 2026 02:27:04 GMT",
-      "scrape_timestamp": "2026-11-26T03:03:03.382739+00:00",
-      "content": "Third quarter-point increase this year takes benchmark rate to 3.25 per cent",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Mrs Takaichi vs Mrs Watanabe: Japan’s coming financial clash",
       "link": "https://www.ft.com/content/e6adc42b-2851-4122-80cc-326312d823ee?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 03:11:09 GMT",
@@ -4302,9 +4291,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T02:07:16.372816+00:00",
+  "last_updated": "2026-12-03T03:05:01.135580+00:00",
   "metadata": {
-    "total_runs": 3479,
+    "total_runs": 3480,
     "sources": [
       "Financial Times"
     ],
