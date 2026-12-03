@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Israel’s Eisenkot takes steps towards replacing Netanyahu",
-      "link": "https://www.ft.com/content/a0731abb-c7bf-421b-9486-682114c705ff",
-      "published_date": "Thu, 26 Nov 2026 16:51:18 GMT",
-      "scrape_timestamp": "2026-11-26T17:02:36.569783+00:00",
-      "content": "Opposition leader’s deals with two parties advance plans to oust prime minister",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "We’re stuck in a bonfire of the quangos doom loop",
-      "link": "https://www.ft.com/content/ab820f61-b8d4-4aa5-92bc-a51d6c04d0f7?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 16:39:20 GMT",
-      "scrape_timestamp": "2026-11-26T17:02:36.970282+00:00",
-      "content": "Labour’s belated decision to scrap these dated organisations is a necessary — and regular — part of state renewal",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Do voters want vision or concision from politicians?",
-      "link": "https://www.ft.com/content/af51083d-f076-44c0-8858-c9e9d4487fcc?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 16:16:34 GMT",
-      "scrape_timestamp": "2026-11-26T17:02:37.170488+00:00",
-      "content": "Their flowery flights of rhetoric used to go on forever. Now they keep it brief",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
       "link": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 17:13:40 GMT",
@@ -4190,11 +4157,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham was asked if he would stay Catholic as prime minister",
+      "link": "https://www.ft.com/content/d513c37d-8b67-4868-841f-0090d0a98ee0?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 16:51:12 GMT",
+      "scrape_timestamp": "2026-12-03T17:03:34.673630+00:00",
+      "content": "Britain’s first Catholic prime minister spearheaded change in the law after being told he would not be able to advise on church appointments",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Baseball billionaires want players to do as they say, not as they do",
+      "link": "https://www.ft.com/content/77657cf5-882f-4368-aba7-41a4fb463b1d?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 16:47:16 GMT",
+      "scrape_timestamp": "2026-12-03T17:03:35.073967+00:00",
+      "content": "The case for limiting pay is weakened by the sheer amount of money pouring into the sport",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mayor of Mexico’s ‘Hamptons’ arrested in extortion probe",
+      "link": "https://www.ft.com/content/c120a3d0-6169-48c9-bdf6-5ac195c2a5b5?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 16:46:26 GMT",
+      "scrape_timestamp": "2026-12-03T17:03:35.274151+00:00",
+      "content": "Government has been under pressure from US President Donald Trump to take a more aggressive approach to drug cartels",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI job cuts in tech sector are a signal of what is to come",
+      "link": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 16:34:38 GMT",
+      "scrape_timestamp": "2026-12-03T17:03:35.674523+00:00",
+      "content": "As the impact of the technology spreads, there are important lessons",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will Guinea’s mining boom pay off?",
+      "link": "https://www.ft.com/content/b245e25a-0e2e-449d-8915-0c1648dd02c0?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 16:17:49 GMT",
+      "scrape_timestamp": "2026-12-03T17:03:35.874704+00:00",
+      "content": "President Mamadi Doumbouya bets citizens will accept strongman rule if the economy stays strong",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T16:03:59.008250+00:00",
+  "last_updated": "2026-12-03T17:03:51.516734+00:00",
   "metadata": {
-    "total_runs": 3493,
+    "total_runs": 3494,
     "sources": [
       "Financial Times"
     ],
