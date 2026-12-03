@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FirstFT: Nvidia halts chip shipments to south-east Asia",
-      "link": "https://www.ft.com/content/1beb609f-b125-402a-a4a4-0fb09bea8584?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 05:33:25 GMT",
-      "scrape_timestamp": "2026-11-26T06:04:50.043962+00:00",
-      "content": "Also in today’s newsletter: EU common budget and software stocks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "A Fed tightening to allow subsequent loosening",
-      "link": "https://www.ft.com/content/7283900d-43e6-4d9f-8ecd-d0b975d192dd",
-      "published_date": "Thu, 26 Nov 2026 05:30:09 GMT",
-      "scrape_timestamp": "2026-11-26T06:04:50.244127+00:00",
-      "content": "Read the Monetary Policy Radar team’s November scenario for the Federal Reserve",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Asian trade partners of US hit back at Trump’s latest tariffs",
       "link": "https://www.ft.com/content/31ae0162-f946-4e2c-b656-1930baea19d0?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 06:57:10 GMT",
       "scrape_timestamp": "2026-11-26T07:03:08.396491+00:00",
       "content": "Levies follow investigation into whether countries give their own companies unfair subsidies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Costa urges EU leaders to make love, not war, over Brussels budget",
-      "link": "https://www.ft.com/content/c0f06d02-7292-4096-896b-fbb1e3dfb668?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 06:00:10 GMT",
-      "scrape_timestamp": "2026-11-26T07:03:08.596676+00:00",
-      "content": "Also in this newsletter: ECJ ruling gives more power to the people",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4289,11 +4256,88 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+      "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-03T06:06:31.523836+00:00",
+      "content": "Rene Haas’s package at chip group could make him among highest-paid bosses in US",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Buffett family foundations face $8bn annual giveaway",
+      "link": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-03T06:06:32.124283+00:00",
+      "content": "Legendary investor left four charities shares in Berkshire Hathaway worth $163bn",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A Belgian start-up is now Europe’s most valuable private cyber firm",
+      "link": "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-03T06:06:32.724765+00:00",
+      "content": "Ghent-based Aikido Security is valued at $4bn as small and medium-sized companies seek out its AI-powered defences",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China plans rules to stop people falling for their robots",
+      "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 05:46:43 GMT",
+      "scrape_timestamp": "2026-12-03T06:06:32.924936+00:00",
+      "content": "Beijing wants to limit ‘excessive emotional companionship’ and require consent for ‘intimate’ physical interaction",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lineker and Drogba join footballers pushing for Fifa voting rights",
+      "link": "https://www.ft.com/content/1639b3eb-07de-4e7a-af14-d9f3595e255c?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-03T06:06:33.125108+00:00",
+      "content": "Dozens of current and ex-players are demanding two voting positions on Fifa’s crucial decision-making body",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russia’s daytime strikes threaten to become a grim new normal in Kyiv",
+      "link": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 06:00:05 GMT",
+      "scrape_timestamp": "2026-12-03T06:06:33.670033+00:00",
+      "content": "Also in this newsletter: Estonia criticises Brussels’ proposed social media ban for children",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Compare international economic statistics at your peril",
+      "link": "https://www.ft.com/content/e76e1a7e-42e3-486a-8f61-50f588765264?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 06:00:05 GMT",
+      "scrape_timestamp": "2026-12-03T06:06:33.870207+00:00",
+      "content": "A deep dive down the telecom productivity rabbit hole",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T05:04:09.463754+00:00",
+  "last_updated": "2026-12-03T06:06:51.440903+00:00",
   "metadata": {
-    "total_runs": 3482,
+    "total_runs": 3483,
     "sources": [
       "Financial Times"
     ],
