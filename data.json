@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Mrs Takaichi vs Mrs Watanabe: Japan’s coming financial clash",
-      "link": "https://www.ft.com/content/e6adc42b-2851-4122-80cc-326312d823ee?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 03:11:09 GMT",
-      "scrape_timestamp": "2026-11-26T04:03:08.752589+00:00",
-      "content": "Normalisation has not only put households on the hunt for returns but given them rapidly growing power to surprise markets",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Early review of Disney’s ABC station licences blocked in blow to Trump",
       "link": "https://www.ft.com/content/99acbf19-3a6f-4b4c-aa8c-77b8b7edb5e9?syn-25a6b1a6=1",
       "published_date": "Thu, 26 Nov 2026 04:10:42 GMT",
@@ -4289,11 +4278,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’",
+      "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 03:13:30 GMT",
+      "scrape_timestamp": "2026-12-03T04:03:33.385595+00:00",
+      "content": "John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Vietnam races to secure US trade deal",
+      "link": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 03:26:18 GMT",
+      "scrape_timestamp": "2026-12-03T04:03:34.987130+00:00",
+      "content": "South-east Asian country faces fresh tariff threats and is a vital production hub for manufacturers moving away from China",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why China rolled out the red carpet for North Korea’s Kim",
+      "link": "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 02:50:28 GMT",
+      "scrape_timestamp": "2026-12-03T04:03:36.223023+00:00",
+      "content": "First official state visit to Beijing comes as Pyongyang has strengthened ties with Moscow",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T03:05:01.135580+00:00",
+  "last_updated": "2026-12-03T04:03:53.834121+00:00",
   "metadata": {
-    "total_runs": 3480,
+    "total_runs": 3481,
     "sources": [
       "Financial Times"
     ],
