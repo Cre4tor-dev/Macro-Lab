@@ -4245,11 +4245,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+      "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 20:07:32 GMT",
+      "scrape_timestamp": "2026-12-03T21:03:22.057945+00:00",
+      "content": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
+      "link": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 20:28:19 GMT",
+      "scrape_timestamp": "2026-12-03T21:03:23.859740+00:00",
+      "content": "Sarah Rogers’ meeting with nationalist politicians has caused unease in the region",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Record 2C of warming in November rings alarm on Earth’s stability, say scientists",
+      "link": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 19:37:19 GMT",
+      "scrape_timestamp": "2026-12-03T21:03:24.801173+00:00",
+      "content": "Pacific Ocean warming cycle fuels extreme events",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Scotland promises ‘world’s highest tax on private jets’",
+      "link": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 18:27:01 GMT",
+      "scrape_timestamp": "2026-12-03T21:03:25.201552+00:00",
+      "content": "The levy will reach almost £6,000 per passenger for flights on the largest planes",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kim Jong Un’s cynical but skilful game",
+      "link": "https://www.ft.com/content/1226e004-32a7-4a05-ad14-1c5134eb124c?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 18:23:18 GMT",
+      "scrape_timestamp": "2026-12-03T21:03:25.401738+00:00",
+      "content": "The nuclear-armed dictator is given the red-carpet treatment in China",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T20:03:57.158894+00:00",
+  "last_updated": "2026-12-03T21:03:43.365103+00:00",
   "metadata": {
-    "total_runs": 3497,
+    "total_runs": 3498,
     "sources": [
       "Financial Times"
     ],
