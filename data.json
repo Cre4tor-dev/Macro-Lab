@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "‘Jensanity’ erupts in Taiwan and China on Nvidia founder’s comeback",
-      "link": "https://www.ft.com/content/368c4526-a0ce-4951-a847-f039af2a51af?syn-25a6b1a6=1",
-      "published_date": "Thu, 26 Nov 2026 00:45:54 GMT",
-      "scrape_timestamp": "2026-11-26T01:03:04.546395+00:00",
-      "content": "Jensen Huang is among the few business leaders to straddle both sides of the Taiwan Strait",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Stocks advance in Asia after volatile US trading over AI risks",
-      "link": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679",
-      "published_date": "Thu, 26 Nov 2026 00:57:14 GMT",
-      "scrape_timestamp": "2026-11-26T02:03:38.466298+00:00",
-      "content": "Tech shares decline this month over fears over whether an AI boom can be sustained",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bank of Korea raises interest rates amid AI chip boom",
       "link": "https://www.ft.com/content/823af978-e22b-49a4-a2a1-52867a6520fa",
       "published_date": "Thu, 26 Nov 2026 02:27:04 GMT",
@@ -4300,11 +4278,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "English universities watchdog warns of 15% fall in foreign students",
+      "link": "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1",
+      "published_date": "Thu, 03 Dec 2026 00:01:02 GMT",
+      "scrape_timestamp": "2026-12-03T01:17:01.909591+00:00",
+      "content": "Regulator urges institutions to stop ‘over-optimistic’ financial planning as they face a hit of more than £1bn",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-03T00:10:33.413066+00:00",
+  "last_updated": "2026-12-03T01:17:19.483014+00:00",
   "metadata": {
-    "total_runs": 3477,
+    "total_runs": 3478,
     "sources": [
       "Financial Times"
     ],
