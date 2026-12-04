@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "From Jobs to Jensen: tech’s metamorphosis",
-      "link": "https://www.ft.com/content/5b10a0e6-aad6-403b-9f2e-23b5ca78897d",
-      "published_date": "Fri, 27 Nov 2026 15:10:17 GMT",
-      "scrape_timestamp": "2026-11-27T16:02:53.532333+00:00",
-      "content": "The Nvidia saga is part of a bigger, stranger story about Silicon Valley’s political transformation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russia set to criminalise sharing information about Ukrainian strikes",
-      "link": "https://www.ft.com/content/53a48a14-eadf-4fe3-bd33-9facd4c90266?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 15:16:07 GMT",
-      "scrape_timestamp": "2026-11-27T16:02:55.674066+00:00",
-      "content": "Moscow looks to extend wartime crackdown to pro-war bloggers and regular citizens posting about Kyiv’s drones hitting oil refineries",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Wave of cyber incidents rattles western economies",
       "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 16:19:21 GMT",
@@ -4366,11 +4344,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "BA owner braced for ruling in £500mn Avios tax case",
+      "link": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 15:04:07 GMT",
+      "scrape_timestamp": "2026-12-04T16:03:12.333313+00:00",
+      "content": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T15:03:02.509813+00:00",
+  "last_updated": "2026-12-04T16:03:30.419007+00:00",
   "metadata": {
-    "total_runs": 3516,
+    "total_runs": 3517,
     "sources": [
       "Financial Times"
     ],
