@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK Department for Work and Pensions hit by cyber incident",
-      "link": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 09:32:47 GMT",
-      "scrape_timestamp": "2026-11-27T10:03:05.734599+00:00",
-      "content": "Agency says it has taken some online services down but regular pension and benefit payments are not affected",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How do you solve a problem like the Met?",
-      "link": "https://www.ft.com/content/c9aefc31-fedc-489a-8b77-0547d7f6f29f?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 09:30:05 GMT",
-      "scrape_timestamp": "2026-11-27T10:03:05.934783+00:00",
-      "content": "Narrowing the focus of the UK’s largest police force may be the key triumph of Shabana Mahmood’s reforms",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Indonesia arrests three over alleged market manipulation",
       "link": "https://www.ft.com/content/50626b00-6d7b-47ac-b1f2-4b150ff9417e?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 10:54:42 GMT",
@@ -51,17 +29,6 @@
       "published_date": "Fri, 27 Nov 2026 10:21:13 GMT",
       "scrape_timestamp": "2026-11-27T11:02:33.105577+00:00",
       "content": "Letter addressed to prime minister says approving the project would ‘permanently damage our climate credentials’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Ladbrokes owner to settle Australia money laundering case",
-      "link": "https://www.ft.com/content/5fe8a858-6ed2-40f0-a0f3-e8742b7656aa?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 09:51:44 GMT",
-      "scrape_timestamp": "2026-11-27T11:02:33.305763+00:00",
-      "content": "Entain agrees preliminary settlement with financial crimes watchdog for $124mn over breaches of rules ahead of court hearing",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4355,11 +4322,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Quangos offer ministers a convenient alibi",
+      "link": "https://www.ft.com/content/c0dffc84-262d-44d4-85e6-2b367d1a828a?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 09:35:51 GMT",
+      "scrape_timestamp": "2026-12-04T10:03:02.074187+00:00",
+      "content": "Without ‘accountability sinks’, politicians might find it harder to act when they have nowhere to hide",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T09:03:26.006924+00:00",
+  "last_updated": "2026-12-04T10:03:18.664565+00:00",
   "metadata": {
-    "total_runs": 3510,
+    "total_runs": 3511,
     "sources": [
       "Financial Times"
     ],
