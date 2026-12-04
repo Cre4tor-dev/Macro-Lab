@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump’s Nvidia intervention has a cost for US stocks",
-      "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 18:26:25 GMT",
-      "scrape_timestamp": "2026-11-27T19:02:19.613084+00:00",
-      "content": "Political meddling has already rubbed some of the gloss off the dollar and US Treasuries. Now it is hitting equities",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI and the decryption nightmare",
-      "link": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 18:18:27 GMT",
-      "scrape_timestamp": "2026-11-27T19:02:19.813167+00:00",
-      "content": "New breakthroughs call for faster upgrades to security, not panic",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "OpenAI countersues Apple for stealing trade secrets",
-      "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 18:20:05 GMT",
-      "scrape_timestamp": "2026-11-27T19:02:20.613606+00:00",
-      "content": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Haircare tycoon Herman Mashaba named Johannesburg mayor",
-      "link": "https://www.ft.com/content/9cdc5817-0c7f-42d0-a6ae-bfd7006e4c9b?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 18:15:16 GMT",
-      "scrape_timestamp": "2026-11-27T19:02:21.773647+00:00",
-      "content": "Combative leader of ActionSA squeezes out pro-business Democratic Alliance after deal with ANC and two populist parties",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Canada upholds law barring public sector workers from wearing religious symbols",
       "link": "https://www.ft.com/content/240e1fe6-6c82-4d18-b73d-b0b52e7edae4?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 19:33:28 GMT",
@@ -62,17 +18,6 @@
       "published_date": "Fri, 27 Nov 2026 21:34:13 GMT",
       "scrape_timestamp": "2026-11-27T22:02:37.554296+00:00",
       "content": "Rating agency says political instability will make it harder for the country to tackle its public deficit",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Can AI crack encryption?",
-      "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 18:16:51 GMT",
-      "scrape_timestamp": "2026-11-28T00:06:53.703984+00:00",
-      "content": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4366,11 +4311,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 18:36:42 GMT",
+      "scrape_timestamp": "2026-12-04T19:02:23.209726+00:00",
+      "content": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India overhauls tax relief system for offshore transactions",
+      "link": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 18:24:24 GMT",
+      "scrape_timestamp": "2026-12-04T19:02:23.958598+00:00",
+      "content": "Narendra Modi’s government is trying to assuage overseas investors who were alarmed about a case involving US investment firm Tiger Global",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Stockpickers: Paragon Banking, Optima Health, On The Beach",
+      "link": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104",
+      "published_date": "Fri, 04 Dec 2026 18:00:11 GMT",
+      "scrape_timestamp": "2026-12-04T19:02:24.559165+00:00",
+      "content": "Our experts discuss which companies to buy, sell or hold this week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T18:03:22.075916+00:00",
+  "last_updated": "2026-12-04T19:02:41.533448+00:00",
   "metadata": {
-    "total_runs": 3519,
+    "total_runs": 3520,
     "sources": [
       "Financial Times"
     ],
