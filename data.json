@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "India’s electricity demand to rise fivefold in 25 years, says Suzlon’s Girish Tanti",
-      "link": "https://www.ft.com/content/a342f53c-c323-4fa1-bdc2-16d504c1dd10?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 01:30:01 GMT",
-      "scrape_timestamp": "2026-11-27T02:03:31.529565+00:00",
-      "content": "Renewables can match coal power for reliability at lower cost, insists wind power pioneer",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "An exiled former leader faces execution at home. Why does she want to go back?",
       "link": "https://www.ft.com/content/80ab796b-c870-4f82-b630-514acb72f6ec?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 04:00:58 GMT",
@@ -4311,11 +4300,99 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tata Steel forced to redraw acquisition of APL Apollo",
+      "link": "https://www.ft.com/content/82445675-6c87-4cfa-9113-627f209dca0b?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:30:01 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:44.058539+00:00",
+      "content": "Plus, the UK looks to Indian accountants",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s parliament is getting bigger. Will that make it more democratic?",
+      "link": "https://www.ft.com/content/f92c9a54-ef34-48c0-a7be-270175eb9f02?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:26:31 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:44.258708+00:00",
+      "content": "Narendra Modi hailed a sweeping expansion as a victory for women, but critics fear it will entrench BJP rule",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "English whisky makers search for identity in a crowded market",
+      "link": "https://www.ft.com/content/96f860e5-f353-4133-aa32-79ee5f58b77c?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:00:03 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:44.659137+00:00",
+      "content": "Industry has expanded quickly, but has also been hit by global pressures",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s thirst for whisky offers light in gloom for industry",
+      "link": "https://www.ft.com/content/c2fad4d7-55f8-47d0-a856-d8d8cc83f66c?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:00:03 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:44.859317+00:00",
+      "content": "Rising affluence, a young population and strong demand for premium spirits make the country attractive to local and global producers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bourbon whiskey pressures leave coopers over a barrel",
+      "link": "https://www.ft.com/content/b9d59fda-dab3-4e0f-aa6e-cc221a3d5744?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:45.059564+00:00",
+      "content": "Slowdown in demand for the spirit has a knock-on effect on sales of new and used casks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Whisky tourism lightens the mood for Scotch distillers",
+      "link": "https://www.ft.com/content/fd96affb-d0f2-491d-ad4d-64e4cd7e3958?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:45.259738+00:00",
+      "content": "Tours and experiences are helping the industry to weather the downturn while their stocks mature",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Distillers face up to a global whisky problem",
+      "link": "https://www.ft.com/content/ef6f325b-83fc-45f8-989c-34ec0adeeebd?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:45.459937+00:00",
+      "content": "A painful confluence of supply glut, higher costs and lower demand is forcing producers to pare back operations",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Whisky buyers seek out rare drams in Asia and US",
+      "link": "https://www.ft.com/content/0fca7faa-b0d4-4afc-9845-19e839b67b90?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
+      "scrape_timestamp": "2026-12-04T02:03:45.660122+00:00",
+      "content": "After a fall in prices over the past few years, there are signs demand is recovering for scarce ultra-premium bottles",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T01:25:54.204453+00:00",
+  "last_updated": "2026-12-04T02:04:02.361951+00:00",
   "metadata": {
-    "total_runs": 3502,
+    "total_runs": 3503,
     "sources": [
       "Financial Times"
     ],
