@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Hong Kong seeks to lure sovereign wealth funds with tax breaks",
-      "link": "https://www.ft.com/content/0285a2eb-5312-443d-bd60-b094af9575b1?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 06:47:12 GMT",
-      "scrape_timestamp": "2026-11-27T07:03:12.634137+00:00",
-      "content": "Move comes after some global investors pulled out or scaled back teams in Asian financial hub",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘It’s not nation versus nation. It’s hyperscaler versus hyperscaler’",
-      "link": "https://www.ft.com/content/698d29bd-490b-41ef-a3e3-20edc2b591f7?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 06:30:02 GMT",
-      "scrape_timestamp": "2026-11-27T07:03:12.834376+00:00",
-      "content": "Mining billionaire Robert Friedland on copper and war",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Sky-high WiFi will give airlines a shortlived boost",
       "link": "https://www.ft.com/content/8a8d973e-e476-4578-80a9-26e9c6e5f912?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 07:11:05 GMT",
@@ -4366,11 +4344,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Indonesia and MSCI",
+      "link": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 06:30:03 GMT",
+      "scrape_timestamp": "2026-12-04T07:03:02.609550+00:00",
+      "content": "Is the cart going before the horse?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Immigration high on the agenda for Spain’s rightwing coalition talks",
+      "link": "https://www.ft.com/content/831bedc8-ff28-429e-aea4-5e5646debc29?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 06:00:03 GMT",
+      "scrape_timestamp": "2026-12-04T07:03:02.809721+00:00",
+      "content": "Also in this newsletter: Brussels set to delay application of post-Brexit EV trade rules",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T06:05:11.146827+00:00",
+  "last_updated": "2026-12-04T07:03:20.346610+00:00",
   "metadata": {
-    "total_runs": 3507,
+    "total_runs": 3508,
     "sources": [
       "Financial Times"
     ],
