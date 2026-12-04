@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Inflation and interest rates tracker: see how your country compares",
-      "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 13:39:05 GMT",
-      "scrape_timestamp": "2026-11-27T14:03:03.842192+00:00",
-      "content": "Explore the latest data through interactive charts",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The reforms the NHS needs (and those it doesn’t)",
-      "link": "https://www.ft.com/content/901cc148-f3ed-460b-b2ed-8024f9ddff1d",
-      "published_date": "Fri, 27 Nov 2026 13:27:45 GMT",
-      "scrape_timestamp": "2026-11-27T14:03:04.042327+00:00",
-      "content": "Different age groups make totally different demands on healthcare — here’s what I learnt in adapting how the London Ambulance Service responds",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "EU weighs tighter export controls to prevent battery waste going to China",
-      "link": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 13:26:26 GMT",
-      "scrape_timestamp": "2026-11-27T14:03:04.242506+00:00",
-      "content": "‘Black mass’ containing key minerals is often processed abroad and the extracted metals re-exported to Europe",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Brexit bear traps for Labour, Tories and Reform",
-      "link": "https://www.ft.com/content/8de00d12-8965-41e0-929a-76e80b1ada8e?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 13:13:04 GMT",
-      "scrape_timestamp": "2026-11-27T14:03:04.642858+00:00",
-      "content": "Plus, influencer row engulfs No 10",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "From Jobs to Jensen: tech’s metamorphosis",
       "link": "https://www.ft.com/content/5b10a0e6-aad6-403b-9f2e-23b5ca78897d",
       "published_date": "Fri, 27 Nov 2026 15:10:17 GMT",
@@ -4344,11 +4300,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US economy unexpectedly loses 6,000 jobs in November",
+      "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 13:31:29 GMT",
+      "scrape_timestamp": "2026-12-04T14:03:08.431883+00:00",
+      "content": "Report comes ahead of Federal Reserve meeting next week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Buffett’s ‘one of a kind’ example for investors",
+      "link": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 12:56:52 GMT",
+      "scrape_timestamp": "2026-12-04T14:03:09.032527+00:00",
+      "content": "Calling the Berkshire Hathaway sage the best is a significant understatement",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham’s AI tipping point",
+      "link": "https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 13:35:48 GMT",
+      "scrape_timestamp": "2026-12-04T14:03:11.253261+00:00",
+      "content": "Plus, a curriculum shake-up and ‘micro’ cost of living measures",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK housebuilders are paying the price for fire safety foot-dragging",
+      "link": "https://www.ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 12:53:43 GMT",
+      "scrape_timestamp": "2026-12-04T14:03:11.653868+00:00",
+      "content": "Groups have underestimated the extent of problems that emerged after the Grenfell tragedy and have been slow to take action",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T13:03:15.014290+00:00",
+  "last_updated": "2026-12-04T14:03:28.680269+00:00",
   "metadata": {
-    "total_runs": 3514,
+    "total_runs": 3515,
     "sources": [
       "Financial Times"
     ],
