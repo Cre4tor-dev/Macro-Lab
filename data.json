@@ -4388,11 +4388,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
+      "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 22:28:41 GMT",
+      "scrape_timestamp": "2026-12-04T23:02:42.862006+00:00",
+      "content": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T22:02:59.117055+00:00",
+  "last_updated": "2026-12-04T23:03:03.428772+00:00",
   "metadata": {
-    "total_runs": 3523,
+    "total_runs": 3524,
     "sources": [
       "Financial Times"
     ],
