@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Wave of cyber incidents rattles western economies",
-      "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 16:19:21 GMT",
-      "scrape_timestamp": "2026-11-27T17:02:30.902089+00:00",
-      "content": "UK Department for Work and Pensions, Fifa and the US Treasury among institutions hit by outages as concerns grow over threat from AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mélenchon takes aim at Germany in Berlin campaign stop",
-      "link": "https://www.ft.com/content/6689598a-47f2-41b3-92d7-e5c234914c5b?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 16:45:39 GMT",
-      "scrape_timestamp": "2026-11-27T17:02:33.010589+00:00",
-      "content": "Far-left presidential candidate has increased his attacks on France’s neighbour and closest ally",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI caramba",
-      "link": "https://www.ft.com/content/9c54e827-3786-4bad-ae06-f9a3f31fcab5",
-      "published_date": "Fri, 27 Nov 2026 16:30:05 GMT",
-      "scrape_timestamp": "2026-11-27T17:02:33.410881+00:00",
-      "content": "We may need to start thinking about the impact a bear market in US tech stocks would have on the real economy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump’s Nvidia intervention has a cost for US stocks",
       "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 18:26:25 GMT",
@@ -4355,11 +4322,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Treading water",
+      "link": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
+      "published_date": "Fri, 04 Dec 2026 16:44:29 GMT",
+      "scrape_timestamp": "2026-12-04T17:02:38.693041+00:00",
+      "content": "This week’s data will not deter the Fed and ECB from delivering well-signposted rate rises at their December meetings",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nato simulates massive co-ordinated cyber attack on Europe",
+      "link": "https://www.ft.com/content/e3c959c0-9501-4404-b3a4-473e6b1c2826?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 16:44:18 GMT",
+      "scrape_timestamp": "2026-12-04T17:02:38.893181+00:00",
+      "content": "Alliance staged record cyber exercise in Estonia to prepare for potential destructive hacks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T16:03:30.419007+00:00",
+  "last_updated": "2026-12-04T17:02:56.278488+00:00",
   "metadata": {
-    "total_runs": 3517,
+    "total_runs": 3518,
     "sources": [
       "Financial Times"
     ],
