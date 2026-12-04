@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "An exiled former leader faces execution at home. Why does she want to go back?",
-      "link": "https://www.ft.com/content/80ab796b-c870-4f82-b630-514acb72f6ec?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 04:00:58 GMT",
-      "scrape_timestamp": "2026-11-27T05:02:46.621431+00:00",
-      "content": "Ousted as Bangladesh’s prime minister two years ago, Sheikh Hasina says she will return next month despite being sentenced in absentia to death",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tech stocks regain ground at end of volatile trading week",
       "link": "https://www.ft.com/content/fedc6392-ad25-43e4-9d9f-20216cbf331e?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 04:31:57 GMT",
@@ -4390,9 +4379,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T03:03:50.074435+00:00",
+  "last_updated": "2026-12-04T04:03:13.596694+00:00",
   "metadata": {
-    "total_runs": 3504,
+    "total_runs": 3505,
     "sources": [
       "Financial Times"
     ],
