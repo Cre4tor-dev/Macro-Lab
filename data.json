@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "First principles to cling to when markets convulse",
-      "link": "https://www.ft.com/content/839c7d2c-adad-4e70-9abd-3cd5bdf5e09e?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 12:32:08 GMT",
-      "scrape_timestamp": "2026-11-27T13:02:48.070721+00:00",
-      "content": "If you haven’t a clue what to do right now, stick to the investment basics",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Inflation and interest rates tracker: see how your country compares",
       "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 13:39:05 GMT",
@@ -161,17 +150,6 @@
       "published_date": "Fri, 27 Nov 2026 17:29:29 GMT",
       "scrape_timestamp": "2026-11-27T19:02:21.973814+00:00",
       "content": "US group pursues company owned by Searchlight Capital and Canada’s BCI in push to boost its presence in New England region",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Former UK Supreme Court justice Jonathan Sumption: ‘We never got back control’",
-      "link": "https://www.ft.com/content/97f1dda5-2219-4e14-a716-569aab163e08?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 12:30:04 GMT",
-      "scrape_timestamp": "2026-11-27T19:02:24.175047+00:00",
-      "content": "The barrister and medieval historian on the fragility of democracy, the folly of Brexit and why politicians need to learn from the past",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4333,11 +4311,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China steps up to avoid UN climate science body running out of funding",
+      "link": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 12:38:49 GMT",
+      "scrape_timestamp": "2026-12-04T13:02:56.847084+00:00",
+      "content": "‘We won a battle but we have not won the war,’ diplomat warns over IPCC fight",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Economist John Van Reenen: ‘The UK has a lot of strengths. It’s just that we’re under-exploiting them’",
+      "link": "https://www.ft.com/content/f59c350a-6b03-4671-9da7-ee7f78bb7874?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 12:30:02 GMT",
+      "scrape_timestamp": "2026-12-04T13:02:57.047275+00:00",
+      "content": "The LSE professor and government adviser on managing innovation — and why Britain could be well placed to benefit from AI",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How I defeated Lord Vol-demort in November",
+      "link": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 12:00:03 GMT",
+      "scrape_timestamp": "2026-12-04T13:02:57.647873+00:00",
+      "content": "For equities, it was one of the most volatile months in half a decade",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T12:03:50.792261+00:00",
+  "last_updated": "2026-12-04T13:03:15.014290+00:00",
   "metadata": {
-    "total_runs": 3513,
+    "total_runs": 3514,
     "sources": [
       "Financial Times"
     ],
