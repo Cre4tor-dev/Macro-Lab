@@ -4344,11 +4344,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+      "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 19:22:10 GMT",
+      "scrape_timestamp": "2026-12-04T21:02:43.445065+00:00",
+      "content": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T20:03:03.894944+00:00",
+  "last_updated": "2026-12-04T21:03:02.843853+00:00",
   "metadata": {
-    "total_runs": 3521,
+    "total_runs": 3522,
     "sources": [
       "Financial Times"
     ],
