@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Lula names banker as Brazil finance minister in attempt to calm markets",
-      "link": "https://www.ft.com/content/94f93408-476b-479c-be0e-d7f7942f9491?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 00:59:07 GMT",
-      "scrape_timestamp": "2026-11-27T02:03:31.032246+00:00",
-      "content": "Luiz Carlos Trabuco’s appointment follows a sell-off in the country’s assets",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "India’s electricity demand to rise fivefold in 25 years, says Suzlon’s Girish Tanti",
       "link": "https://www.ft.com/content/a342f53c-c323-4fa1-bdc2-16d504c1dd10?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 01:30:01 GMT",
@@ -4300,11 +4289,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+      "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 01:02:35 GMT",
+      "scrape_timestamp": "2026-12-04T01:25:34.428302+00:00",
+      "content": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tesla chair points to ‘progress’ on SpaceX merger",
+      "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 00:04:38 GMT",
+      "scrape_timestamp": "2026-12-04T01:25:35.229140+00:00",
+      "content": "Robyn Denholm cautions that there is no ‘guarantee’ the deal will succeed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T00:08:46.804463+00:00",
+  "last_updated": "2026-12-04T01:25:54.204453+00:00",
   "metadata": {
-    "total_runs": 3501,
+    "total_runs": 3502,
     "sources": [
       "Financial Times"
     ],
