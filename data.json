@@ -4344,11 +4344,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "We know what works in schools: this government plan is not it",
+      "link": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
+      "published_date": "Fri, 04 Dec 2026 14:50:50 GMT",
+      "scrape_timestamp": "2026-12-04T15:02:44.451692+00:00",
+      "content": "Powell’s proposed curriculum changes will cloud the clear focus on high academic standards which secured a better education for England’s young people",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hizbollah stages protests across Lebanon over disarmament drive",
+      "link": "https://www.ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 14:38:27 GMT",
+      "scrape_timestamp": "2026-12-04T15:02:44.651897+00:00",
+      "content": "Demonstrators block roads and clash with security forces in growing stand-off over  government push to disarm militant group",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T14:03:28.680269+00:00",
+  "last_updated": "2026-12-04T15:03:02.509813+00:00",
   "metadata": {
-    "total_runs": 3515,
+    "total_runs": 3516,
     "sources": [
       "Financial Times"
     ],
