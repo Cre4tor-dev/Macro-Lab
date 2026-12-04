@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "French economy shrinks 0.2% in third quarter",
-      "link": "https://www.ft.com/content/5325ace3-d69a-4686-acb6-2f06de6afd11?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 08:19:11 GMT",
-      "scrape_timestamp": "2026-11-27T09:02:54.225822+00:00",
-      "content": "Quarterly GDP reduction was worse than initially estimated",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK Department for Work and Pensions hit by cyber incident",
       "link": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 09:32:47 GMT",
@@ -4355,11 +4344,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic to join Nasdaq 100 in December",
+      "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "published_date": "Fri, 04 Dec 2026 08:03:12 GMT",
+      "scrape_timestamp": "2026-12-04T09:03:06.530114+00:00",
+      "content": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T08:03:32.034529+00:00",
+  "last_updated": "2026-12-04T09:03:26.006924+00:00",
   "metadata": {
-    "total_runs": 3509,
+    "total_runs": 3510,
     "sources": [
       "Financial Times"
     ],
