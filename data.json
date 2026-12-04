@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Indonesia arrests three over alleged market manipulation",
-      "link": "https://www.ft.com/content/50626b00-6d7b-47ac-b1f2-4b150ff9417e?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 10:54:42 GMT",
-      "scrape_timestamp": "2026-11-27T11:02:32.705203+00:00",
-      "content": "Move follows MSCI’s threat to downgrade country to standalone market status",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "If we say the pay, let’s say the pension",
-      "link": "https://www.ft.com/content/bc44826f-2c9c-4f3e-a065-72e64d14ee84?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 10:54:25 GMT",
-      "scrape_timestamp": "2026-11-27T11:02:32.905411+00:00",
-      "content": "Disclosing pension contributions on job ads would get people talking about their retirement prospects",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "92 Labour MPs call for Rosebank oilfield to be rejected",
-      "link": "https://www.ft.com/content/76befc28-cba3-4c9b-bdc3-cced4b304ab1?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 10:21:13 GMT",
-      "scrape_timestamp": "2026-11-27T11:02:33.105577+00:00",
-      "content": "Letter addressed to prime minister says approving the project would ‘permanently damage our climate credentials’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Japanese carmakers’ sales collapse amid China market plunge",
       "link": "https://www.ft.com/content/f627ff39-58e4-4def-8e79-794d3dc2996b?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 11:31:30 GMT",
@@ -4333,11 +4300,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
+      "link": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 10:00:04 GMT",
+      "scrape_timestamp": "2026-12-04T11:02:35.090180+00:00",
+      "content": "Paris-based forecaster says artificial intelligence can cause ‘real-world harm’ even as it is driving global economic growth",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK’s growth upgraded most of any G7 country",
+      "link": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 10:00:04 GMT",
+      "scrape_timestamp": "2026-12-04T11:02:37.934448+00:00",
+      "content": "OECD now expects GDP to expand 1.6% this year despite Iran war",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T10:03:18.664565+00:00",
+  "last_updated": "2026-12-04T11:02:55.150970+00:00",
   "metadata": {
-    "total_runs": 3511,
+    "total_runs": 3512,
     "sources": [
       "Financial Times"
     ],
