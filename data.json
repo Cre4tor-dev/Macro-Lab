@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Sky-high WiFi will give airlines a shortlived boost",
-      "link": "https://www.ft.com/content/8a8d973e-e476-4578-80a9-26e9c6e5f912?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 07:11:05 GMT",
-      "scrape_timestamp": "2026-11-27T08:03:20.767385+00:00",
-      "content": "What seems like an upgrade will soon be an everyday expectation, much like hotel WiFis",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "French economy shrinks 0.2% in third quarter",
       "link": "https://www.ft.com/content/5325ace3-d69a-4686-acb6-2f06de6afd11?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 08:19:11 GMT",
@@ -4368,9 +4357,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T07:03:20.346610+00:00",
+  "last_updated": "2026-12-04T08:03:32.034529+00:00",
   "metadata": {
-    "total_runs": 3508,
+    "total_runs": 3509,
     "sources": [
       "Financial Times"
     ],
