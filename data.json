@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Japanese carmakers’ sales collapse amid China market plunge",
-      "link": "https://www.ft.com/content/f627ff39-58e4-4def-8e79-794d3dc2996b?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 11:31:30 GMT",
-      "scrape_timestamp": "2026-11-27T12:03:39.797923+00:00",
-      "content": "Nissan’s October sales in the country tumbled 67%, the lowest monthly figure since the Covid-19 pandemic",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Hostility to immigration threatens Europe’s future",
-      "link": "https://www.ft.com/content/cbfea4ac-ea67-46d2-b5a2-a36a0794b3fe?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 11:16:10 GMT",
-      "scrape_timestamp": "2026-11-27T12:03:39.998089+00:00",
-      "content": "A defeat for Pedro Sánchez in Spain’s election will remove the EU’s last loud voice in favour of liberal policy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "First principles to cling to when markets convulse",
       "link": "https://www.ft.com/content/839c7d2c-adad-4e70-9abd-3cd5bdf5e09e?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 12:32:08 GMT",
       "scrape_timestamp": "2026-11-27T13:02:48.070721+00:00",
       "content": "If you haven’t a clue what to do right now, stick to the investment basics",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "London is playing a game of penthouse one-upmanship",
-      "link": "https://www.ft.com/content/55d25c66-4405-4698-8fc9-9516010bd7fb",
-      "published_date": "Fri, 27 Nov 2026 12:00:05 GMT",
-      "scrape_timestamp": "2026-11-27T13:02:50.911590+00:00",
-      "content": "A raft of huge new top-level homes is on the market, the size of which we may never see again. And with picky buyers and a tricky market, developers are pulling out all the stops",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4322,11 +4289,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The humbling of Jensen Huang",
+      "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 11:00:31 GMT",
+      "scrape_timestamp": "2026-12-04T12:03:31.543895+00:00",
+      "content": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘GTA VI’ sparks outrage in China over Taiwanese flag",
+      "link": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 10:55:47 GMT",
+      "scrape_timestamp": "2026-12-04T12:03:32.544877+00:00",
+      "content": "Blockbuster video game is latest in list of foreign properties to offend Chinese censors",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+      "link": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 11:47:35 GMT",
+      "scrape_timestamp": "2026-12-04T12:03:33.230552+00:00",
+      "content": "Authorities say propellant detonated at Soviet-era atomic research facility, but no fissile materials were affected",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "New York companies splash out on luxury loos in office amenity boom",
+      "link": "https://www.ft.com/content/1548f9ac-ec16-4b0f-8e6f-399f0ad12016?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 11:00:04 GMT",
+      "scrape_timestamp": "2026-12-04T12:03:33.630852+00:00",
+      "content": "Designers, architects and real estate executives say groups are spending large sums to upgrade restrooms",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T11:02:55.150970+00:00",
+  "last_updated": "2026-12-04T12:03:50.792261+00:00",
   "metadata": {
-    "total_runs": 3512,
+    "total_runs": 3513,
     "sources": [
       "Financial Times"
     ],
