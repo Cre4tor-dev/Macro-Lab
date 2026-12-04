@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "S&P cuts France outlook to negative",
-      "link": "https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 21:34:13 GMT",
-      "scrape_timestamp": "2026-11-27T22:02:37.554296+00:00",
-      "content": "Rating agency says political instability will make it harder for the country to tackle its public deficit",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The Chinese car champion turning to police and nurse robots",
       "link": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1",
       "published_date": "Sat, 28 Nov 2026 01:00:07 GMT",
@@ -4355,11 +4344,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
+      "link": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 18:00:11 GMT",
+      "scrape_timestamp": "2026-12-04T22:02:38.633756+00:00",
+      "content": "The smooth-talking Frenchman has been tasked with reviving momentum at LVMH’s crown jewel",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "YouTube to stop paying subscription royalties for AI-made music",
+      "link": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 21:34:18 GMT",
+      "scrape_timestamp": "2026-12-04T22:02:39.834887+00:00",
+      "content": "Platform says ‘low-effort music’ has been drawing money away from artists",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US Supreme Court allows firing squad execution of former soldier",
+      "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 20:47:13 GMT",
+      "scrape_timestamp": "2026-12-04T22:02:41.180108+00:00",
+      "content": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+      "link": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 20:16:00 GMT",
+      "scrape_timestamp": "2026-12-04T22:02:41.380290+00:00",
+      "content": "Brazilian president’s policy shift escalates fight with Argentina over the South American customs bloc’s future",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T21:03:02.843853+00:00",
+  "last_updated": "2026-12-04T22:02:59.117055+00:00",
   "metadata": {
-    "total_runs": 3522,
+    "total_runs": 3523,
     "sources": [
       "Financial Times"
     ],
