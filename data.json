@@ -46,17 +46,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Verizon in talks over $6bn deal for Fidium to boost broadband footprint",
-      "link": "https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 17:29:29 GMT",
-      "scrape_timestamp": "2026-11-27T19:02:21.973814+00:00",
-      "content": "US group pursues company owned by Searchlight Capital and Canada’s BCI in push to boost its presence in New England region",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Canada upholds law barring public sector workers from wearing religious symbols",
       "link": "https://www.ft.com/content/240e1fe6-6c82-4d18-b73d-b0b52e7edae4?syn-25a6b1a6=1",
       "published_date": "Fri, 27 Nov 2026 19:33:28 GMT",
@@ -4344,11 +4333,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The meaning of Warren Buffett",
+      "link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 17:45:10 GMT",
+      "scrape_timestamp": "2026-12-04T18:03:03.131323+00:00",
+      "content": "An American icon leaves enduring lessons for business and society",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
+      "link": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 17:04:25 GMT",
+      "scrape_timestamp": "2026-12-04T18:03:03.932162+00:00",
+      "content": "Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+      "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+      "published_date": "Fri, 04 Dec 2026 17:37:31 GMT",
+      "scrape_timestamp": "2026-12-04T18:03:04.970338+00:00",
+      "content": "US president defends the Nvidia chief executive after a bruising hearing in Congress",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T17:02:56.278488+00:00",
+  "last_updated": "2026-12-04T18:03:22.075916+00:00",
   "metadata": {
-    "total_runs": 3518,
+    "total_runs": 3519,
     "sources": [
       "Financial Times"
     ],
