@@ -4377,11 +4377,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US military executes Fort Hood murderer by firing squad",
+      "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 20:04:42 GMT",
+      "scrape_timestamp": "2026-12-05T21:02:32.275261+00:00",
+      "content": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T20:03:04.441560+00:00",
+  "last_updated": "2026-12-05T21:02:49.556392+00:00",
   "metadata": {
-    "total_runs": 3545,
+    "total_runs": 3546,
     "sources": [
       "Financial Times"
     ],
