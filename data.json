@@ -13,28 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "The  ‘diehard separatist’ shaking up Taipei’s election",
-      "link": "https://www.ft.com/content/1953fdc7-b061-4a0c-86c5-5ffd00ebcec4?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 23:50:03 GMT",
-      "scrape_timestamp": "2026-11-28T01:02:51.600006+00:00",
-      "content": "Local polls across Taiwan are a test of support for the governing DPP ahead of crucial presidential vote in 2028",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "South Africa’s credit rating upgraded after years of economic stagnation",
-      "link": "https://www.ft.com/content/892ffe2f-1641-4e3d-b0d6-2693ca15cc95?syn-25a6b1a6=1",
-      "published_date": "Fri, 27 Nov 2026 23:13:58 GMT",
-      "scrape_timestamp": "2026-11-28T01:02:51.800271+00:00",
-      "content": "S&amp;P says Pretoria’s ‘fiscal performance has consistently outperformed budget targets’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Copper thieves prey on Japan’s ancient shrines in AI frenzy",
       "link": "https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1",
       "published_date": "Sat, 28 Nov 2026 01:01:26 GMT",
@@ -4401,9 +4379,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-04T23:03:03.428772+00:00",
+  "last_updated": "2026-12-05T00:07:06.646313+00:00",
   "metadata": {
-    "total_runs": 3524,
+    "total_runs": 3525,
     "sources": [
       "Financial Times"
     ],
