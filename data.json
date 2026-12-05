@@ -4377,11 +4377,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+      "link": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 15:37:42 GMT",
+      "scrape_timestamp": "2026-12-05T16:02:44.281948+00:00",
+      "content": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fans delay Manchester United match by blocking team in at training ground",
+      "link": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 15:19:48 GMT",
+      "scrape_timestamp": "2026-12-05T16:02:44.682346+00:00",
+      "content": "Police say they are present at an ‘ongoing protest’ as team says game delayed due to ‘unforeseen circumstances’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T15:03:14.928796+00:00",
+  "last_updated": "2026-12-05T16:03:03.400660+00:00",
   "metadata": {
-    "total_runs": 3540,
+    "total_runs": 3541,
     "sources": [
       "Financial Times"
     ],
