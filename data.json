@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The Chinese car champion turning to police and nurse robots",
-      "link": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 01:00:07 GMT",
-      "scrape_timestamp": "2026-11-28T01:02:51.399692+00:00",
-      "content": "Jaecoo owner Chery tries to make up lost ground after coming late to EV revolution",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Copper thieves prey on Japan’s ancient shrines in AI frenzy",
-      "link": "https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 01:01:26 GMT",
-      "scrape_timestamp": "2026-11-28T03:02:55.837416+00:00",
-      "content": "Priests forced to abandon tradition and favour cheaper steel to repair roofs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "AI agents are coming for big business",
       "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
       "published_date": "Sat, 28 Nov 2026 05:00:14 GMT",
@@ -4377,11 +4355,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 00:15:11 GMT",
+      "scrape_timestamp": "2026-12-05T01:02:38.309365+00:00",
+      "content": "Donald Trump confirmed incident near Strait of Hormuz but did not say if the plane had been shot down",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T00:07:06.646313+00:00",
+  "last_updated": "2026-12-05T01:02:58.002895+00:00",
   "metadata": {
-    "total_runs": 3525,
+    "total_runs": 3526,
     "sources": [
       "Financial Times"
     ],
