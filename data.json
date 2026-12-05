@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "El Guapo’s last gasp?",
-      "link": "https://www.ft.com/content/19dd970c-6258-49ad-8f2d-df90bff90ef2?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 11:00:02 GMT",
-      "scrape_timestamp": "2026-11-28T11:02:36.413144+00:00",
-      "content": "The polls look grim for Pedro Sánchez — but a rightwing coalition won’t be smooth sailing if his opponents triumph",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
-      "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 10:14:12 GMT",
-      "scrape_timestamp": "2026-11-28T11:02:36.613315+00:00",
-      "content": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The outsider from Cannes shaking up France’s presidential race",
       "link": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9?syn-25a6b1a6=1",
       "published_date": "Sat, 28 Nov 2026 12:00:03 GMT",
@@ -4377,11 +4355,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+      "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 09:50:43 GMT",
+      "scrape_timestamp": "2026-12-05T11:02:22.616534+00:00",
+      "content": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US gun sales surge after Democratic sweep of midterm elections",
+      "link": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f",
+      "published_date": "Sat, 05 Dec 2026 11:00:08 GMT",
+      "scrape_timestamp": "2026-12-05T11:02:24.063419+00:00",
+      "content": "Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T10:03:06.750619+00:00",
+  "last_updated": "2026-12-05T11:02:42.477348+00:00",
   "metadata": {
-    "total_runs": 3535,
+    "total_runs": 3536,
     "sources": [
       "Financial Times"
     ],
