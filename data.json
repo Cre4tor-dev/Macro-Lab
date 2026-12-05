@@ -4344,11 +4344,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The rise of the populist right is not a mystery",
+      "link": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:15 GMT",
+      "scrape_timestamp": "2026-12-05T06:04:15.380045+00:00",
+      "content": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Suffer more to savour more",
+      "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:00:57 GMT",
+      "scrape_timestamp": "2026-12-05T06:04:15.580228+00:00",
+      "content": "The case for winter and other hardships",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T05:03:20.569881+00:00",
+  "last_updated": "2026-12-05T06:04:35.338623+00:00",
   "metadata": {
-    "total_runs": 3530,
+    "total_runs": 3531,
     "sources": [
       "Financial Times"
     ],
