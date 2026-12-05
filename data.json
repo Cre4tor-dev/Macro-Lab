@@ -4388,11 +4388,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+      "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 21:31:08 GMT",
+      "scrape_timestamp": "2026-12-05T22:02:26.676906+00:00",
+      "content": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+      "link": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 20:00:16 GMT",
+      "scrape_timestamp": "2026-12-05T22:02:27.716702+00:00",
+      "content": "Carmaker will invest  €7bn in its vehicle assembly and component facilities",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T21:02:49.556392+00:00",
+  "last_updated": "2026-12-05T22:02:43.470994+00:00",
   "metadata": {
-    "total_runs": 3546,
+    "total_runs": 3547,
     "sources": [
       "Financial Times"
     ],
