@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The Russian billionaire with a secret stake in Tether",
-      "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 17:00:05 GMT",
-      "scrape_timestamp": "2026-11-28T18:03:01.394525+00:00",
-      "content": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
       "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
       "published_date": "Sat, 28 Nov 2026 18:05:51 GMT",
@@ -4401,9 +4390,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T16:03:03.400660+00:00",
+  "last_updated": "2026-12-05T17:02:37.180182+00:00",
   "metadata": {
-    "total_runs": 3541,
+    "total_runs": 3542,
     "sources": [
       "Financial Times"
     ],
