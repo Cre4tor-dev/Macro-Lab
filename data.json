@@ -4377,11 +4377,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia filing delay raises new questions for chip group",
+      "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 02:50:21 GMT",
+      "scrape_timestamp": "2026-12-05T03:02:40.575320+00:00",
+      "content": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T02:03:38.114087+00:00",
+  "last_updated": "2026-12-05T03:03:02.816306+00:00",
   "metadata": {
-    "total_runs": 3527,
+    "total_runs": 3528,
     "sources": [
       "Financial Times"
     ],
