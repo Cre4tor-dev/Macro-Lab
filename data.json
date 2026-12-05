@@ -2,171 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "AI agents are coming for big business",
-      "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:14 GMT",
-      "scrape_timestamp": "2026-11-28T06:04:25.660617+00:00",
-      "content": "The technology could unleash much greater competition. But users are wary of giving away too much",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘Only in America’ and other good lies",
-      "link": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "scrape_timestamp": "2026-11-28T06:04:25.860799+00:00",
-      "content": "Diverse societies need noble myths to keep them whole",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Pedro Sánchez: the partisan warrior fighting to the last",
-      "link": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "scrape_timestamp": "2026-11-28T06:04:26.060992+00:00",
-      "content": "Spain’s socialist prime minister is a political survivor — but anger over migration and housing could mark the end of his tenure",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-      "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "scrape_timestamp": "2026-11-28T06:04:26.261191+00:00",
-      "content": "At least six vessels have been victims of ‘double tapping’ in the past two months",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US military repelled drones at RAF base",
-      "link": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "scrape_timestamp": "2026-11-28T06:04:26.461347+00:00",
-      "content": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The mathematicians living through an AI revolution",
-      "link": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:44.669788+00:00",
-      "content": "Startling digitally assisted discoveries have raised questions about the future of human experts in the field",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Five US multinationals pay more tax to Ireland than anywhere else",
-      "link": "https://www.ft.com/content/ec489542-0968-45d7-9dd7-985ad679f9b2?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:15 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:45.871027+00:00",
-      "content": "New analysis highlights the extent to which Dublin has become ‘the tax office of corporate America’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Row erupts over plan to make next NHS chief one of highest-paid civil servants",
-      "link": "https://www.ft.com/content/7167cdb4-d905-44ea-bee8-0d686e375fae?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:46.972552+00:00",
-      "content": "NHS England says it has not been able to advertise the role amid finger-pointing in government departments",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
-      "link": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:47.172750+00:00",
-      "content": "Smaller operators initially won a quarter of quotas, but their share dwindled to less than 1 per cent in 2025",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How to get more UK money into UK equity markets",
-      "link": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:47.573110+00:00",
-      "content": "A run of US outperformance hasn’t helped, but over five years, the FTSE 100 is up 80 per cent versus 68 per cent for the S&amp;P 500",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "What’s really behind the sex recession?",
-      "link": "https://www.ft.com/content/2771d3f4-f6c3-4a50-a8e7-24e0fa919648?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:47.773274+00:00",
-      "content": "As young people struggle to navigate relationships, we might be looking at a lack of opportunity rather than libido",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Sadiq Khan backs plan to pedestrianise London’s Regent Street",
-      "link": "https://www.ft.com/content/605c45de-1cdc-43b6-85d1-59fda64f5bf0?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:48.173633+00:00",
-      "content": "The success of the Oxford Street traffic ban has led to calls for the wider transformation of the West End",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Falling student numbers will hit property markets all over the UK",
-      "link": "https://www.ft.com/content/12760b28-2a70-4671-985b-45e00746cc29",
-      "published_date": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:48.373787+00:00",
-      "content": "The student boom helped transform housing in university towns and cities — now the tide is turning",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Short cuts: Lufthansa’s snarky clothing line and the ‘world’s southernmost’ hotel",
-      "link": "https://www.ft.com/content/b792f63f-6363-4df0-8063-38417ef6db99?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:25 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:48.573948+00:00",
-      "content": "The German airline launches a ‘travel etiquette collection’ while Silversea opens a hotel that sets a record for latitude — or does it?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Millions of pension scheme members eye growing UK plan surpluses",
-      "link": "https://www.ft.com/content/f1249918-b0f0-4db4-96f1-549fe94b51cd?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 05:00:25 GMT",
-      "scrape_timestamp": "2026-11-28T07:02:48.774101+00:00",
-      "content": "Defined benefit scheme trustees to be given new options",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "El Guapo’s last gasp?",
       "link": "https://www.ft.com/content/19dd970c-6258-49ad-8f2d-df90bff90ef2?syn-25a6b1a6=1",
       "published_date": "Sat, 28 Nov 2026 11:00:02 GMT",
@@ -205,17 +40,6 @@
       "published_date": "Sat, 28 Nov 2026 14:50:41 GMT",
       "scrape_timestamp": "2026-11-28T15:02:35.720246+00:00",
       "content": "The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president’s re-election hopes",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The little court that’s never been busier. Or under more pressure",
-      "link": "https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe",
-      "published_date": "Sat, 28 Nov 2026 05:00:25 GMT",
-      "scrape_timestamp": "2026-11-28T17:02:20.218006+00:00",
-      "content": "Critics are determined to dismantle it but the ICC’s trial of former Philippines president Rodrigo Duterte is the biggest in its history",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4388,11 +4212,143 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+      "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 04:18:42 GMT",
+      "scrape_timestamp": "2026-12-05T05:02:59.506870+00:00",
+      "content": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Re-industrialising Britain means quantum not ‘nostalgia’, says Reynolds",
+      "link": "https://www.ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:07 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:01.972109+00:00",
+      "content": "Business secretary wants to double down on fields that provide well-paid jobs, but is wary of EU rules tying up thriving sectors",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Airtel Money shows London still has emerging-market pull",
+      "link": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:06 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:02.172273+00:00",
+      "content": "Addition of Africa-focused fintech to FTSE 100 proves the UK doesn’t always lose when companies vote with their feet",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Stab in the back’: Renault clashes with Paris over EU car parts rules",
+      "link": "https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:06 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:02.372449+00:00",
+      "content": "Carmaker warns some of its EVs will fall foul of ‘Made in Europe’ content rules unless implementation from 2028 is delayed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "It’s time to abolish stamp duty — a 300-year-old drag on growth",
+      "link": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:06 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:02.572634+00:00",
+      "content": "A tax designed to last only four years is well into its fourth century and over time has been charged on everything from playing cards to hats",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
+      "link": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:06 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:02.772815+00:00",
+      "content": "Zameer Choudrey has been a board member of United Bank Limited, Pakistan’s largest bank by assets, since 2002",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Global pension plans shift away from US assets",
+      "link": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:06 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:02.972979+00:00",
+      "content": "Trump administration policies and market concentration risks push investors towards Europe and emerging markets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Investing after Buffett",
+      "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+      "published_date": "Sat, 05 Dec 2026 05:00:56 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:03.173140+00:00",
+      "content": "Value still matters in an era of frothy technology stocks and social media hype",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "GCSE shake-up threatens foreign language degrees, say academics",
+      "link": "https://www.ft.com/content/0dd574bf-849c-45aa-ab97-782ec9d537a6",
+      "published_date": "Sat, 05 Dec 2026 05:00:51 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:03.373351+00:00",
+      "content": "Proposed changes to school performance measures would widen pupils’ subject choices",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How panettone conquered Christmas",
+      "link": "https://www.ft.com/content/5868c85c-f597-4442-8d4a-68bd8ce7f5f5",
+      "published_date": "Sat, 05 Dec 2026 05:00:41 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:03.573548+00:00",
+      "content": "Once a humble Milanese speciality, panettone is now a €2bn global obsession, with top chefs, artisan bakers and supermarkets competing for a slice. Has the craze gone too far?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The improbable maths of Elon Musk’s mega-merger",
+      "link": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:00:05 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:03.773732+00:00",
+      "content": "The directors hammering out a deal between Tesla and SpaceX have to please two sets of shareholders",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "James Graham on why we need Writers’ Block",
+      "link": "https://www.ft.com/content/f27d8e29-11fb-40b7-937c-4ed893c36cd1",
+      "published_date": "Sat, 05 Dec 2026 05:00:05 GMT",
+      "scrape_timestamp": "2026-12-05T05:03:03.973911+00:00",
+      "content": "The Standard of Living playwright joins the call for more affordable housing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T04:03:08.791008+00:00",
+  "last_updated": "2026-12-05T05:03:20.569881+00:00",
   "metadata": {
-    "total_runs": 3529,
+    "total_runs": 3530,
     "sources": [
       "Financial Times"
     ],
