@@ -4366,11 +4366,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK pharma bill set to fall despite deal with Trump to spend more",
+      "link": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1",
+      "published_date": "Sat, 05 Dec 2026 05:01:15 GMT",
+      "scrape_timestamp": "2026-12-05T07:02:55.636594+00:00",
+      "content": "NHS spending on newer medicines is forecast to drop around 1% this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T06:04:35.338623+00:00",
+  "last_updated": "2026-12-05T07:03:13.065830+00:00",
   "metadata": {
-    "total_runs": 3531,
+    "total_runs": 3532,
     "sources": [
       "Financial Times"
     ],
