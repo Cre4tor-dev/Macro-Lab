@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-      "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 18:05:51 GMT",
-      "scrape_timestamp": "2026-11-28T19:02:18.375937+00:00",
-      "content": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Police target Le Pen aide in probe over judicial leaks",
-      "link": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
-      "published_date": "Sat, 28 Nov 2026 19:01:25 GMT",
-      "scrape_timestamp": "2026-11-28T20:02:42.887415+00:00",
-      "content": "French far-right leader has denied involvement in allegations that her party received confidential government information",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China’s green energy trading revolution",
       "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
       "published_date": "Sun, 29 Nov 2026 01:16:40 GMT",
@@ -4390,9 +4368,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-05T18:03:19.139324+00:00",
+  "last_updated": "2026-12-05T19:02:26.895078+00:00",
   "metadata": {
-    "total_runs": 3543,
+    "total_runs": 3544,
     "sources": [
       "Financial Times"
     ],
