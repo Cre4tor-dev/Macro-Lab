@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FirstFT: Far right poised to join Spanish government as Sánchez faces defeat",
-      "link": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 21:39:43 GMT",
-      "scrape_timestamp": "2026-11-29T22:02:39.089179+00:00",
-      "content": "Also in today’s newsletter: Japan’s cyber security crisis and Australia’s PM under pressure after election catastrophe",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
       "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 00:14:52 GMT",
@@ -4487,11 +4476,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Six things we learnt from the Man City ruling",
+      "link": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 20:41:00 GMT",
+      "scrape_timestamp": "2026-12-06T22:02:46.691204+00:00",
+      "content": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US F-16 downed near Iran was involved in friendly fire incident",
+      "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 21:28:58 GMT",
+      "scrape_timestamp": "2026-12-06T22:02:47.596163+00:00",
+      "content": "Military says pilot is in good condition after aircraft mistakenly targeted by another American plane over Strait of Hormuz",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
+      "link": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 21:13:47 GMT",
+      "scrape_timestamp": "2026-12-06T22:02:47.796395+00:00",
+      "content": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T21:02:51.301522+00:00",
+  "last_updated": "2026-12-06T22:03:04.581355+00:00",
   "metadata": {
-    "total_runs": 3570,
+    "total_runs": 3571,
     "sources": [
       "Financial Times"
     ],
