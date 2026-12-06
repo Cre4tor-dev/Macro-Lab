@@ -4465,11 +4465,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Senate Democratic leader Schumer to step down in 2028",
+      "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 13:22:00 GMT",
+      "scrape_timestamp": "2026-12-06T14:02:36.330275+00:00",
+      "content": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
+      "link": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 12:00:07 GMT",
+      "scrape_timestamp": "2026-12-06T14:02:37.404542+00:00",
+      "content": "Market Questions is the FT’s guide to the week ahead",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Poland caught up with Japan and Britain",
+      "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 12:00:07 GMT",
+      "scrape_timestamp": "2026-12-06T14:02:37.604659+00:00",
+      "content": "Economic liberalisation has underpinned the nation’s quiet ascent",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The US Fed should hold its nerve on inflation",
+      "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 12:00:07 GMT",
+      "scrape_timestamp": "2026-12-06T14:02:37.804760+00:00",
+      "content": "But rate-setters need to be increasingly wary of aggravating market ructions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T13:03:02.745374+00:00",
+  "last_updated": "2026-12-06T14:02:54.403622+00:00",
   "metadata": {
-    "total_runs": 3562,
+    "total_runs": 3563,
     "sources": [
       "Financial Times"
     ],
