@@ -4487,11 +4487,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Washington the focus with Fed rate decision and shutdown threat",
+      "link": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 18:15:09 GMT",
+      "scrape_timestamp": "2026-12-06T20:02:51.174154+00:00",
+      "content": "US government shutdown threat, Nobel Prizes awarded, GDP updates",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
+      "link": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 17:57:45 GMT",
+      "scrape_timestamp": "2026-12-06T20:02:51.374353+00:00",
+      "content": "Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T19:02:19.307005+00:00",
+  "last_updated": "2026-12-06T20:03:07.662423+00:00",
   "metadata": {
-    "total_runs": 3568,
+    "total_runs": 3569,
     "sources": [
       "Financial Times"
     ],
