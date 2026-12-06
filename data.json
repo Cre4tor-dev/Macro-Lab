@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
-      "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 15:52:17 GMT",
-      "scrape_timestamp": "2026-11-29T16:02:54.576118+00:00",
-      "content": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Unpaid internships erect barriers for the young. Ban them",
-      "link": "https://www.ft.com/content/06aada93-367e-48ec-8742-ccc7f99037a1",
-      "published_date": "Sun, 29 Nov 2026 16:00:02 GMT",
-      "scrape_timestamp": "2026-11-29T18:03:07.118892+00:00",
-      "content": "If Burnham is serious about improving opportunities, his government must ensure everyone gets a pay cheque",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
-      "link": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 16:00:02 GMT",
-      "scrape_timestamp": "2026-11-29T18:03:07.319072+00:00",
-      "content": "Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
       "link": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
       "published_date": "Sun, 29 Nov 2026 18:15:03 GMT",
@@ -4498,11 +4465,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Man City leaders attacked in full misconduct ruling",
+      "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 14:46:44 GMT",
+      "scrape_timestamp": "2026-12-06T16:02:36.786537+00:00",
+      "content": "Independent commission finds chair ‘sanctioned and approved’ scheme to disguise owner funding",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T15:02:53.561134+00:00",
+  "last_updated": "2026-12-06T16:02:54.233166+00:00",
   "metadata": {
-    "total_runs": 3564,
+    "total_runs": 3565,
     "sources": [
       "Financial Times"
     ],
