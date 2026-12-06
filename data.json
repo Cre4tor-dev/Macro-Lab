@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Switzerland votes to ease strict arms export laws",
-      "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 14:57:07 GMT",
-      "scrape_timestamp": "2026-11-29T15:02:26.568964+00:00",
-      "content": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "No breakthrough in Israel unity government talks",
-      "link": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 14:54:05 GMT",
-      "scrape_timestamp": "2026-11-29T15:02:26.969161+00:00",
-      "content": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
       "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
       "published_date": "Sun, 29 Nov 2026 15:52:17 GMT",
@@ -4509,11 +4487,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK business secretary rejects calls to regulate frontier AI models",
+      "link": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 13:50:04 GMT",
+      "scrape_timestamp": "2026-12-06T15:02:35.931828+00:00",
+      "content": "Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T14:02:54.403622+00:00",
+  "last_updated": "2026-12-06T15:02:53.561134+00:00",
   "metadata": {
-    "total_runs": 3563,
+    "total_runs": 3564,
     "sources": [
       "Financial Times"
     ],
