@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Democrats to target tax loophole beloved by US tech billionaires",
-      "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 12:01:40 GMT",
-      "scrape_timestamp": "2026-11-29T13:02:32.261304+00:00",
-      "content": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Europe needs to learn to choose greed over fear",
       "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
       "published_date": "Sun, 29 Nov 2026 13:00:00 GMT",
@@ -29,28 +18,6 @@
       "published_date": "Sun, 29 Nov 2026 12:11:05 GMT",
       "scrape_timestamp": "2026-11-29T14:02:43.092530+00:00",
       "content": "Pablo Hernández de Cos and his colleagues have no time to be complacent",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The trouble with net migration",
-      "link": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 12:00:01 GMT",
-      "scrape_timestamp": "2026-11-29T14:02:43.492904+00:00",
-      "content": "Who comes and goes, and whether the country has the capacity to absorb them, matters more than any headline figure",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Will US jobs data ease calls for higher interest rates?",
-      "link": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 12:00:00 GMT",
-      "scrape_timestamp": "2026-11-29T14:02:43.693060+00:00",
-      "content": "Market Questions is the FT’s guide to the week ahead",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4465,11 +4432,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 11:12:24 GMT",
+      "scrape_timestamp": "2026-12-06T12:03:20.228223+00:00",
+      "content": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A Wall Street flame-thrower learns the art of diplomacy",
+      "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-06T12:03:20.829511+00:00",
+      "content": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "David Ellison’s prized Warner Bros is having a bad year at the box office",
+      "link": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-06T12:03:22.032402+00:00",
+      "content": "The studio at the centre of the $111bn Hollywood takeover has produced a series of expensive flops",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+      "link": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-06T12:03:22.666904+00:00",
+      "content": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Dubai releases British businessman detained for 18 years",
+      "link": "https://www.ft.com/content/7bd7a57f-2c6a-45a2-a309-85cddc13a251?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 09:17:02 GMT",
+      "scrape_timestamp": "2026-12-06T12:03:23.067787+00:00",
+      "content": "High-profile detention had posed possible obstacle to support for UAE diplomat to lead UN",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T11:02:50.398851+00:00",
+  "last_updated": "2026-12-06T12:03:41.324777+00:00",
   "metadata": {
-    "total_runs": 3560,
+    "total_runs": 3561,
     "sources": [
       "Financial Times"
     ],
