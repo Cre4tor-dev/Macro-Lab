@@ -4476,11 +4476,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "America must not turn its chip controls on allies",
+      "link": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
+      "published_date": "Sun, 06 Dec 2026 16:00:08 GMT",
+      "scrape_timestamp": "2026-12-06T17:02:26.976402+00:00",
+      "content": "A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "StanChart suffers digital outage while upgrading security systems",
+      "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 15:39:40 GMT",
+      "scrape_timestamp": "2026-12-06T17:02:27.176590+00:00",
+      "content": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T16:02:54.233166+00:00",
+  "last_updated": "2026-12-06T17:02:44.654146+00:00",
   "metadata": {
-    "total_runs": 3565,
+    "total_runs": 3566,
     "sources": [
       "Financial Times"
     ],
