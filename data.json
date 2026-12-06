@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Albanese under pressure after Labor wiped out in Australian state election",
-      "link": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
-      "published_date": "Sun, 29 Nov 2026 06:23:41 GMT",
-      "scrape_timestamp": "2026-11-29T07:02:56.648713+00:00",
-      "content": "Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Democrats to target tax loophole beloved by US tech billionaires",
       "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
       "published_date": "Sun, 29 Nov 2026 12:01:40 GMT",
@@ -4478,9 +4467,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T06:04:33.828566+00:00",
+  "last_updated": "2026-12-06T07:02:57.799287+00:00",
   "metadata": {
-    "total_runs": 3555,
+    "total_runs": 3556,
     "sources": [
       "Financial Times"
     ],
