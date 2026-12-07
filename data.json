@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nvidia’s Huang heads to Washington facing tough questions",
-      "link": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 11:00:04 GMT",
-      "scrape_timestamp": "2026-11-30T12:03:37.729484+00:00",
-      "content": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
       "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 11:39:45 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Mon, 30 Nov 2026 11:28:10 GMT",
       "scrape_timestamp": "2026-11-30T12:03:38.980729+00:00",
       "content": "Kyiv to put almost $700mn into first-layer damage pot to remove ‘uninsurable’ tag from country",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Will Texas Democrats stop Elon Musk’s building boom?",
-      "link": "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 11:00:04 GMT",
-      "scrape_timestamp": "2026-11-30T12:03:39.381110+00:00",
-      "content": "After a ‘blue wave’ victory, the permits and incentives enjoyed by SpaceX and Tesla are under new scrutiny",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4454,11 +4432,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia shares fall 3.5% in pre-market trading after delay to quarterly report",
+      "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 10:28:46 GMT",
+      "scrape_timestamp": "2026-12-07T11:02:48.039746+00:00",
+      "content": "Chipmaker’s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+      "link": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 09:17:32 GMT",
+      "scrape_timestamp": "2026-12-07T11:02:48.440067+00:00",
+      "content": "Beijing’s biennial showcase of military tech aims to demonstrate military ambitions and deter rivals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+      "link": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 10:30:04 GMT",
+      "scrape_timestamp": "2026-12-07T11:02:48.640243+00:00",
+      "content": "Rocket company raises additional $10bn in push to challenge SpaceX’s dominance of launch market",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Labour’s plan to widen licence fee scope could leave BBC worse off",
+      "link": "https://www.ft.com/content/ae65b3b9-7a2b-4837-af53-383972223157?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 09:30:04 GMT",
+      "scrape_timestamp": "2026-12-07T11:02:49.472480+00:00",
+      "content": "Cutting headline rate while expanding liable base could reduce revenues if non-paying users are no more likely to subscribe to streaming services",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T10:03:15.367563+00:00",
+  "last_updated": "2026-12-07T11:03:05.868657+00:00",
   "metadata": {
-    "total_runs": 3583,
+    "total_runs": 3584,
     "sources": [
       "Financial Times"
     ],
