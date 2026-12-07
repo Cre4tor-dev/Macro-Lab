@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US warns American companies of ‘heightened’ business risks in China",
-      "link": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 22:21:54 GMT",
-      "scrape_timestamp": "2026-11-30T23:02:55.638153+00:00",
-      "content": "Washington says Beijing’s rules around supply chains and compliance with foreign laws ‘fundamentally altered the landscape’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
       "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 23:19:00 GMT",
@@ -4388,11 +4377,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "ID checks for UK social media sites to stop under-16s circumventing ban",
+      "link": "https://www.ft.com/content/b1292c0a-b98a-477c-b8b7-45fbc74c1cfa?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 22:30:05 GMT",
+      "scrape_timestamp": "2026-12-07T23:02:43.275199+00:00",
+      "content": "Users will face age checks using passport or bank details after weak enforcement undermined ban in Australia",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japanese trading house buys Gen Z wellness brand Kitsch",
+      "link": "https://www.ft.com/content/b4581536-da25-4b4d-aef3-615679100f40?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 22:01:05 GMT",
+      "scrape_timestamp": "2026-12-07T23:02:43.475336+00:00",
+      "content": "Berkshire Hathaway-backed Marubeni to pay about $650mn for 85% stake",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The City must be freed to function",
+      "link": "https://www.ft.com/content/0f2d8ad1-d32e-43dc-a91d-e8649768edce?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 22:00:05 GMT",
+      "scrape_timestamp": "2026-12-07T23:02:43.675433+00:00",
+      "content": "Reasonable people can disagree on the shape and size of regulation, but it is difficult to deny that the system is not working",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tories promise stamp duty cut on shares and Isa shake-up",
+      "link": "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 22:00:05 GMT",
+      "scrape_timestamp": "2026-12-07T23:02:43.875525+00:00",
+      "content": "Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are trying to win back support in the City of London",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: AI encryption warnings prompt ‘panic and confusion’ for US companies",
+      "link": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 21:50:55 GMT",
+      "scrape_timestamp": "2026-12-07T23:02:44.075617+00:00",
+      "content": "Also in today’s newsletter: Tesla and SpaceX end talks over blockbuster merger and China signals loose fiscal policy for 2027",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T22:02:52.418231+00:00",
+  "last_updated": "2026-12-07T23:02:59.776241+00:00",
   "metadata": {
-    "total_runs": 3595,
+    "total_runs": 3596,
     "sources": [
       "Financial Times"
     ],
