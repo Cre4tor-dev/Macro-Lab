@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FirstFT: Tata board backs IPO plan for India’s largest conglomerate",
-      "link": "https://www.ft.com/content/6294f840-f46d-4653-9f9e-c549f841022d?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 21:21:53 GMT",
-      "scrape_timestamp": "2026-11-30T22:03:13.009854+00:00",
-      "content": "Also in today’s newsletter: Anthropic delays next model to improve safety and Spain set for tense coalition talks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US warns American companies of ‘heightened’ business risks in China",
       "link": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 22:21:54 GMT",
@@ -4377,11 +4366,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Carney gears up for electoral test as Trump fears fade in Canada",
+      "link": "https://www.ft.com/content/53c04fed-0a4d-4b1e-b737-631d9b0f51e7?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 21:00:53 GMT",
+      "scrape_timestamp": "2026-12-07T22:02:34.686973+00:00",
+      "content": "Voters are more concerned about the cost of living than threats from the US president",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK demands India ‘immediately’ resolve whisky trade dispute",
+      "link": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 21:00:06 GMT",
+      "scrape_timestamp": "2026-12-07T22:02:35.941045+00:00",
+      "content": "The issue is set to be part of talks between chancellor John Healey and his Indian counterpart",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T21:02:40.380291+00:00",
+  "last_updated": "2026-12-07T22:02:52.418231+00:00",
   "metadata": {
-    "total_runs": 3594,
+    "total_runs": 3595,
     "sources": [
       "Financial Times"
     ],
