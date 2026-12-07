@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Markets threaten to force hand of policymakers and companies",
-      "link": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 08:30:03 GMT",
-      "scrape_timestamp": "2026-11-30T09:03:35.021617+00:00",
-      "content": "The just ‘hold it together’ approach risks a disorderly reset in 2027",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
       "link": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 09:30:31 GMT",
@@ -4476,11 +4465,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Greg Brockman: OpenAI’s leader-in-waiting",
+      "link": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:15 GMT",
+      "scrape_timestamp": "2026-12-07T09:03:28.400976+00:00",
+      "content": "The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US insurer Brighthouse walks away from $4.1bn sale",
+      "link": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 08:33:11 GMT",
+      "scrape_timestamp": "2026-12-07T09:03:30.031134+00:00",
+      "content": "Private credit firm Aquarian failed to provide binding financial commitment as regulators scrutinise insurance takeover boom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T08:04:24.581582+00:00",
+  "last_updated": "2026-12-07T09:03:46.732227+00:00",
   "metadata": {
-    "total_runs": 3581,
+    "total_runs": 3582,
     "sources": [
       "Financial Times"
     ],
