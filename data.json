@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
-      "link": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 15:43:34 GMT",
-      "scrape_timestamp": "2026-11-30T16:02:59.039621+00:00",
-      "content": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Sarkozy loses appeal in Libyan corruption case",
-      "link": "https://www.ft.com/content/63307125-7b79-4d9d-9d6f-ace96a7b0593?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 15:59:44 GMT",
-      "scrape_timestamp": "2026-11-30T17:02:43.217831+00:00",
-      "content": "Former French president is challenging ruling sentencing him to 5 years in prison over alleged campaign financing from Gaddafi",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tata board backs IPO plan for India’s biggest conglomerate",
       "link": "https://www.ft.com/content/4059e1af-711a-4a9d-9519-3de250921f4e?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 16:42:59 GMT",
@@ -4465,11 +4443,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "SpaceX-Tesla is still more ‘when’ than ‘if’",
+      "link": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 15:37:13 GMT",
+      "scrape_timestamp": "2026-12-07T16:03:00.179373+00:00",
+      "content": "The maths of a $3.5tn merger didn’t stack up, but a future union of Elon Musk’s two listed companies could happen one day",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+      "link": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 16:00:14 GMT",
+      "scrape_timestamp": "2026-12-07T16:03:03.146541+00:00",
+      "content": "Mark Rutte says alliance is taking threat to its military secrets ‘extremely seriously’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "French billionaire Vincent Bolloré slapped inside courthouse",
+      "link": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 15:20:29 GMT",
+      "scrape_timestamp": "2026-12-07T16:03:03.746947+00:00",
+      "content": "Rightwing media mogul hit by former rival as he arrives for trial on corruption charges",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T15:03:11.542728+00:00",
+  "last_updated": "2026-12-07T16:03:22.415118+00:00",
   "metadata": {
-    "total_runs": 3588,
+    "total_runs": 3589,
     "sources": [
       "Financial Times"
     ],
