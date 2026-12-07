@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
-      "link": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 09:30:31 GMT",
-      "scrape_timestamp": "2026-11-30T10:03:18.464793+00:00",
-      "content": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "DWP cyber attack will only make politics of AI more fraught",
-      "link": "https://www.ft.com/content/3d7fc602-af3c-4cfa-a9d9-893cb7550152?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 09:30:10 GMT",
-      "scrape_timestamp": "2026-11-30T10:03:19.542523+00:00",
-      "content": "Breaches by malign AI-assisted actors come as public fears about the technology rise",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
-      "link": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 10:00:03 GMT",
-      "scrape_timestamp": "2026-11-30T11:02:59.429278+00:00",
-      "content": "Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia’s Huang heads to Washington facing tough questions",
       "link": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 11:00:04 GMT",
@@ -4489,9 +4456,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T09:03:46.732227+00:00",
+  "last_updated": "2026-12-07T10:03:15.367563+00:00",
   "metadata": {
-    "total_runs": 3582,
+    "total_runs": 3583,
     "sources": [
       "Financial Times"
     ],
