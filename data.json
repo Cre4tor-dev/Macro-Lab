@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
-      "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 11:39:45 GMT",
-      "scrape_timestamp": "2026-11-30T12:03:38.780544+00:00",
-      "content": "Tehran-owned lender serves Iranian armed forces as well as the wider public",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Ukraine funds war-risk cover as insurers’ appetite ‘dries up’",
-      "link": "https://www.ft.com/content/01ede88a-966f-4f24-8504-8de8f7e30cb6?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 11:28:10 GMT",
-      "scrape_timestamp": "2026-11-30T12:03:38.980729+00:00",
-      "content": "Kyiv to put almost $700mn into first-layer damage pot to remove ‘uninsurable’ tag from country",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Europe’s far right will not revive fascism",
       "link": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 12:30:23 GMT",
@@ -4476,11 +4454,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Accenture fires Americas chief over relationship with employee",
+      "link": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 11:35:08 GMT",
+      "scrape_timestamp": "2026-12-07T12:03:35.146987+00:00",
+      "content": "John Walsh forced out after 40-year career at IT consulting group",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tesla and SpaceX end talks over blockbuster merger",
+      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "published_date": "Mon, 07 Dec 2026 11:59:01 GMT",
+      "scrape_timestamp": "2026-12-07T12:03:36.484767+00:00",
+      "content": "Elon Musk’s companies failed to agree on terms including valuation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How the Swiss teach four-year-olds to be independent",
+      "link": "https://www.ft.com/content/115a9207-6f1b-4c0b-919a-9b0205017505?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 11:36:20 GMT",
+      "scrape_timestamp": "2026-12-07T12:03:36.684941+00:00",
+      "content": "Kindergartens in Switzerland prize practical skills such as lighting fires, using knives and walking to school unaccompanied",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December",
+      "link": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
+      "published_date": "Mon, 07 Dec 2026 11:30:04 GMT",
+      "scrape_timestamp": "2026-12-07T12:03:37.085295+00:00",
+      "content": "Calls for faster tightening are unlikely to manifest this month",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China signals loose fiscal policy for 2027",
+      "link": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 11:12:21 GMT",
+      "scrape_timestamp": "2026-12-07T12:03:37.485651+00:00",
+      "content": "Politburo calls for policymakers to prioritise lagging domestic demand to boost economy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T11:03:05.868657+00:00",
+  "last_updated": "2026-12-07T12:03:53.717856+00:00",
   "metadata": {
-    "total_runs": 3584,
+    "total_runs": 3585,
     "sources": [
       "Financial Times"
     ],
