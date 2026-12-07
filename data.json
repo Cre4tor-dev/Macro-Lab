@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Spain’s conservatives need to hold the line against Vox",
-      "link": "https://www.ft.com/content/46322e64-6180-43e6-8c87-72b1d4324887?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 18:13:50 GMT",
-      "scrape_timestamp": "2026-11-30T19:02:43.439030+00:00",
-      "content": "Ousting Sánchez is not a mandate for radical nationalism or defiance of the EU",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Netflix hires ex-Warner Bros executives to lead new film production unit",
       "link": "https://www.ft.com/content/9b7e22a0-abbe-4929-ac11-dd3e754b7021?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 19:28:24 GMT",
@@ -40,17 +29,6 @@
       "published_date": "Mon, 30 Nov 2026 19:33:15 GMT",
       "scrape_timestamp": "2026-11-30T20:03:03.284040+00:00",
       "content": "Our November consensus showed forecasters expect higher rate paths for Federal Reserve and Bank of England than in October",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Louis Vuitton picks new chief after struggle to boost sales",
-      "link": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 18:51:35 GMT",
-      "scrape_timestamp": "2026-11-30T22:03:12.211422+00:00",
-      "content": "Pietro Beccari will make way for Damien Bertrand, the former boss of cashmere specialist Loro Piana",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -95,17 +73,6 @@
       "published_date": "Tue, 01 Dec 2026 00:51:07 GMT",
       "scrape_timestamp": "2026-12-01T01:16:56.107454+00:00",
       "content": "Analysts say visit aimed at deepening countries’ economic and geopolitical partnership",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "China controls export of ‘legged’ robots with possible military use",
-      "link": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 18:06:24 GMT",
-      "scrape_timestamp": "2026-12-01T01:16:56.307667+00:00",
-      "content": "New rules cover some advanced humanoid automatons as Beijing builds chokeholds in advanced technologies",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4434,9 +4401,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T18:03:17.249367+00:00",
+  "last_updated": "2026-12-07T19:03:01.952751+00:00",
   "metadata": {
-    "total_runs": 3591,
+    "total_runs": 3592,
     "sources": [
       "Financial Times"
     ],
