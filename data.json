@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Tech stocks climb as South Korea prepares $15bn backstop fund",
-      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 01:15:29 GMT",
-      "scrape_timestamp": "2026-11-30T02:03:57.287869+00:00",
-      "content": "Gains spurred by renewed optimism over AI trades followed rebound in US shares on Friday",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Spain’s triumphant far-right ‘man of action’",
       "link": "https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 04:23:56 GMT",
@@ -4476,11 +4465,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+      "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 01:40:27 GMT",
+      "scrape_timestamp": "2026-12-07T02:03:43.225499+00:00",
+      "content": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T01:03:26.437418+00:00",
+  "last_updated": "2026-12-07T02:04:02.953343+00:00",
   "metadata": {
-    "total_runs": 3574,
+    "total_runs": 3575,
     "sources": [
       "Financial Times"
     ],
