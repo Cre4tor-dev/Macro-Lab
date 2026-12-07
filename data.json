@@ -2,66 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Anthropic delays next model launch to improve safety and security",
-      "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 14:09:41 GMT",
-      "scrape_timestamp": "2026-11-30T15:02:57.091634+00:00",
-      "content": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Spain’s coalition talks to hinge on far-right immigration demands",
-      "link": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 14:10:57 GMT",
-      "scrape_timestamp": "2026-11-30T15:02:57.892348+00:00",
-      "content": "Conservative People’s Party has taken more cautious approach to the mass deportations its populist partner Vox has campaigned on",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Submit your questions: Will Britain’s economic recovery last?",
-      "link": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 14:17:01 GMT",
-      "scrape_timestamp": "2026-11-30T15:02:59.630319+00:00",
-      "content": "Take part in a live Ask an Expert Q&amp;A with the FT’s economics editors on Thursday, December 3, at 1pm GMT",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Eni to build world’s largest floating LNG project in race to diversify supplies",
-      "link": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 14:06:07 GMT",
-      "scrape_timestamp": "2026-11-30T15:03:00.030639+00:00",
-      "content": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
       "link": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 15:43:34 GMT",
       "scrape_timestamp": "2026-11-30T16:02:59.039621+00:00",
       "content": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
-      "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 14:53:05 GMT",
-      "scrape_timestamp": "2026-11-30T16:03:01.907883+00:00",
-      "content": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4476,11 +4421,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+      "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 13:00:08 GMT",
+      "scrape_timestamp": "2026-12-07T15:02:52.470779+00:00",
+      "content": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Crypto companies accelerate plans to tackle AI security threat",
+      "link": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 13:21:48 GMT",
+      "scrape_timestamp": "2026-12-07T15:02:52.671063+00:00",
+      "content": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How can Burnham fund the BBC?",
+      "link": "https://www.ft.com/content/fbbdc0e9-7609-4e25-975d-a17107afea48?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 14:34:06 GMT",
+      "scrape_timestamp": "2026-12-07T15:02:53.132489+00:00",
+      "content": "Britain’s public service broadcaster says it is being forced to cut services as the rise of streaming eats into its income",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Risks ahead in 2027",
+      "link": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 14:00:08 GMT",
+      "scrape_timestamp": "2026-12-07T15:02:53.532861+00:00",
+      "content": "From the labour market to shifting political winds, we are in a strange and dynamic environment",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T14:03:11.730246+00:00",
+  "last_updated": "2026-12-07T15:03:11.542728+00:00",
   "metadata": {
-    "total_runs": 3587,
+    "total_runs": 3588,
     "sources": [
       "Financial Times"
     ],
