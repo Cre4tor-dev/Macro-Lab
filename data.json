@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
-      "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 00:14:52 GMT",
-      "scrape_timestamp": "2026-11-30T01:03:12.976048+00:00",
-      "content": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tech stocks climb as South Korea prepares $15bn backstop fund",
       "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 01:15:29 GMT",
@@ -4489,9 +4478,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T00:07:39.629367+00:00",
+  "last_updated": "2026-12-07T01:03:26.437418+00:00",
   "metadata": {
-    "total_runs": 3573,
+    "total_runs": 3574,
     "sources": [
       "Financial Times"
     ],
