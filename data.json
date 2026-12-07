@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "What Spain’s lurch to the right means for the EU",
-      "link": "https://www.ft.com/content/cd55274b-1ce7-43b0-8c0d-57e262322f4b?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 06:00:08 GMT",
-      "scrape_timestamp": "2026-11-30T07:05:40.791103+00:00",
-      "content": "Also in the newsletter: Europe’s opportunity on agentic AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Copenhagen Infrastructure Partners bets on big Mexican solar and battery projects",
       "link": "https://www.ft.com/content/e018636b-aea9-407d-a6d3-1c5fbd2e8791?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 07:00:06 GMT",
@@ -4322,11 +4311,198 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Israel’s Eisenkot says he can form government",
+      "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
+      "published_date": "Sun, 06 Dec 2026 21:30:14 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:36.756412+00:00",
+      "content": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The bond yield that rules the world",
+      "link": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:06 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:36.956583+00:00",
+      "content": "For a generation, the cost of money went steadily down. Now it’s on the rise.",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The case for collective defined contribution pension schemes",
+      "link": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:25 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:37.156739+00:00",
+      "content": "Defined benefit schemes died because they required employers to bear all risks — but individuals should not shoulder them alone either",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Republicans should lift the debt ceiling while they still can",
+      "link": "https://www.ft.com/content/e8062af8-e092-423e-8df7-d340ba21d77d",
+      "published_date": "Mon, 07 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:37.356888+00:00",
+      "content": "If they want to avoid default without spending increases, they must act while they still hold a majority",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK will finally scrap paper shares next year in digital transformation",
+      "link": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:37.757216+00:00",
+      "content": "Regulators will lay out a timeline for introducing rules over the next two to three years to support the digitisation of markets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Economists expect back-to-back rate hikes from Fed, FT poll shows",
+      "link": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:25 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:37.957381+00:00",
+      "content": "Rate-setters are likely to look beyond stock market volatility to persistently high inflation when they meet this week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal",
+      "link": "https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:06 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:38.157560+00:00",
+      "content": "High-level talks held as Moscow seeks to use its money laundering network to challenge western financial dominance",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU capitals in ‘messy’ talks to clinch deal on cars and carbon",
+      "link": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:25 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:38.357744+00:00",
+      "content": "Paris, Berlin and Rome trade concessions over combustion engines, biofuels and CO₂ costs in a crunch week for European industrial policy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Democrats extend olive branch to Europe after midterms victory",
+      "link": "https://www.ft.com/content/5170504d-bc1f-4fd8-a5a9-403f7e410b1d?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 06:00:05 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:38.826256+00:00",
+      "content": "Also in this newsletter: New plans to shape Europe’s circular economy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cyber attack derails Japan’s biggest IPO this year",
+      "link": "https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:41:37 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:39.226591+00:00",
+      "content": "Bain-backed WHI Holdings cancels $752mn listing to respond to breach",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Israel’s Eisenkot says he can form government",
+      "link": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:34:29 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:39.426769+00:00",
+      "content": "Also in today’s newsletter: Fed rate rises expected and the cost of money",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will Burnham’s education reforms help or hinder pupils in England?",
+      "link": "https://www.ft.com/content/0cac3789-29e3-4f9f-bf3d-14d603713ddf?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:25 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:39.626947+00:00",
+      "content": "Premier wants to raise attainment but some fear his tilt towards vocational GCSEs could lower standards",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "HBO owner signs production deal with France’s Mediawan in European push",
+      "link": "https://www.ft.com/content/9693695e-9bda-4134-abcd-8da2442163da?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:40.427651+00:00",
+      "content": "Skydance will buy new television shows from the production company behind Apple TV’s Slow Horses and Netflix’s The Body",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Germany at ‘watershed moment’ as AfD nears power in Saxony-Anhalt",
+      "link": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:16 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:41.028174+00:00",
+      "content": "Far-right leader Ulrich Siegmund hopes to secure backing of Friedrich Merz’s conservatives in secret ballot",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Blackstone became Big Pharma’s banker",
+      "link": "https://www.ft.com/content/4e725da6-c730-402a-bd89-bf7327fc5954?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:15 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:41.228334+00:00",
+      "content": "Companies from Pfizer to Johnson & Johnson are turning to private capital to help shoulder the cost of clinical development",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A party for Olympic Studios, with Rod Stewart and Simon Le Bon",
+      "link": "https://www.ft.com/content/f48cf738-347e-41a7-bd99-00c654edd4b2",
+      "published_date": "Mon, 07 Dec 2026 05:00:15 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:41.428507+00:00",
+      "content": "Join a musical fundraiser for a legendary space",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "World’s largest insurance law firm seeks private capital investment",
+      "link": "https://www.ft.com/content/6b7487a7-b96f-4b92-90b1-de44b4eb84be?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-07T06:06:41.628689+00:00",
+      "content": "Clyde & Co plans to take outside money in a spinout of its UK casualty insurance practice",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T05:03:31.536063+00:00",
+  "last_updated": "2026-12-07T06:06:55.604726+00:00",
   "metadata": {
-    "total_runs": 3578,
+    "total_runs": 3579,
     "sources": [
       "Financial Times"
     ],
