@@ -13,28 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "UK homes set to become most affordable in 25 years",
-      "link": "https://www.ft.com/content/384a92f4-454a-4ec7-8bf5-36fd90277103?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 00:01:04 GMT",
-      "scrape_timestamp": "2026-11-30T01:03:15.568008+00:00",
-      "content": "Ratio between house prices and disposable income on track to fall to lowest level since 2002 amid weak value growth, says Zoopla",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK government to unveil plans for more vocational GCSEs in curriculum overhaul",
-      "link": "https://www.ft.com/content/d8c8e2d4-2181-480e-85ed-55ec1e6a7e04?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 00:01:04 GMT",
-      "scrape_timestamp": "2026-11-30T01:03:15.768164+00:00",
-      "content": "Reforms to put practical skills on equal footing with academic subjects draw criticism of ‘dumbing down’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tech stocks climb as South Korea prepares $15bn backstop fund",
       "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
       "published_date": "Mon, 30 Nov 2026 01:15:29 GMT",
@@ -4511,9 +4489,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-06T23:02:48.529198+00:00",
+  "last_updated": "2026-12-07T00:07:39.629367+00:00",
   "metadata": {
-    "total_runs": 3572,
+    "total_runs": 3573,
     "sources": [
       "Financial Times"
     ],
