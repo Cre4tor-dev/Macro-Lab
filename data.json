@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
-      "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 19:28:34 GMT",
-      "scrape_timestamp": "2026-12-01T20:03:40.149714+00:00",
-      "content": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "BlackRock revives positive outlook on US stocks following tech sell-off",
-      "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 19:50:34 GMT",
-      "scrape_timestamp": "2026-12-01T20:03:40.750260+00:00",
-      "content": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US baseball faces shutdown as team owners push for player salary cap",
       "link": "https://www.ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 22:48:51 GMT",
@@ -4245,11 +4223,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
+      "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 19:25:06 GMT",
+      "scrape_timestamp": "2026-12-08T20:02:42.482089+00:00",
+      "content": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T19:02:46.779676+00:00",
+  "last_updated": "2026-12-08T20:03:04.234398+00:00",
   "metadata": {
-    "total_runs": 3616,
+    "total_runs": 3617,
     "sources": [
       "Financial Times"
     ],
