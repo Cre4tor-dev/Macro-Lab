@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
-      "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 02:05:39 GMT",
-      "scrape_timestamp": "2026-12-01T03:03:49.373783+00:00",
-      "content": "AI start-up’s announcement sparks security concerns from global cryptographers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
       "link": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
       "published_date": "Tue, 01 Dec 2026 03:42:20 GMT",
       "scrape_timestamp": "2026-12-01T04:04:23.900928+00:00",
       "content": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Cyprus president seeks to reinvent island’s economic model",
-      "link": "https://www.ft.com/content/93272157-6501-4536-bb5f-8c1bb47c2ee7?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 03:00:07 GMT",
-      "scrape_timestamp": "2026-12-01T04:04:24.101071+00:00",
-      "content": "The country is attempting to shed its reliance on traditional industries, but high energy costs and geopolitical tensions pose challenges",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Economic revival faces familiar obstacles",
-      "link": "https://www.ft.com/content/5e380d1f-6b2d-4d2e-940f-1a4b995fadd2?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 03:00:07 GMT",
-      "scrape_timestamp": "2026-12-01T04:04:24.301232+00:00",
-      "content": "Strong growth and investment have transformed the country, but infrastructure weaknesses threaten further progress",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4410,11 +4377,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+      "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 01:50:45 GMT",
+      "scrape_timestamp": "2026-12-08T03:03:01.613846+00:00",
+      "content": "Tim Teter rejects the idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump threatens to cut military aid to Ukraine",
+      "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 02:06:05 GMT",
+      "scrape_timestamp": "2026-12-08T03:03:01.814047+00:00",
+      "content": "The Republican-led Congress must pass bills funding the government by the end of the week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Walmart is reshaping its India business",
+      "link": "https://www.ft.com/content/49b61140-3351-4ace-b822-b15e1e1bf599?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 01:30:06 GMT",
+      "scrape_timestamp": "2026-12-08T03:03:02.737814+00:00",
+      "content": "Also, will SpiceJet fly again?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US state department hack shuts down payment system",
+      "link": "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 00:53:40 GMT",
+      "scrape_timestamp": "2026-12-08T03:03:02.938031+00:00",
+      "content": "A series of American government networks have been breached in recent weeks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T02:03:31.236170+00:00",
+  "last_updated": "2026-12-08T03:03:19.388719+00:00",
   "metadata": {
-    "total_runs": 3599,
+    "total_runs": 3600,
     "sources": [
       "Financial Times"
     ],
