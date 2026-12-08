@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-08 03:03 UTC</title>
+  <title>Macro Lab — 2026-12-08 04:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-08 03:03 UTC<br>Seuil alerte: 5.0 · 97 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-08 04:03 UTC<br>Seuil alerte: 5.0 · 98 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">402</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">97</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">98</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -1678,6 +1678,20 @@
     <span class="kw-hint">🔑 crisis</span>
   </div>
 </article>
+<article class="card card-alert" data-score="5.92" data-date="2026-12-08" data-themes="" data-text="china’s exports jump by a third despite pushback from eu and us latest data comes as report shows donald trump’s new tariffs will hit beijing harder than other trading partners">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 5.92 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: china, tariff">5.9 <sup>ℹ</sup></span>
+    
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1" target="_blank" rel="noopener">China’s exports jump by a third despite pushback from EU and US</a></h3>
+  <p class="preview card-detail">Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-08">Tue, 08 Dec 2026 03:14:05</time>
+    <span class="kw-hint">🔑 china, tariff</span>
+  </div>
+</article>
 <article class="card card-alert" data-score="5.91" data-date="2026-12-02" data-themes="" data-text="trump’s diesel deal with putin ‘dead in the water’ as last tanker changes course us president’s plan for russian imports to ameliorate surge in inflation falls flat">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1942,20 +1956,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-01">Tue, 01 Dec 2026 10:35:30</time>
     
-  </div>
-</article>
-<article class="card" data-score="3.66" data-date="2026-12-01" data-themes="" data-text="ai boom boosts south korea’s annual exports to $1tn for first time soaring demand for chips from samsung and sk hynix helps country join ranks of us, china and germany">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 3.66 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: china">3.7 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8" target="_blank" rel="noopener">AI boom boosts South Korea’s annual exports to $1tn for first time</a></h3>
-  <p class="preview card-detail">Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-01">Tue, 01 Dec 2026 03:42:20</time>
-    <span class="kw-hint">🔑 china</span>
   </div>
 </article>
 <article class="card" data-score="3.57" data-date="2026-12-02" data-themes="" data-text="revolut backer glade brook raises fresh funds to capitalise on ai ‘shake-out’ us firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities">
@@ -6215,7 +6215,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08"],
     datasets: [{
-      data: [69, 65, 64, 28, 37, 57, 5],
+      data: [69, 65, 64, 28, 37, 57, 6],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,

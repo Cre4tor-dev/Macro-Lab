@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-      "link": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
-      "published_date": "Tue, 01 Dec 2026 03:42:20 GMT",
-      "scrape_timestamp": "2026-12-01T04:04:23.900928+00:00",
-      "content": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "OpenAI investor doubts grow over valuation and cash needs",
       "link": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 05:00:22 GMT",
@@ -4421,11 +4410,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China’s exports jump by a third despite pushback from EU and US",
+      "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 03:14:05 GMT",
+      "scrape_timestamp": "2026-12-08T04:03:00.993773+00:00",
+      "content": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T03:03:19.388719+00:00",
+  "last_updated": "2026-12-08T04:03:19.607892+00:00",
   "metadata": {
-    "total_runs": 3600,
+    "total_runs": 3601,
     "sources": [
       "Financial Times"
     ],
