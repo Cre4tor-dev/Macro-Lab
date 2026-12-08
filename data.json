@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nuclear threats are not deterring anyone anymore",
-      "link": "https://www.ft.com/content/65e7794b-f659-4455-92f2-cbb53e5982dd",
-      "published_date": "Tue, 01 Dec 2026 17:37:50 GMT",
-      "scrape_timestamp": "2026-12-01T18:04:23.676885+00:00",
-      "content": "Ukraine has shown that Putin’s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
-      "link": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 17:35:29 GMT",
-      "scrape_timestamp": "2026-12-01T18:04:23.877071+00:00",
-      "content": "GPT-6 Astra and GPT-6.2 Astra passed the hardest security challenge to date, highlighting the speed of progress",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Air India’s owners to inject $3.5bn into ailing carrier",
-      "link": "https://www.ft.com/content/5f4fcf2c-36b6-48ac-9caf-b67271cc15f2?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 17:13:10 GMT",
-      "scrape_timestamp": "2026-12-01T18:04:24.277418+00:00",
-      "content": "Tata Sons and Singapore Airlines to support turnaround effort under new chief executive",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US borrowing costs rise to highest level in two weeks",
       "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 18:41:37 GMT",
@@ -4223,11 +4190,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+      "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 17:36:02 GMT",
+      "scrape_timestamp": "2026-12-08T18:03:14.083931+00:00",
+      "content": "Statement comes amid growing concerns over cyber security",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Submit your questions: What happens if AI cracks encryption?",
+      "link": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 17:47:36 GMT",
+      "scrape_timestamp": "2026-12-08T18:03:14.484321+00:00",
+      "content": "Take part in a live written Q&amp;A with cyber security correspondent Tom Wilson and global tech correspondent Tim Bradshaw on Wednesday, December 9 at 2pm GMT",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
+      "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 17:15:41 GMT",
+      "scrape_timestamp": "2026-12-08T18:03:14.684513+00:00",
+      "content": "Justice department links US-listed electronics group to chip export scandal that has engulfed Jensen Huang",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Churchill portrait thief seeks leniency from Canadian court",
+      "link": "https://www.ft.com/content/91a5f66e-bc0c-4995-a20d-938c441cd510?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 17:44:08 GMT",
+      "scrape_timestamp": "2026-12-08T18:03:17.011460+00:00",
+      "content": "‘The Roaring Lion’ was stolen from an Ottawa hotel in 2022",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T17:03:07.372666+00:00",
+  "last_updated": "2026-12-08T18:03:35.805053+00:00",
   "metadata": {
-    "total_runs": 3614,
+    "total_runs": 3615,
     "sources": [
       "Financial Times"
     ],
