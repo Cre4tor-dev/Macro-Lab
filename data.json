@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Jensen Huang says he did not give sensitive information to suspected Chinese spy",
-      "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 13:45:38 GMT",
-      "scrape_timestamp": "2026-12-01T14:04:03.592418+00:00",
-      "content": "Nvidia CEO to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "French far left strikes deal with Greens",
       "link": "https://www.ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 14:41:08 GMT",
@@ -73,50 +62,6 @@
       "published_date": "Tue, 01 Dec 2026 14:15:55 GMT",
       "scrape_timestamp": "2026-12-01T15:04:03.754034+00:00",
       "content": "Contentious plan to redraw constituency boundaries sparks fears of gerrymandering",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Huang to be grilled by Congress over affair with suspected spy",
-      "link": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 14:00:02 GMT",
-      "scrape_timestamp": "2026-12-01T15:04:03.954203+00:00",
-      "content": "Also in today’s newsletter, is America’s fracking boom over?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russian attack hits UK ambassador’s residence in Kyiv",
-      "link": "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 13:52:45 GMT",
-      "scrape_timestamp": "2026-12-01T15:04:04.154378+00:00",
-      "content": "Andy Burnham condemns ‘reckless’ attack and says it shows ‘complete disregard for peace’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The very thin promise of Heal",
-      "link": "https://www.ft.com/content/c06c7c5f-884e-45db-a723-be63adacee34?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 13:23:13 GMT",
-      "scrape_timestamp": "2026-12-01T15:04:04.354563+00:00",
-      "content": "You’d need a hard heart to be unmoved by the Princess of Wales’s cancer film. But was it really a documentary — or a faultless performance?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Tories pause candidate selection after Badenoch’s allies lose out",
-      "link": "https://www.ft.com/content/b1f7ccc4-745a-497a-95c9-3481d7b9cdae?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 13:18:27 GMT",
-      "scrape_timestamp": "2026-12-01T15:04:04.554746+00:00",
-      "content": "Former cabinet minister Simon Clarke and economist Rupert Harrison both recently failed to be chosen to contest target seats",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4333,11 +4278,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028",
+      "link": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
+      "published_date": "Tue, 08 Dec 2026 13:27:54 GMT",
+      "scrape_timestamp": "2026-12-08T14:02:41.689911+00:00",
+      "content": "Move means leftwing Democrat has ruled out run for presidency",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI is telling us the truth about cryptography",
+      "link": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+      "published_date": "Tue, 08 Dec 2026 13:00:01 GMT",
+      "scrape_timestamp": "2026-12-08T14:02:42.891013+00:00",
+      "content": "The technology will show us vulnerabilities but also what is secure and how to build defences",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump tax changes prompted donors to ‘frontload’ charitable giving",
+      "link": "https://www.ft.com/content/fb100afd-afd8-42b1-9ae1-ba568141cebf?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 13:00:01 GMT",
+      "scrape_timestamp": "2026-12-08T14:02:44.545018+00:00",
+      "content": "Contributions to donor-advised funds rose 22% to $113bn last year, says a new report",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T13:03:09.949749+00:00",
+  "last_updated": "2026-12-08T14:03:02.165380+00:00",
   "metadata": {
-    "total_runs": 3610,
+    "total_runs": 3611,
     "sources": [
       "Financial Times"
     ],
