@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Prada Group changes its name to 1913",
-      "link": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 11:07:35 GMT",
-      "scrape_timestamp": "2026-12-01T12:04:41.150119+00:00",
-      "content": "New corporate name refers to  year the Italian luxury brand was founded",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
-      "link": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 11:49:02 GMT",
-      "scrape_timestamp": "2026-12-01T12:04:42.222396+00:00",
-      "content": "Float draws millions of ordinary Nigerians after advertising blitz",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump and Huang can’t save each other",
       "link": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 12:38:55 GMT",
@@ -84,28 +62,6 @@
       "published_date": "Tue, 01 Dec 2026 12:07:43 GMT",
       "scrape_timestamp": "2026-12-01T13:04:45.809790+00:00",
       "content": "Move adds to uncertainty over a fund that has quickly become a fixture of the largest economy in south-east Asia",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "In charts: Vox’s rise across Spain",
-      "link": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 12:00:50 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:46.009937+00:00",
-      "content": "The far-right party’s anti-immigration message won support across nearly 90% of Spanish municipalities",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Colombia’s oil and gas revival faces stiff competition",
-      "link": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 12:00:02 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:46.210116+00:00",
-      "content": "Attracting companies may prove difficult in a region where Venezuela, Guyana and Brazil are increasing production",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4366,11 +4322,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trafigura to hand $8bn to traders as profits hit record",
+      "link": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 10:59:59 GMT",
+      "scrape_timestamp": "2026-12-08T12:03:28.040177+00:00",
+      "content": "Earnings at Swiss trading company soar after Middle East conflict raises volatility in energy and metals markets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Germany elects first far-right state premier since second world war",
+      "link": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 11:34:45 GMT",
+      "scrape_timestamp": "2026-12-08T12:03:29.040629+00:00",
+      "content": "Alternative for Germany leader Ulrich Siegmund voted to run eastern German state of Saxony-Anhalt",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Airline fuel bills to hit record $440bn in 2027",
+      "link": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 11:23:59 GMT",
+      "scrape_timestamp": "2026-12-08T12:03:30.355801+00:00",
+      "content": "Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Letter bombs fuel fears over dissident Irish republicans",
+      "link": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 10:52:01 GMT",
+      "scrape_timestamp": "2026-12-08T12:03:30.755983+00:00",
+      "content": "New IRA suspected of being behind packages sent to British army base and Northern Irish police officer’s home",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T11:02:58.650875+00:00",
+  "last_updated": "2026-12-08T12:03:48.665624+00:00",
   "metadata": {
-    "total_runs": 3608,
+    "total_runs": 3609,
     "sources": [
       "Financial Times"
     ],
