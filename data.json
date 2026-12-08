@@ -4366,11 +4366,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
+      "link": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 07:30:30 GMT",
+      "scrape_timestamp": "2026-12-08T09:03:09.396904+00:00",
+      "content": "Lawsuit targeting Elon Musk’s company follows similar filing brought by publisher against OpenAI and Microsoft",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T08:03:40.008681+00:00",
+  "last_updated": "2026-12-08T09:03:26.351736+00:00",
   "metadata": {
-    "total_runs": 3605,
+    "total_runs": 3606,
     "sources": [
       "Financial Times"
     ],
