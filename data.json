@@ -4234,11 +4234,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MPs approve £3bn plan for first phase of Westminster restoration",
+      "link": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 20:08:17 GMT",
+      "scrape_timestamp": "2026-12-08T21:02:56.433338+00:00",
+      "content": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T20:03:04.234398+00:00",
+  "last_updated": "2026-12-08T21:03:14.867607+00:00",
   "metadata": {
-    "total_runs": 3617,
+    "total_runs": 3618,
     "sources": [
       "Financial Times"
     ],
