@@ -57,17 +57,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Healey’s letter to households is symptom of larger malaise",
-      "link": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 09:30:10 GMT",
-      "scrape_timestamp": "2026-12-01T11:03:38.509946+00:00",
-      "content": "Focus on cost of living leads government to prioritise short-term measures at expense of longer-term reform",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Prada Group changes its name to 1913",
       "link": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 11:07:35 GMT",
@@ -4377,11 +4366,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US tech stocks set to rise after Nvidia sparks sell-off",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 09:38:35 GMT",
+      "scrape_timestamp": "2026-12-08T10:02:58.929469+00:00",
+      "content": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Griffith’s overture to City aims to unite a coalition around economics",
+      "link": "https://www.ft.com/content/6d27e449-0c6c-4a82-afbe-b588e50619bf?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 09:30:06 GMT",
+      "scrape_timestamp": "2026-12-08T10:03:00.628508+00:00",
+      "content": "Shadow chancellor’s proposals move the Conservatives on to Labour’s ground, which could unsettle the government",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
+      "link": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 09:02:29 GMT",
+      "scrape_timestamp": "2026-12-08T10:03:00.828680+00:00",
+      "content": "Li Qiang’s trip will be the most significant by a Chinese politician since President Xi Jinping’s 2015 state visit",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T09:03:26.351736+00:00",
+  "last_updated": "2026-12-08T10:03:17.637174+00:00",
   "metadata": {
-    "total_runs": 3606,
+    "total_runs": 3607,
     "sources": [
       "Financial Times"
     ],
