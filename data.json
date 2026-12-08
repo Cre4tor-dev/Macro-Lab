@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US baseball faces shutdown as team owners push for player salary cap",
-      "link": "https://www.ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 22:48:51 GMT",
-      "scrape_timestamp": "2026-12-01T23:03:18.334307+00:00",
-      "content": "Battle over the economics of Major League Baseball threatens to derail next year’s season despite commercial resurgence",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Hizbollah supporters block Beirut’s streets in protest over cabinet ruling",
-      "link": "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 22:06:31 GMT",
-      "scrape_timestamp": "2026-12-01T23:03:19.050321+00:00",
-      "content": "Lebanese government refers case over truck containing explosives to special court amid attempts to disarm militant group",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Warren Buffett dies at 96",
       "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 23:20:23 GMT",
@@ -4234,11 +4212,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Schwarzman gives National Theatre record £50mn",
+      "link": "https://www.ft.com/content/131f55e9-352d-42d2-a053-9c91ad986dfe?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 21:00:02 GMT",
+      "scrape_timestamp": "2026-12-08T23:02:44.256215+00:00",
+      "content": "Donation marks one of the largest reported gifts to a British performing arts organisation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s communications director to step down in new year",
+      "link": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 22:47:19 GMT",
+      "scrape_timestamp": "2026-12-08T23:02:44.456313+00:00",
+      "content": "Steven Cheung announces his departure weeks after the  Republicans’ heavy midterm election losses",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T22:02:17.745273+00:00",
+  "last_updated": "2026-12-08T23:03:02.911216+00:00",
   "metadata": {
-    "total_runs": 3619,
+    "total_runs": 3620,
     "sources": [
       "Financial Times"
     ],
