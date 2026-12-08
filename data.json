@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
-      "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
-      "published_date": "Mon, 30 Nov 2026 23:19:00 GMT",
-      "scrape_timestamp": "2026-12-01T00:08:19.311335+00:00",
-      "content": "Trump Media & Technology Group sells cryptocurrency assets and takes on new obligations to repay sum",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
       "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
       "published_date": "Tue, 01 Dec 2026 00:51:07 GMT",
@@ -4432,11 +4421,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
+      "link": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
+      "published_date": "Mon, 07 Dec 2026 22:58:55 GMT",
+      "scrape_timestamp": "2026-12-08T00:45:00.775337+00:00",
+      "content": "Conservatives and Reform UK fail with attempt to block bill that enacts Andy Burnham’s deal to partially reset Britain’s relations with the bloc",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
+      "link": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 00:01:05 GMT",
+      "scrape_timestamp": "2026-12-08T00:45:01.839550+00:00",
+      "content": "Nuffield Council argues that scientific and medical benefits could follow if 14-day rule is relaxed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-07T23:02:59.776241+00:00",
+  "last_updated": "2026-12-08T00:45:18.892304+00:00",
   "metadata": {
-    "total_runs": 3596,
+    "total_runs": 3597,
     "sources": [
       "Financial Times"
     ],
