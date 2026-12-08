@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Democrats re-elect Chuck Schumer as US Senate leader",
-      "link": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 16:27:30 GMT",
-      "scrape_timestamp": "2026-12-01T17:03:55.178532+00:00",
-      "content": "New York senator sees off challenge from party’s progressive wing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Jolts data points to tighter US labour market conditions",
-      "link": "https://www.ft.com/content/9b7897cd-2bd5-4cd2-97f9-c3757b64b84a",
-      "published_date": "Tue, 01 Dec 2026 16:54:22 GMT",
-      "scrape_timestamp": "2026-12-01T17:03:56.885290+00:00",
-      "content": "Number of lay-offs fell again in October, showing that businesses are less willing to lose workers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Streeting says UK military procurement relies too much on ‘defence giants’",
-      "link": "https://www.ft.com/content/69d3423d-c26c-4805-8f5e-c15bdad1bbf6?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 16:35:17 GMT",
-      "scrape_timestamp": "2026-12-01T17:03:57.085462+00:00",
-      "content": "Defence secretary’s comments come a day after the MoD approved a £2.2bn increase in funding for the troubled Ajax armoured vehicle programme",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nuclear threats are not deterring anyone anymore",
       "link": "https://www.ft.com/content/65e7794b-f659-4455-92f2-cbb53e5982dd",
       "published_date": "Tue, 01 Dec 2026 17:37:50 GMT",
@@ -62,17 +29,6 @@
       "published_date": "Tue, 01 Dec 2026 17:13:10 GMT",
       "scrape_timestamp": "2026-12-01T18:04:24.277418+00:00",
       "content": "Tata Sons and Singapore Airlines to support turnaround effort under new chief executive",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The Man Who Read Books — solace amid the rubble of Gaza",
-      "link": "https://www.ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa",
-      "published_date": "Tue, 01 Dec 2026 17:00:04 GMT",
-      "scrape_timestamp": "2026-12-01T18:04:24.477595+00:00",
-      "content": "Rachid Benzine’s novel poignantly evokes the consolation of stories in the words and pictures of a photographer and a local bookseller",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4245,11 +4201,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents",
+      "link": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 15:54:34 GMT",
+      "scrape_timestamp": "2026-12-08T17:02:45.771403+00:00",
+      "content": "Plan is latest in socialist mayor’s drive to ‘tax the rich’ to address the cost of living crisis",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Macron launches plan for Europe’s biggest nuclear revival",
+      "link": "https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 15:44:30 GMT",
+      "scrape_timestamp": "2026-12-08T17:02:49.206344+00:00",
+      "content": "France to build eight extra reactors in coming decades in addition to six already under way",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T16:03:21.939946+00:00",
+  "last_updated": "2026-12-08T17:03:07.372666+00:00",
   "metadata": {
-    "total_runs": 3613,
+    "total_runs": 3614,
     "sources": [
       "Financial Times"
     ],
