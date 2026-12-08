@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US borrowing costs rise to highest level in two weeks",
-      "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 18:41:37 GMT",
-      "scrape_timestamp": "2026-12-01T19:03:33.933345+00:00",
-      "content": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
       "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 19:28:34 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Tue, 01 Dec 2026 19:50:34 GMT",
       "scrape_timestamp": "2026-12-01T20:03:40.750260+00:00",
       "content": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The ‘intelligence explosion’ must be contained",
-      "link": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 18:04:16 GMT",
-      "scrape_timestamp": "2026-12-01T23:03:16.732867+00:00",
-      "content": "The prospect of recursive-self improvement raises new concerns over AI",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4234,11 +4212,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "America’s demographic turning point",
+      "link": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 18:23:52 GMT",
+      "scrape_timestamp": "2026-12-08T19:02:29.321376+00:00",
+      "content": "Negative net immigration threatens US labour supply, productivity and tax revenues",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Scotland sets out plans to ‘significantly limit’ new data centres",
+      "link": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 18:12:40 GMT",
+      "scrape_timestamp": "2026-12-08T19:02:29.521617+00:00",
+      "content": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+      "link": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 18:01:06 GMT",
+      "scrape_timestamp": "2026-12-08T19:02:29.721833+00:00",
+      "content": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T18:03:35.805053+00:00",
+  "last_updated": "2026-12-08T19:02:46.779676+00:00",
   "metadata": {
-    "total_runs": 3615,
+    "total_runs": 3616,
     "sources": [
       "Financial Times"
     ],
