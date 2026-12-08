@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "FirstFT: Jensen Huang says he did not give sensitive information to alleged Chinese spy",
-      "link": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 21:53:04 GMT",
-      "scrape_timestamp": "2026-12-01T23:03:19.450658+00:00",
-      "content": "Also in today’s newsletter: Kim Jong Un visits China and Narendra Modi wins vote to expand India’s parliament",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Warren Buffett dies at 96",
       "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 23:20:23 GMT",
@@ -4247,9 +4236,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T21:03:14.867607+00:00",
+  "last_updated": "2026-12-08T22:02:17.745273+00:00",
   "metadata": {
-    "total_runs": 3618,
+    "total_runs": 3619,
     "sources": [
       "Financial Times"
     ],
