@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Ford to end German car production after 100-year history",
-      "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 10:51:38 GMT",
-      "scrape_timestamp": "2026-12-01T11:03:35.777513+00:00",
-      "content": "US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Lagarde set to be named World Economic Forum chair",
-      "link": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 10:35:30 GMT",
-      "scrape_timestamp": "2026-12-01T11:03:35.977739+00:00",
-      "content": "European Central Bank president’s appointment ends period of leadership uncertainty at body behind elite conference",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Eurozone inflation eases to 3.7% in November",
-      "link": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 10:43:20 GMT",
-      "scrape_timestamp": "2026-12-01T11:03:36.177954+00:00",
-      "content": "Consumer price growth remains far above the ECB’s 2% target",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Jewish settlers attack West Bank churches",
-      "link": "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 10:49:45 GMT",
-      "scrape_timestamp": "2026-12-01T11:03:37.509041+00:00",
-      "content": "Arson attacks follow dramatic surge in settler violence under Benjamin Netanyahu’s far-right government",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
-      "link": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 10:43:49 GMT",
-      "scrape_timestamp": "2026-12-01T11:03:37.709204+00:00",
-      "content": "French industry minister says ‘Made in Europe makes no sense if it’s Made in the World’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Prada Group changes its name to 1913",
       "link": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 11:07:35 GMT",
@@ -68,44 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "US population set to fall after Trump’s immigration crackdown",
-      "link": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 11:00:01 GMT",
-      "scrape_timestamp": "2026-12-01T12:04:41.350333+00:00",
-      "content": "The number of people in the country has declined only once before since census records began in 1790",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump’s big healthcare cuts begin to bite",
-      "link": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
-      "published_date": "Tue, 01 Dec 2026 11:00:01 GMT",
-      "scrape_timestamp": "2026-12-01T12:04:41.550539+00:00",
-      "content": "Democrats say reversing Medicaid reforms will be a top priority after midterm elections rout",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
       "link": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 11:49:02 GMT",
       "scrape_timestamp": "2026-12-01T12:04:42.222396+00:00",
       "content": "Float draws millions of ordinary Nigerians after advertising blitz",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Why was 2016 the best year for restaurants?",
-      "link": "https://www.ft.com/content/e77c8795-d9da-4941-bf60-cea7ffdf39f8",
-      "published_date": "Tue, 01 Dec 2026 11:00:01 GMT",
-      "scrape_timestamp": "2026-12-01T12:04:42.622839+00:00",
-      "content": "Revisiting the greatest hits of the past decade’s dining boom",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4399,11 +4311,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of Korea chief defends rising rates in face of AI boom",
+      "link": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 10:05:45 GMT",
+      "scrape_timestamp": "2026-12-08T11:02:41.823362+00:00",
+      "content": "Korea has increased borrowing costs three times since July as it seeks to spread chip windfall through economy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Audi clashes with workers over plan to cut 12,500 jobs",
+      "link": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 10:34:52 GMT",
+      "scrape_timestamp": "2026-12-08T11:02:42.468864+00:00",
+      "content": "Workers fight proposed factory closures in Germany but have backed a plan for the VW subsidiary to open a new US plant",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Alphaville LLC releases its 2027 Outlook",
+      "link": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
+      "published_date": "Tue, 08 Dec 2026 10:24:24 GMT",
+      "scrape_timestamp": "2026-12-08T11:02:42.669067+00:00",
+      "content": "Years for no fears",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Pay growth supports Bank of Japan’s quarterly tightening schedule",
+      "link": "https://www.ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
+      "published_date": "Tue, 08 Dec 2026 10:19:21 GMT",
+      "scrape_timestamp": "2026-12-08T11:02:42.869241+00:00",
+      "content": "Real wage growth has been positive every month of this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU countries set to scrap new carbon charges on flights",
+      "link": "https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 10:07:06 GMT",
+      "scrape_timestamp": "2026-12-08T11:02:43.069402+00:00",
+      "content": "Plan to force flights departing the EU to pay for carbon emissions was opposed by airlines and many member states",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T10:03:17.637174+00:00",
+  "last_updated": "2026-12-08T11:02:58.650875+00:00",
   "metadata": {
-    "total_runs": 3607,
+    "total_runs": 3608,
     "sources": [
       "Financial Times"
     ],
