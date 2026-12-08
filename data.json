@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Kevin Warsh and the ghost of Christmas past",
-      "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 06:30:08 GMT",
-      "scrape_timestamp": "2026-12-01T08:04:23.353929+00:00",
-      "content": "2018 redux?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Ford to end German car production after 100-year history",
       "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 10:51:38 GMT",
@@ -4388,11 +4377,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The book industry is riven with Pangram angst",
+      "link": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-08T07:02:35.399948+00:00",
+      "content": "Controversies arising from the use of an AI detection tool are spreading across social media",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US, Ukraine and Europe ‘aligned’ on Russia talks, claims Rutte",
+      "link": "https://www.ft.com/content/aec0055d-9123-4885-a4b0-45ffb0521e34?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 06:00:06 GMT",
+      "scrape_timestamp": "2026-12-08T07:02:36.819826+00:00",
+      "content": "Also in this newsletter: Europeans are wary of Trump, Putin — and von der Leyen",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T06:04:53.608885+00:00",
+  "last_updated": "2026-12-08T07:02:53.511056+00:00",
   "metadata": {
-    "total_runs": 3603,
+    "total_runs": 3604,
     "sources": [
       "Financial Times"
     ],
