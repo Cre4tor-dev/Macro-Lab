@@ -35,28 +35,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Von der Leyen enters the fray in bid to strike year-end EU budget deal",
-      "link": "https://www.ft.com/content/475794c9-b5db-4b45-994a-93624d2d7c20?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 06:00:08 GMT",
-      "scrape_timestamp": "2026-12-01T08:04:23.554109+00:00",
-      "content": "Also in this newsletter: Brussels set to delay US fish import controls again",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Wealth distribution trends are annoyingly messy",
-      "link": "https://www.ft.com/content/9d29ebc7-a545-4b7a-8720-fd628847d4bd",
-      "published_date": "Tue, 01 Dec 2026 06:00:08 GMT",
-      "scrape_timestamp": "2026-12-01T08:04:23.754287+00:00",
-      "content": "K popped?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Ford to end German car production after 100-year history",
       "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 10:51:38 GMT",
@@ -4234,11 +4212,187 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese smugglers reroute AI chips through Europe",
+      "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:34.484988+00:00",
+      "content": "US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Investment-grade inflation",
+      "link": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:08 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:34.685086+00:00",
+      "content": "Top credit ratings are opening the way for complex deals to fund the AI boom. Retirement savings could be at risk",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Who killed the teen Saturday job?",
+      "link": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:34.885184+00:00",
+      "content": "Casual work in shops and cafés isn’t glamorous, but it has a powerfully positive effect on young people’s prospects",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+      "link": "https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:35.285375+00:00",
+      "content": "Industry group Euratex claims high US tariffs have diverted cheap China-made products from America to Europe",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US in talks with Glencore and First Quantum to build copper smelter",
+      "link": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:36.085766+00:00",
+      "content": "Washington seeks to expand domestic processing capacity to break China’s metals dominance",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Australia arrests citizen over alleged spying for China",
+      "link": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:06:49 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:36.790493+00:00",
+      "content": "Federal police say accountant will be charged with providing information to Ministry of State Security",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "North America Innovative Lawyers",
+      "link": "https://www.ft.com/reports/north-america-innovative-lawyers?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:03:43 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:36.990583+00:00",
+      "content": "The FT top 40 law firms, plus: law firm leaders look ahead after a brutal year. Also: how far and how fast will new law firm ownership formats go; is ‘build-your-own’ tech a potential source of revenue; and companies put Chapter 11 to novel use",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "M&S to boost non-executive pay to help directors buy more shares",
+      "link": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:37.190669+00:00",
+      "content": "Retailer’s move comes amid broader debate about boardroom remuneration",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Making a splash: Copenhagen’s new starchitect-designed ‘Water Culture House’",
+      "link": "https://www.ft.com/content/3ffdb93e-f3ed-4d7a-86f9-0d749622eae8",
+      "published_date": "Tue, 08 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:37.390759+00:00",
+      "content": "A rooftop soak with harbour views costs less than a coffee at KAI, a striking new public swimming pool and waterfront landmark by Kengo Kuma & Associates",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Elon Musk’s $3.6tn merger maths collapses",
+      "link": "https://www.ft.com/content/36fc136a-ca82-4311-8d62-460aac911a27?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:37.991025+00:00",
+      "content": "Tesla and SpaceX have ended talks on a tie-up after failing to agree terms including a valuation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘It’s an act of resistance to watch this movie’: the 54-year making of Once Upon a Time in Harlem",
+      "link": "https://www.ft.com/content/50a25520-150b-4457-b1f2-7af58f8aa1f0",
+      "published_date": "Tue, 08 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:38.191115+00:00",
+      "content": "A 1972 party attended by leading lights of the Harlem Renaissance has become one of the standout films of the year — so why was it buried for so long?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Spain’s new PM set to inherit a slowing economy and a mountain of debt",
+      "link": "https://www.ft.com/content/4cdc9af6-df12-417f-abdc-12ebc7529382?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:38.391208+00:00",
+      "content": "Alberto Núñez Feijóo will struggle to reconcile some of his and Vox’s campaign pledges on immigration, tax cuts and pensions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "South Korea holds opportunities beyond the chipmakers",
+      "link": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:28 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:38.791379+00:00",
+      "content": "Shipbuilding is a promising industry that investors have mostly overlooked",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Democrats prepare to exert investigative powers",
+      "link": "https://www.ft.com/content/873be29d-359f-4240-be3b-e9d1faeae3b8?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:38.991461+00:00",
+      "content": "Switch of control in Senate and House of Representatives raises prospects of legal probes",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Legal practitioners: Texas, SpaceX and the future shape of legal work",
+      "link": "https://www.ft.com/content/3c4cbd97-44bf-45c8-a373-07567b3999b1?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:39.191554+00:00",
+      "content": "Ten lawyers are recognised for breakthrough work across several areas of the law",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "In-house teams: case studies",
+      "link": "https://www.ft.com/content/b6ef9f1b-1162-4a7c-8a30-33bff71455c7",
+      "published_date": "Tue, 08 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-08T06:04:39.391645+00:00",
+      "content": "Five categories of ‘case study’ in an annual snapshot of corporate lawyers’ innovations, including ‘digital solutions’ and ‘operational transformation’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T05:03:06.746167+00:00",
+  "last_updated": "2026-12-08T06:04:53.608885+00:00",
   "metadata": {
-    "total_runs": 3602,
+    "total_runs": 3603,
     "sources": [
       "Financial Times"
     ],
