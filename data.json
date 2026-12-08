@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The mysterious downfall of Shanghai’s party boss",
-      "link": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 07:08:47 GMT",
-      "scrape_timestamp": "2026-12-01T08:04:20.860083+00:00",
-      "content": "Chen Jining was a model technocrat on track for the highest echelons of China’s leadership",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK house prices fall for third consecutive month, Nationwide says",
-      "link": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 07:54:05 GMT",
-      "scrape_timestamp": "2026-12-01T08:04:22.953563+00:00",
-      "content": "Mortgage lender’s figures are latest sign of housing market slowdown",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Ford to end German car production after 100-year history",
       "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 10:51:38 GMT",
@@ -84,17 +62,6 @@
       "published_date": "Tue, 01 Dec 2026 09:30:10 GMT",
       "scrape_timestamp": "2026-12-01T11:03:38.509946+00:00",
       "content": "Focus on cost of living leads government to prioritise short-term measures at expense of longer-term reform",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Thames Water creditors offer government ‘golden share’ in rescue plan",
-      "link": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 07:55:51 GMT",
-      "scrape_timestamp": "2026-12-01T11:03:38.910304+00:00",
-      "content": "Embattled utility’s creditors include hedge funds Elliott Management and Silver Point Capital",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4401,9 +4368,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T07:02:53.511056+00:00",
+  "last_updated": "2026-12-08T08:03:40.008681+00:00",
   "metadata": {
-    "total_runs": 3604,
+    "total_runs": 3605,
     "sources": [
       "Financial Times"
     ],
