@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The three key questions facing Jensen Huang on Capitol Hill",
-      "link": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 15:39:27 GMT",
-      "scrape_timestamp": "2026-12-01T16:03:42.510419+00:00",
-      "content": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The Tories must remember that London doesn’t always lean Labour",
-      "link": "https://www.ft.com/content/6bc44e04-7418-48b3-9a69-8bbf65facb57",
-      "published_date": "Tue, 01 Dec 2026 15:40:12 GMT",
-      "scrape_timestamp": "2026-12-01T16:03:45.043724+00:00",
-      "content": "Boris Johnson’s success as the capital’s mayor holds valuable lessons for James Cleverly",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK summons Chinese ambassador over guards’ apparent use of stun guns",
-      "link": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 15:09:09 GMT",
-      "scrape_timestamp": "2026-12-01T16:03:45.444146+00:00",
-      "content": "Police forced to drop investigation into security officers seeming to brandish illegal weapons",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘Andy has gripped this now’: how Burnham learnt to start worrying about AI",
-      "link": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 15:05:44 GMT",
-      "scrape_timestamp": "2026-12-01T16:03:45.644341+00:00",
-      "content": "Prime minister’s latest moves in effect acknowledge the flaws in his government’s initial approach to the technology",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "First Citizens Bank strikes it lucky in the post-Thanksgiving bargain hunt",
-      "link": "https://www.ft.com/content/aea3fc74-0e1c-4219-a29c-07ed79a07072?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 15:03:04 GMT",
-      "scrape_timestamp": "2026-12-01T16:03:45.844547+00:00",
-      "content": "Rescuing troubled banks has been a good bet for the US lender, whose shares have almost tripled in five years",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Democrats re-elect Chuck Schumer as US Senate leader",
       "link": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 16:27:30 GMT",
@@ -4289,11 +4234,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+      "link": "https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 14:54:54 GMT",
+      "scrape_timestamp": "2026-12-08T16:03:04.452904+00:00",
+      "content": "Defence minister Martin Herem says shooting drones with anti-aircraft missiles is not economical",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T15:03:03.498159+00:00",
+  "last_updated": "2026-12-08T16:03:21.939946+00:00",
   "metadata": {
-    "total_runs": 3612,
+    "total_runs": 3613,
     "sources": [
       "Financial Times"
     ],
