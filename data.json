@@ -2,72 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump and Huang can’t save each other",
-      "link": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 12:38:55 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:42.315372+00:00",
-      "content": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "ECB warns Giorgia Meloni’s government over bank tax plans",
-      "link": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 12:36:08 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:44.608880+00:00",
-      "content": "Prime minister’s ruling coalition wants to increase the corporation tax rate for financial institutions in its final budget before next year’s general election",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The real challenge for Hernández de Cos at ECB",
-      "link": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 12:30:02 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:45.009215+00:00",
-      "content": "Eurozone’s new central bank president has opportunity to transform euro",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The ghosts that haunted postwar Japan",
-      "link": "https://www.ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
-      "published_date": "Tue, 01 Dec 2026 12:30:02 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:45.209384+00:00",
-      "content": "Two New York exhibitions trace how the country’s photographers confronted defeat and military occupation in the aftermath of the second world war",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Dip in inflation unlikely to deter ECB’s December rate rise",
-      "link": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
-      "published_date": "Tue, 01 Dec 2026 12:22:40 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:45.609651+00:00",
-      "content": "Falling energy prices contributed heavily to 0.6% month-on-month decline in overall HICP",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Indonesian sovereign wealth fund’s investment boss steps down suddenly",
-      "link": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 12:07:43 GMT",
-      "scrape_timestamp": "2026-12-01T13:04:45.809790+00:00",
-      "content": "Move adds to uncertainty over a fund that has quickly become a fixture of the largest economy in south-east Asia",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Jensen Huang says he did not give sensitive information to suspected Chinese spy",
       "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 13:45:38 GMT",
@@ -183,17 +117,6 @@
       "published_date": "Tue, 01 Dec 2026 13:18:27 GMT",
       "scrape_timestamp": "2026-12-01T15:04:04.554746+00:00",
       "content": "Former cabinet minister Simon Clarke and economist Rupert Harrison both recently failed to be chosen to contest target seats",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "North Korea’s Kim Jong Un holds talks with Xi Jinping in China",
-      "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 12:30:44 GMT",
-      "scrape_timestamp": "2026-12-01T15:04:05.355517+00:00",
-      "content": "Analysts say dictator’s first state visit to giant neighbour aims to deepen countries’ economic and geopolitical partnership",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4366,11 +4289,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Rubio and Vance’s futile battle to succeed Trump",
+      "link": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 12:42:10 GMT",
+      "scrape_timestamp": "2026-12-08T13:02:51.927647+00:00",
+      "content": "The US president’s endorsement is a kiss of death that neither can live without",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
+      "link": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 12:00:04 GMT",
+      "scrape_timestamp": "2026-12-08T13:02:52.528235+00:00",
+      "content": "Brad Smith warns that the technology poses ‘serious risk’ to food, water and electricity systems if left unchecked",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How is AI reshaping the economy?",
+      "link": "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 12:30:02 GMT",
+      "scrape_timestamp": "2026-12-08T13:02:53.970673+00:00",
+      "content": "The effects of the technology are now visible, but do not yet amount to a productivity miracle",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
+      "link": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 12:00:04 GMT",
+      "scrape_timestamp": "2026-12-08T13:02:54.571251+00:00",
+      "content": "Traders criticised the city-state’s financial ecosystem for remaining on the sidelines at a time of huge stress across energy and metals markets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T12:03:48.665624+00:00",
+  "last_updated": "2026-12-08T13:03:09.949749+00:00",
   "metadata": {
-    "total_runs": 3609,
+    "total_runs": 3610,
     "sources": [
       "Financial Times"
     ],
