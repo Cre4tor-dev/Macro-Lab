@@ -2,182 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "OpenAI investor doubts grow over valuation and cash needs",
-      "link": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:22 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:19.882887+00:00",
-      "content": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How AI became the biggest threat to global finance",
-      "link": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:22 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:20.483471+00:00",
-      "content": "The technology could cause bank runs, market meltdowns and major security breaches. Do regulators need to do more?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump is making his tariff wall impossible to dismantle",
-      "link": "https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f",
-      "published_date": "Tue, 01 Dec 2026 05:00:28 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:20.683676+00:00",
-      "content": "Restrictive trade policies are notoriously tricky to lift once vested interests come to rely on them",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Why Deutsche Bank’s CEO should not rest easy",
-      "link": "https://www.ft.com/content/d589477c-7108-4827-a6c6-91307e700f79?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:28 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:20.883887+00:00",
-      "content": "Despite progress under Christian Sewing, recent revelations point to a toxic legacy at the lender and the emergence of new risks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
-      "link": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:28 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:21.484517+00:00",
-      "content": "MSCI metals and mining index has fallen by more than a quarter since peaking in August",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal",
-      "link": "https://www.ft.com/content/f0b8467c-47e3-4588-8d39-3fbba65eb477?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:22 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:21.684726+00:00",
-      "content": "Attempt to block lenders from working with law firm is part of an industry-wide effort to impose exacting terms on creditors",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Healey vows to use new European defence bank to fund Britain’s armed forces",
-      "link": "https://www.ft.com/content/d4e89302-3df1-4495-8e41-786714fd12dd?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:38 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:23.185506+00:00",
-      "content": "Chancellor says mechanism would help fund big increase in military spending ‘while maintaining sustainable public finances’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US poised for sweeping overhaul of energy infrastructure development",
-      "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:38 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:23.385705+00:00",
-      "content": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "France says the US is ready to lower champagne tariffs",
-      "link": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:38 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:23.585883+00:00",
-      "content": "Trade minister Nicolas Forissier tells journalists that Washington is ‘starting to move’ on reducing the 10% rate",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "OpenAI’s high-stakes fundraising",
-      "link": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:38 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:23.786107+00:00",
-      "content": "The AI company’s investors are increasingly concerned about its valuation and ability to raise cash",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How a ‘super violent’ cartel took over Mexico’s ‘Hamptons’",
-      "link": "https://www.ft.com/content/602a0f7c-630e-4421-82a4-d066e7722c7e?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:28 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:23.986295+00:00",
-      "content": "The getaway for Mexico City’s powerful elites is controlled by an offshoot of a criminal group that preached ‘divine justice’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Student housing faces a university challenge",
-      "link": "https://www.ft.com/content/b8dbc3bb-0860-4ad2-ab2c-4b474066dde0?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:28 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:24.586884+00:00",
-      "content": "After two decades of expansion, Unite, the UK’s top accommodation provider in the higher education sector, is having to retrench",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "John Healey: We must make our money work harder on defence",
-      "link": "https://www.ft.com/content/50215521-2cab-499a-be6f-9c080889ec44",
-      "published_date": "Tue, 01 Dec 2026 05:00:28 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:24.987299+00:00",
-      "content": "Europe has brilliant innovators. What we lack is the scale and certainty of demand necessary to turn that innovation into capability",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "As costs rise, can employers still afford the living wage?",
-      "link": "https://www.ft.com/content/0272544f-9ab2-40cb-8721-cb08444373c4?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:22 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:25.187487+00:00",
-      "content": "Squeezed consumer spending is testing hospitality venues’ promises to pay above minimum pay rate",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
-      "link": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:22 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:25.587873+00:00",
-      "content": "UK-based neocloud’s lease agreements with Chinese customers are more extensive than previously understood",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The elegant Milanese woman’s guide to Christmas",
-      "link": "https://www.ft.com/content/b07d6a9a-05e9-4144-a867-91e449f8f632",
-      "published_date": "Tue, 01 Dec 2026 05:00:22 GMT",
-      "scrape_timestamp": "2026-12-01T06:06:25.788071+00:00",
-      "content": "Where to shop for festive gifts, which family recipes to cook and what to wear on the day (tip: less is more)",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The mysterious downfall of Shanghai’s party boss",
       "link": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 07:08:47 GMT",
@@ -227,17 +51,6 @@
       "published_date": "Tue, 01 Dec 2026 06:00:08 GMT",
       "scrape_timestamp": "2026-12-01T08:04:23.754287+00:00",
       "content": "K popped?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Inside Rio Tinto’s big bet on lithium",
-      "link": "https://www.ft.com/content/ae41d056-add8-45ac-a164-3a07e828d7eb?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 05:00:12 GMT",
-      "scrape_timestamp": "2026-12-01T09:04:07.953779+00:00",
-      "content": "Miner says low-cost direct extraction techniques will insulate it from volatile lithium market dominated by China",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4423,9 +4236,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T04:03:19.607892+00:00",
+  "last_updated": "2026-12-08T05:03:06.746167+00:00",
   "metadata": {
-    "total_runs": 3601,
+    "total_runs": 3602,
     "sources": [
       "Financial Times"
     ],
