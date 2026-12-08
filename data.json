@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
-      "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
-      "published_date": "Tue, 01 Dec 2026 00:51:07 GMT",
-      "scrape_timestamp": "2026-12-01T01:16:56.107454+00:00",
-      "content": "Analysts say visit aimed at deepening countries’ economic and geopolitical partnership",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
       "link": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
       "published_date": "Tue, 01 Dec 2026 01:19:41 GMT",
@@ -4445,9 +4434,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T00:45:18.892304+00:00",
+  "last_updated": "2026-12-08T01:03:29.062137+00:00",
   "metadata": {
-    "total_runs": 3597,
+    "total_runs": 3598,
     "sources": [
       "Financial Times"
     ],
