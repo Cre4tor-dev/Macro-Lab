@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Warren Buffett, investor and philanthropist, 1930-2026",
-      "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 00:13:22 GMT",
-      "scrape_timestamp": "2026-12-02T01:14:09.693288+00:00",
-      "content": "Singular force in the US economy and markets became a hero to followers around the world",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "FT series: Berkshire after Buffett",
       "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 01:16:14 GMT",
       "scrape_timestamp": "2026-12-02T02:05:42.399799+00:00",
       "content": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Sometimes 8% growth is better than 10%",
-      "link": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 01:00:09 GMT",
-      "scrape_timestamp": "2026-12-02T02:05:42.800177+00:00",
-      "content": "Vietnam is developing fast, but the quality of growth matters, not just the quantity",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4236,9 +4214,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T00:07:29.656875+00:00",
+  "last_updated": "2026-12-09T01:03:22.936060+00:00",
   "metadata": {
-    "total_runs": 3621,
+    "total_runs": 3622,
     "sources": [
       "Financial Times"
     ],
