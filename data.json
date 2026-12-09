@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "BlackRock to launch ‘superfund’ to vie for British pensions",
-      "link": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 21:29:25 GMT",
-      "scrape_timestamp": "2026-12-02T22:03:56.678657+00:00",
-      "content": "New consolidator would compete with North American rivals Apollo and Brookfield",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
-      "link": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 21:15:23 GMT",
-      "scrape_timestamp": "2026-12-02T22:03:57.078990+00:00",
-      "content": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump administration blames contractor L3Harris for huge air traffic outage",
       "link": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 22:19:50 GMT",
@@ -51,17 +29,6 @@
       "published_date": "Wed, 02 Dec 2026 23:05:45 GMT",
       "scrape_timestamp": "2026-12-03T00:10:15.943871+00:00",
       "content": "US oil majors prioritise paying down debt and shareholder returns",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: Warren Buffett’s legacy in Asia",
-      "link": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 22:02:35 GMT",
-      "scrape_timestamp": "2026-12-03T00:10:16.969273+00:00",
-      "content": "Also in today’s newsletter: China hits back at US ‘risk’ warning and Trump’s diesel deal with Putin collapses",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4168,11 +4135,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US urges traders and shipowners to send more oil through Strait of Hormuz",
+      "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 20:46:57 GMT",
+      "scrape_timestamp": "2026-12-09T22:03:18.169611+00:00",
+      "content": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T21:03:31.510885+00:00",
+  "last_updated": "2026-12-09T22:03:43.831865+00:00",
   "metadata": {
-    "total_runs": 3642,
+    "total_runs": 3643,
     "sources": [
       "Financial Times"
     ],
