@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK decision on Rosebank oilfield unlikely until next year",
-      "link": "https://www.ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 17:38:10 GMT",
-      "scrape_timestamp": "2026-12-02T18:04:11.381794+00:00",
-      "content": "Controversial project has become a symbol of clash between priorities of economic growth and tackling climate change",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Prudent banking is undermining our national security",
-      "link": "https://www.ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
-      "published_date": "Wed, 02 Dec 2026 17:30:33 GMT",
-      "scrape_timestamp": "2026-12-02T18:04:11.582012+00:00",
-      "content": "Defence companies can struggle to access credit, despite the urgent need to upgrade kit and capacity",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Two people arrested in UK on suspicion of helping Iranian intelligence",
       "link": "https://www.ft.com/content/06f0aa6c-30b2-46d3-b480-8f56383d515c?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 18:54:49 GMT",
@@ -62,17 +40,6 @@
       "published_date": "Wed, 02 Dec 2026 18:12:09 GMT",
       "scrape_timestamp": "2026-12-02T19:03:16.016401+00:00",
       "content": "Vocational opportunities should complement, not displace, core academic learning",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK fiscal watchdog open to revising up productivity if AI boost is proven",
-      "link": "https://www.ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 18:00:24 GMT",
-      "scrape_timestamp": "2026-12-02T19:03:16.216601+00:00",
-      "content": "OBR not constrained by decision to cut its forecast should ‘avalanche’ of new research on technology prompt rethink",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4157,11 +4124,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+      "link": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 17:39:41 GMT",
+      "scrape_timestamp": "2026-12-09T18:03:05.865302+00:00",
+      "content": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Andrew Tate charged with sexual offences against 15-year-old girl",
+      "link": "https://www.ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 17:52:30 GMT",
+      "scrape_timestamp": "2026-12-09T18:03:07.504977+00:00",
+      "content": "UK prosecutors have already been seeking to extradite ‘manosphere’ influencer from the US on other charges",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anduril to build helicopter drones for British Army",
+      "link": "https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 17:35:44 GMT",
+      "scrape_timestamp": "2026-12-09T18:03:07.905350+00:00",
+      "content": "Selection of US start-up could attract scrutiny at a time when the UK has promised to prioritise domestic defence suppliers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MPs warn Burnham over adding BBC licence fee to council tax bills",
+      "link": "https://www.ft.com/content/fb332c72-0959-466a-afc2-a3bd6d313dc5?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 17:21:23 GMT",
+      "scrape_timestamp": "2026-12-09T18:03:08.305698+00:00",
+      "content": "Prime minister defends UK’s national broadcaster and says new funding plan will come next week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T17:03:21.248135+00:00",
+  "last_updated": "2026-12-09T18:03:25.583249+00:00",
   "metadata": {
-    "total_runs": 3638,
+    "total_runs": 3639,
     "sources": [
       "Financial Times"
     ],
