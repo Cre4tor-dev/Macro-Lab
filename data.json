@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Huang urges faster AI development in first public appearance since Nvidia crisis",
-      "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb",
-      "published_date": "Wed, 02 Dec 2026 16:14:02 GMT",
-      "scrape_timestamp": "2026-12-02T17:03:25.920279+00:00",
-      "content": "Chief executive appeared to make light of brief exile from chipmaker at Washington conference",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘Pervert glasses’ and my part in their (I hope) downfall",
-      "link": "https://www.ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 16:26:45 GMT",
-      "scrape_timestamp": "2026-12-02T17:03:27.882914+00:00",
-      "content": "Images and videos taken without consent on smart glasses are a gift for those who want to exploit women and girls online",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK decision on Rosebank oilfield unlikely until next year",
       "link": "https://www.ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 17:38:10 GMT",
@@ -40,17 +18,6 @@
       "published_date": "Wed, 02 Dec 2026 17:30:33 GMT",
       "scrape_timestamp": "2026-12-02T18:04:11.582012+00:00",
       "content": "Defence companies can struggle to access credit, despite the urgent need to upgrade kit and capacity",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK and EU plan to award youth mobility places by lottery",
-      "link": "https://www.ft.com/content/e00db682-3482-4730-8f94-d69b71628f97?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 16:54:08 GMT",
-      "scrape_timestamp": "2026-12-02T18:04:12.182611+00:00",
-      "content": "Unpublished text of Youth Experience Scheme says capitals could allocate visas either by ballot or on a first-come, first-served basis",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4179,11 +4146,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US existing home sales hit 16-year low in sign of housing market stress",
+      "link": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 15:43:09 GMT",
+      "scrape_timestamp": "2026-12-09T17:03:02.348927+00:00",
+      "content": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 against backdrop of high borrowing costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T16:03:46.051229+00:00",
+  "last_updated": "2026-12-09T17:03:21.248135+00:00",
   "metadata": {
-    "total_runs": 3637,
+    "total_runs": 3638,
     "sources": [
       "Financial Times"
     ],
