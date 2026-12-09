@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Dozens die in Iran from alcohol poisoning",
-      "link": "https://www.ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
-      "published_date": "Wed, 02 Dec 2026 12:39:06 GMT",
-      "scrape_timestamp": "2026-12-02T13:04:06.447937+00:00",
-      "content": "Alcohol ban has fuelled a lucrative and dangerous black market",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK envoy reassured Trump officials over Burnham’s AI push",
-      "link": "https://www.ft.com/content/2a7480f8-22ac-4955-9714-a3c4a90a2814?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 12:23:07 GMT",
-      "scrape_timestamp": "2026-12-02T13:04:06.648124+00:00",
-      "content": "Varun Chandra spoke to Scott Bessent and Howard Lutnick in an effort to avoid backlash to UK safety initiative",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How did Warren Buffett stack up against the world’s mightiest hedge funds?",
-      "link": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
-      "published_date": "Wed, 02 Dec 2026 13:00:32 GMT",
-      "scrape_timestamp": "2026-12-02T14:03:59.729101+00:00",
-      "content": "RIP the Oracle of Omaha",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK Supreme Court overturns Apple’s $500mn patent bill",
       "link": "https://www.ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 13:24:02 GMT",
@@ -51,28 +18,6 @@
       "published_date": "Wed, 02 Dec 2026 13:18:14 GMT",
       "scrape_timestamp": "2026-12-02T14:04:02.078269+00:00",
       "content": "Constraints over long-term procurement pose a big pitfall for the UK’s spending strategy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
-      "link": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 13:00:08 GMT",
-      "scrape_timestamp": "2026-12-02T14:04:02.678700+00:00",
-      "content": "US firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "What remains of Trumpism?",
-      "link": "https://www.ft.com/content/598869c4-7be9-42b0-aee5-51fe05a0c1ee?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 12:52:46 GMT",
-      "scrape_timestamp": "2026-12-02T14:04:02.878837+00:00",
-      "content": "Not opposition to wars of choice, not economic populism and now not China hawkishness either",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4245,11 +4190,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How the Democrats could still mess up 2028",
+      "link": "https://www.ft.com/content/2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 12:41:11 GMT",
+      "scrape_timestamp": "2026-12-09T13:03:06.819838+00:00",
+      "content": "It will be a difficult election to lose, but the party adores a challenge",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
+      "link": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 12:37:37 GMT",
+      "scrape_timestamp": "2026-12-09T13:03:07.620534+00:00",
+      "content": "Move comes with shake-up of executive pay structure using all-or-nothing milestones",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Water companies to face sliding scale of public control, minister says",
+      "link": "https://www.ft.com/content/3d7ac83d-c44b-4c65-9a9f-3575a456b95f?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 12:23:42 GMT",
+      "scrape_timestamp": "2026-12-09T13:03:09.578685+00:00",
+      "content": "Angela Eagle declines to rule out nationalising Thames Water but tells FT she sees ‘mixed system’ as way forward",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T12:04:34.762410+00:00",
+  "last_updated": "2026-12-09T13:03:25.174303+00:00",
   "metadata": {
-    "total_runs": 3633,
+    "total_runs": 3634,
     "sources": [
       "Financial Times"
     ],
