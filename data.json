@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump administration blames contractor L3Harris for huge air traffic outage",
-      "link": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 22:19:50 GMT",
-      "scrape_timestamp": "2026-12-02T23:03:54.152698+00:00",
-      "content": "Transportation secretary excoriated by lawmakers for failing to properly manage modernisation work while seeking extra funding",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Berkshire Hathaway faces its future without Buffett",
       "link": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 23:07:51 GMT",
@@ -4146,11 +4135,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+      "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 22:29:12 GMT",
+      "scrape_timestamp": "2026-12-09T23:03:18.861486+00:00",
+      "content": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of CEO Jensen Huang’s affairs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+      "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 21:48:49 GMT",
+      "scrape_timestamp": "2026-12-09T23:03:19.261863+00:00",
+      "content": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+      "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 22:35:00 GMT",
+      "scrape_timestamp": "2026-12-09T23:03:19.862417+00:00",
+      "content": "US secretary of state casts doubt on quick end to Russia’s war in Ukraine days after FBI director visits Moscow",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Berkshire-backed Mitsui gears up for new age of food and energy scarcity",
+      "link": "https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 22:00:01 GMT",
+      "scrape_timestamp": "2026-12-09T23:03:21.860854+00:00",
+      "content": "Japanese conglomerate plans to sharpen focus on responding to rise in global supply chain chokepoints",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
+      "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 21:33:55 GMT",
+      "scrape_timestamp": "2026-12-09T23:03:22.261217+00:00",
+      "content": "Also in today’s newsletter: Nvidia files delayed quarterly financials and Hong Kong passes ‘game-changing’ tax cuts",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T22:03:43.831865+00:00",
+  "last_updated": "2026-12-09T23:03:38.988152+00:00",
   "metadata": {
-    "total_runs": 3643,
+    "total_runs": 3644,
     "sources": [
       "Financial Times"
     ],
