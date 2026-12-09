@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-      "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 19:50:58 GMT",
-      "scrape_timestamp": "2026-12-02T20:03:57.869831+00:00",
-      "content": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US Supreme Court appears split on striking down assault weapon bans",
       "link": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 20:12:36 GMT",
@@ -4179,11 +4168,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
+      "link": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+      "published_date": "Wed, 09 Dec 2026 19:22:39 GMT",
+      "scrape_timestamp": "2026-12-09T20:03:13.696621+00:00",
+      "content": "Further tightening ahead as Fed releases hawkish projections for next year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
+      "link": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 19:04:10 GMT",
+      "scrape_timestamp": "2026-12-09T20:03:13.896833+00:00",
+      "content": "Justices heard the first of three major cases on the president’s aggressive immigration policies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T19:02:48.411731+00:00",
+  "last_updated": "2026-12-09T20:03:30.662140+00:00",
   "metadata": {
-    "total_runs": 3640,
+    "total_runs": 3641,
     "sources": [
       "Financial Times"
     ],
