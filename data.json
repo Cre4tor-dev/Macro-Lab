@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
-      "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 02:17:14 GMT",
-      "scrape_timestamp": "2026-12-02T03:04:08.987884+00:00",
-      "content": "America’s most influential business leaders reflect on the investor’s legacy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How Buffett called Japan’s rally and BYD’s rise",
       "link": "https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 03:18:55 GMT",
@@ -4212,11 +4201,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Houthis attack Kingdom Tower in Saudi Arabian capital",
+      "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 02:00:27 GMT",
+      "scrape_timestamp": "2026-12-09T03:03:37.463705+00:00",
+      "content": "Strike is latest to target skyscrapers in the heart of Riyadh",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T02:03:53.503047+00:00",
+  "last_updated": "2026-12-09T03:03:55.765393+00:00",
   "metadata": {
-    "total_runs": 3623,
+    "total_runs": 3624,
     "sources": [
       "Financial Times"
     ],

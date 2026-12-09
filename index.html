@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-09 02:03 UTC</title>
+  <title>Macro Lab — 2026-12-09 03:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,15 +130,15 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-09 02:03 UTC<br>Seuil alerte: 5.0 · 97 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-09 03:03 UTC<br>Seuil alerte: 5.0 · 96 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">383</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">97</div></div>
-    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.1</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">96</div></div>
+    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
 
@@ -1185,20 +1185,6 @@
   <p class="preview card-detail">RIP the Oracle of Omaha</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-02">Wed, 02 Dec 2026 13:00:32</time>
-    <span class="kw-hint">🔑 war</span>
-  </div>
-</article>
-<article class="card card-alert" data-score="8.18" data-date="2026-12-02" data-themes="war_conflict" data-text="industry titans from jamie dimon to bill gates remember warren buffett america’s most influential business leaders reflect on the investor’s legacy">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.18 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war">8.2 <sup>ℹ</sup></span>
-    <span class="theme-tag">⚔️ War/Conflict</span>
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1" target="_blank" rel="noopener">Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett</a></h3>
-  <p class="preview card-detail">America’s most influential business leaders reflect on the investor’s legacy</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-02">Wed, 02 Dec 2026 02:17:14</time>
     <span class="kw-hint">🔑 war</span>
   </div>
 </article>
@@ -3666,6 +3652,20 @@
     
   </div>
 </article>
+<article class="card" data-score="0.67" data-date="2026-12-09" data-themes="" data-text="houthis attack kingdom tower in saudi arabian capital strike is latest to target skyscrapers in the heart of riyadh">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.67 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.7 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1" target="_blank" rel="noopener">Houthis attack Kingdom Tower in Saudi Arabian capital</a></h3>
+  <p class="preview card-detail">Strike is latest to target skyscrapers in the heart of Riyadh</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-09">Wed, 09 Dec 2026 02:00:27</time>
+    
+  </div>
+</article>
 <article class="card" data-score="0.63" data-date="2026-12-02" data-themes="" data-text="us futures fall after huang’s testimony in washington south korea’s kospi rises for a fifth day, driven by gains for samsung and sk hynix">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -5949,7 +5949,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09"],
     datasets: [{
-      data: [65, 64, 28, 37, 58, 64, 3],
+      data: [65, 64, 28, 37, 58, 64, 4],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -5963,7 +5963,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [67, 3, 3, 1, 1];
+const themeValues = [66, 3, 3, 1, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
