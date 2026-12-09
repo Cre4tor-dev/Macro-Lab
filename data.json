@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "There will not be another Warren Buffett",
-      "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 14:38:04 GMT",
-      "scrape_timestamp": "2026-12-02T15:03:44.171433+00:00",
-      "content": "The Omaha investor shared his ideas openly, but only he had the skills to grasp a historic opportunity",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Tusk accuses former Polish government of tapping his phone",
-      "link": "https://www.ft.com/content/7f016661-172d-4dad-b9c7-19f8c8ff4ebb?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 14:12:08 GMT",
-      "scrape_timestamp": "2026-12-02T15:03:46.399249+00:00",
-      "content": "Prime minister says he and his family were targeted with Israeli spyware while he was European Council president",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Huang urges faster AI development in first public appearance since Nvidia crisis",
       "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb",
       "published_date": "Wed, 02 Dec 2026 16:14:02 GMT",
       "scrape_timestamp": "2026-12-02T17:03:25.920279+00:00",
       "content": "Chief executive appeared to make light of brief exile from chipmaker at Washington conference",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Google’s former top scientist raises $1.2bn for AI start-up",
-      "link": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 15:01:42 GMT",
-      "scrape_timestamp": "2026-12-02T17:03:26.721115+00:00",
-      "content": "Investor in Jeffrey Dean’s Discovery Loop predicts it could be ‘the most valuable company in the world’",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -95,17 +62,6 @@
       "published_date": "Wed, 02 Dec 2026 16:54:08 GMT",
       "scrape_timestamp": "2026-12-02T18:04:12.182611+00:00",
       "content": "Unpublished text of Youth Experience Scheme says capitals could allocate visas either by ballot or on a first-come, first-served basis",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Norway replaces head of Nobel Peace Prize committee",
-      "link": "https://www.ft.com/content/8b634ddc-a486-48dc-83e9-65509bb289e6?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 14:57:24 GMT",
-      "scrape_timestamp": "2026-12-02T19:03:14.162051+00:00",
-      "content": "Move raises questions about award’s independence",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4225,9 +4181,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T14:03:38.663499+00:00",
+  "last_updated": "2026-12-09T15:03:30.898525+00:00",
   "metadata": {
-    "total_runs": 3635,
+    "total_runs": 3636,
     "sources": [
       "Financial Times"
     ],
