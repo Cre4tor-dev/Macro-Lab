@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK Supreme Court overturns Apple’s $500mn patent bill",
-      "link": "https://www.ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 13:24:02 GMT",
-      "scrape_timestamp": "2026-12-02T14:04:01.878129+00:00",
-      "content": "Judgment is latest twist in bitter dispute over standards that underpin key mobile technologies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Healey’s defence plan is too reliant on other people’s war chests",
-      "link": "https://www.ft.com/content/39f74159-f6e3-499c-a2cf-f470f5ca7a1b?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 13:18:14 GMT",
-      "scrape_timestamp": "2026-12-02T14:04:02.078269+00:00",
-      "content": "Constraints over long-term procurement pose a big pitfall for the UK’s spending strategy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "There will not be another Warren Buffett",
       "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 14:38:04 GMT",
@@ -4223,11 +4201,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU tools up for prolonged trade conflict with China",
+      "link": "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 13:30:10 GMT",
+      "scrape_timestamp": "2026-12-09T14:03:19.897447+00:00",
+      "content": "European trade commissioner Maroš Šefčovič says 27-country bloc is ‘preparing and equipping ourselves’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Top New Zealand court finds its climate plans are ‘unlawful’",
+      "link": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 13:58:55 GMT",
+      "scrape_timestamp": "2026-12-09T14:03:21.464493+00:00",
+      "content": "Judgment cites cases in UK and Ireland as courts around the world are drawn into policy fights",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T13:03:25.174303+00:00",
+  "last_updated": "2026-12-09T14:03:38.663499+00:00",
   "metadata": {
-    "total_runs": 3634,
+    "total_runs": 3635,
     "sources": [
       "Financial Times"
     ],
