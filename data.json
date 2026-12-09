@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FT series: Berkshire after Buffett",
-      "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 01:16:14 GMT",
-      "scrape_timestamp": "2026-12-02T02:05:42.399799+00:00",
-      "content": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Asian stocks pick up as AI demand resumes",
-      "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
-      "published_date": "Wed, 02 Dec 2026 01:18:39 GMT",
-      "scrape_timestamp": "2026-12-02T02:05:43.601016+00:00",
-      "content": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
       "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 02:17:14 GMT",
       "scrape_timestamp": "2026-12-02T03:04:08.987884+00:00",
       "content": "America’s most influential business leaders reflect on the investor’s legacy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Warren Buffett in his own words",
-      "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 01:58:41 GMT",
-      "scrape_timestamp": "2026-12-02T03:04:09.188083+00:00",
-      "content": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4212,11 +4179,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’",
+      "link": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 00:48:47 GMT",
+      "scrape_timestamp": "2026-12-09T02:03:34.744522+00:00",
+      "content": "New York representative’s decision to run for the Senate leaves progressives without an obvious national champion",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Samsung seals record $14.5bn data centre cooling deal",
+      "link": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 01:49:33 GMT",
+      "scrape_timestamp": "2026-12-09T02:03:35.945673+00:00",
+      "content": "Modexus purchase is set to be the largest takeover by a South Korean company",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Pelosi calls for ‘transformational’ action in next Congress as she prepares to retire",
+      "link": "https://www.ft.com/content/66aef22d-8994-4120-be03-9e99f1e5f94d?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 00:51:07 GMT",
+      "scrape_timestamp": "2026-12-09T02:03:36.798119+00:00",
+      "content": "Democratic Party titan wants lawmakers to ‘change how our country works so that it works for everyone’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T01:03:22.936060+00:00",
+  "last_updated": "2026-12-09T02:03:53.503047+00:00",
   "metadata": {
-    "total_runs": 3622,
+    "total_runs": 3623,
     "sources": [
       "Financial Times"
     ],
