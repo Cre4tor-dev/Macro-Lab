@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "How tight are US financial conditions, actually?",
-      "link": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 06:30:01 GMT",
-      "scrape_timestamp": "2026-12-02T07:08:57.800705+00:00",
-      "content": "The Federal Reserve can’t outsource monetary policy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The six deals that shaped Warren Buffett’s career",
       "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 07:33:28 GMT",
       "scrape_timestamp": "2026-12-02T08:04:21.966162+00:00",
       "content": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US futures fall after Huang’s testimony in Washington",
-      "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 07:00:51 GMT",
-      "scrape_timestamp": "2026-12-02T09:03:45.673883+00:00",
-      "content": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4192,9 +4170,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T06:05:41.816234+00:00",
+  "last_updated": "2026-12-09T07:04:11.000765+00:00",
   "metadata": {
-    "total_runs": 3627,
+    "total_runs": 3628,
     "sources": [
       "Financial Times"
     ],
