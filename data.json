@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham right to rebuild EU ties, says Barclays boss",
-      "link": "https://www.ft.com/content/695a5a98-956d-4473-9ca6-07d990655241?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 10:14:37 GMT",
-      "scrape_timestamp": "2026-12-02T11:03:46.960741+00:00",
-      "content": "CS Venkatakrishnan says UK still dealing with ‘ramifications’ of Brexit",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Buffett proved you don’t need to be a genius to get rich",
-      "link": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 11:02:43 GMT",
-      "scrape_timestamp": "2026-12-02T12:04:53.530904+00:00",
-      "content": "While Silicon Valley promises trillion-dollar moonshots, the Berkshire Hathaway boss taught investors how to accumulate rather than speculate",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
       "link": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 11:17:40 GMT",
@@ -40,17 +18,6 @@
       "published_date": "Wed, 02 Dec 2026 11:14:00 GMT",
       "scrape_timestamp": "2026-12-02T12:04:55.968664+00:00",
       "content": "The first Summit Against International Oligarchy was an upbeat affair with calls for media protection, wealth taxes and deprivatised AI ownership",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
-      "link": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 11:00:57 GMT",
-      "scrape_timestamp": "2026-12-02T12:04:56.569309+00:00",
-      "content": "Moscow will spend more on servicing its debt next year than on healthcare and education combined",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4234,11 +4201,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+      "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 10:53:45 GMT",
+      "scrape_timestamp": "2026-12-09T11:03:15.249135+00:00",
+      "content": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "L&G to make more than 300 compulsory job cuts",
+      "link": "https://www.ft.com/content/18671d81-22ce-400a-8dad-7aa43706535f?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 10:32:22 GMT",
+      "scrape_timestamp": "2026-12-09T11:03:15.449469+00:00",
+      "content": "FTSE 100 insurer steps up efforts to simplify its business and rein in costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
+      "link": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 10:14:24 GMT",
+      "scrape_timestamp": "2026-12-09T11:03:15.649699+00:00",
+      "content": "Exemptions will make city’s levy for fund managers one of lowest globally",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T10:03:33.224874+00:00",
+  "last_updated": "2026-12-09T11:03:31.916931+00:00",
   "metadata": {
-    "total_runs": 3631,
+    "total_runs": 3632,
     "sources": [
       "Financial Times"
     ],
