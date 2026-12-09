@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Warren Buffett dies at 96",
-      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 23:20:23 GMT",
-      "scrape_timestamp": "2026-12-02T00:08:09.903958+00:00",
-      "content": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "BoE needs a broader range of experience on rate-setting panel, say economists",
-      "link": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 23:28:14 GMT",
-      "scrape_timestamp": "2026-12-02T00:08:12.642150+00:00",
-      "content": "Calls are made to overhaul the Monetary Policy Committee in submissions to parliamentary inquiry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Investigators probe ‘unknown substance’ found at UK-US military base",
-      "link": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1",
-      "published_date": "Tue, 01 Dec 2026 23:12:04 GMT",
-      "scrape_timestamp": "2026-12-02T00:08:13.042514+00:00",
-      "content": "Discovery of suspicious package at RAF Molesworth is the latest in a series of security incidents affecting British facilities shared with American armed forces",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Warren Buffett, investor and philanthropist, 1930-2026",
       "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 00:13:22 GMT",
@@ -4234,11 +4201,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+      "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 21:41:59 GMT",
+      "scrape_timestamp": "2026-12-09T00:07:12.945901+00:00",
+      "content": "Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Saudi Arabia nears deal to combine EA and Savvy Games",
+      "link": "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 21:41:31 GMT",
+      "scrape_timestamp": "2026-12-09T00:07:13.146085+00:00",
+      "content": "Reorganisation would bring assets together after the Public Investment Fund completed its $55bn takeover of EA this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: US charges Chinese businessman in Nvidia chip-smuggling probe",
+      "link": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+      "published_date": "Tue, 08 Dec 2026 21:39:45 GMT",
+      "scrape_timestamp": "2026-12-09T00:07:13.346291+00:00",
+      "content": "Also in today’s newsletter: Citi’s latest setback and NSA says foreign actors are ‘actively targeting’ US AI companies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-08T23:03:02.911216+00:00",
+  "last_updated": "2026-12-09T00:07:29.656875+00:00",
   "metadata": {
-    "total_runs": 3620,
+    "total_runs": 3621,
     "sources": [
       "Financial Times"
     ],
