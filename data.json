@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Two people arrested in UK on suspicion of helping Iranian intelligence",
-      "link": "https://www.ft.com/content/06f0aa6c-30b2-46d3-b480-8f56383d515c?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 18:54:49 GMT",
-      "scrape_timestamp": "2026-12-02T19:03:15.015307+00:00",
-      "content": "Detentions are the latest of a series of cases involving suspected activity by Islamic republic",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Erdoğan attacks jailed rival over secret Belgian university degree",
-      "link": "https://www.ft.com/content/54f5c2c0-ad1c-478a-848f-8c790d4b7a48?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 18:49:50 GMT",
-      "scrape_timestamp": "2026-12-02T19:03:15.215506+00:00",
-      "content": "Turkish opposition leader Ekrem İmamoğlu earned an academic qualification in a bid to revive his presidential ambitions",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russia accuses Nato member Albania of aiding Ukraine’s warship attack",
-      "link": "https://www.ft.com/content/4dc5cdb3-395c-4554-ac7e-4d2df6467f5a?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 18:46:22 GMT",
-      "scrape_timestamp": "2026-12-02T19:03:15.415706+00:00",
-      "content": "Kyiv-orchestrated drone campaign sank a Kremlin warship and damaged another of its ships in Libya last month",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "England’s flawed curriculum shake-up",
-      "link": "https://www.ft.com/content/bea9758f-f430-4ea6-801c-680d7de289ef?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 18:12:09 GMT",
-      "scrape_timestamp": "2026-12-02T19:03:16.016401+00:00",
-      "content": "Vocational opportunities should complement, not displace, core academic learning",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
       "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 19:50:58 GMT",
@@ -4168,11 +4124,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Weil’s London staff angered over pay deal U-turn",
+      "link": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 18:15:24 GMT",
+      "scrape_timestamp": "2026-12-09T19:02:30.175943+00:00",
+      "content": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fed expected to raise interest rates",
+      "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 17:59:42 GMT",
+      "scrape_timestamp": "2026-12-09T19:02:30.576398+00:00",
+      "content": "Latest deliberations on monetary policy take place as Donald Trump doubles down on demands for lower borrowing costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "An alarming watershed in Germany",
+      "link": "https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 18:22:37 GMT",
+      "scrape_timestamp": "2026-12-09T19:02:31.410718+00:00",
+      "content": "The AfD’s ascent to power in Saxony-Anhalt is a test for postwar democracy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Reducing UK energy costs to EU levels may take 10 years, Healey says",
+      "link": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "scrape_timestamp": "2026-12-09T19:02:31.811127+00:00",
+      "content": "Chancellor says he cannot ‘remove entirely’ the pressures facing households",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Merz should counter the AfD",
+      "link": "https://www.ft.com/content/9ec406aa-e878-4deb-ac8e-3daea52b4266",
+      "published_date": "Wed, 09 Dec 2026 17:54:54 GMT",
+      "scrape_timestamp": "2026-12-09T19:02:32.211498+00:00",
+      "content": "The best response to the far-right’s win in Saxony-Anhalt is for the CDU and SPD to demonstrate that government can deliver",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T18:03:25.583249+00:00",
+  "last_updated": "2026-12-09T19:02:48.411731+00:00",
   "metadata": {
-    "total_runs": 3639,
+    "total_runs": 3640,
     "sources": [
       "Financial Times"
     ],
