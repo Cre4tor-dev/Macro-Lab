@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Ministry of Defence says it did not overpay for falsely marketed explosives",
-      "link": "https://www.ft.com/content/3e454289-e7b8-4d50-bb81-9ef526a6cfca?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 15:42:54 GMT",
-      "scrape_timestamp": "2026-12-02T17:03:28.283298+00:00",
-      "content": "Top civil servant writes to MPs following FT investigation into procurement for Ukraine",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK decision on Rosebank oilfield unlikely until next year",
       "link": "https://www.ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 17:38:10 GMT",
@@ -4179,11 +4168,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK tech entrepreneur Lawrence Jones loses appeal over rape convictions",
+      "link": "https://www.ft.com/content/c218a7e0-2489-48ff-a047-84c5a8b85f06?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 14:42:38 GMT",
+      "scrape_timestamp": "2026-12-09T16:03:28.814581+00:00",
+      "content": "Founder of tech company UKFast was found guilty three years ago of the rape of two women",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T15:03:30.898525+00:00",
+  "last_updated": "2026-12-09T16:03:46.051229+00:00",
   "metadata": {
-    "total_runs": 3636,
+    "total_runs": 3637,
     "sources": [
       "Financial Times"
     ],
