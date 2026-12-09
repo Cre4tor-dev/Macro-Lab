@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The six deals that shaped Warren Buffett’s career",
-      "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 07:33:28 GMT",
-      "scrape_timestamp": "2026-12-02T08:04:21.966162+00:00",
-      "content": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
       "link": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 09:55:52 GMT",
@@ -4168,11 +4157,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The tax scheme that funded a coal baron’s private jets",
+      "link": "https://www.ft.com/content/b07b7109-424e-4886-a457-f5fe7e4db576?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 07:59:01 GMT",
+      "scrape_timestamp": "2026-12-09T08:03:59.983166+00:00",
+      "content": "Documents reveal two Indonesian cabinet ministers were involved in a tycoon’s suspected tax evasion before they took office",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Does the Federal Reserve need a bigger balance sheet?",
+      "link": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 06:30:03 GMT",
+      "scrape_timestamp": "2026-12-09T08:04:00.183327+00:00",
+      "content": "Plus, how not to shrink it",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chinese exports",
+      "link": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 06:00:03 GMT",
+      "scrape_timestamp": "2026-12-09T08:04:00.383541+00:00",
+      "content": "Also in this newsletter: talks stall over the EU’s latest cars deal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Buffett and the lost age of corporate transparency",
+      "link": "https://www.ft.com/content/d9b07d47-efce-4201-9cc1-e8ab46b7abf8",
+      "published_date": "Wed, 09 Dec 2026 06:00:03 GMT",
+      "scrape_timestamp": "2026-12-09T08:04:00.583711+00:00",
+      "content": "There’s still time to save the Sage of Omaha’s signature strategy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Scotland’s oil and gas specialists turn to defence as North Sea dries up",
+      "link": "https://www.ft.com/content/465aa0ac-9fb2-4338-9742-a63be7515b94?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-09T08:04:01.784935+00:00",
+      "content": "Industry in Aberdeen has never recovered from an oil price slump in 2014",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T07:04:11.000765+00:00",
+  "last_updated": "2026-12-09T08:04:18.150928+00:00",
   "metadata": {
-    "total_runs": 3628,
+    "total_runs": 3629,
     "sources": [
       "Financial Times"
     ],
