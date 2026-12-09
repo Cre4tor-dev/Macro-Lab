@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "How Buffett called Japan’s rally and BYD’s rise",
-      "link": "https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 03:18:55 GMT",
-      "scrape_timestamp": "2026-12-02T04:04:04.429834+00:00",
-      "content": "Early investments in Japanese trading houses and Chinese carmaker paid off handily",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Jensen Huang admits Nvidia chips were smuggled into China",
       "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 05:14:33 GMT",
@@ -4214,9 +4203,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T03:03:55.765393+00:00",
+  "last_updated": "2026-12-09T04:03:55.910883+00:00",
   "metadata": {
-    "total_runs": 3624,
+    "total_runs": 3625,
     "sources": [
       "Financial Times"
     ],
