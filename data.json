@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Jensen Huang admits Nvidia chips were smuggled into China",
-      "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 05:14:33 GMT",
-      "scrape_timestamp": "2026-12-02T06:06:12.903958+00:00",
-      "content": "Foreign affairs committee chair said reinstated boss had demonstrated ‘wilful blindness’ in Congressional hearing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How tight are US financial conditions, actually?",
       "link": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 06:30:01 GMT",
       "scrape_timestamp": "2026-12-02T07:08:57.800705+00:00",
       "content": "The Federal Reserve can’t outsource monetary policy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nato looks to bolster its deterrence as Russia escalates attacks on Europe",
-      "link": "https://www.ft.com/content/fb3f3669-50b9-4974-9987-13cd34cb9053?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 06:00:01 GMT",
-      "scrape_timestamp": "2026-12-02T07:08:58.000912+00:00",
-      "content": "Also in this newsletter: Brussels set to overhaul energy security plans",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "China hits back at US over business ‘risk’ warning",
-      "link": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 05:57:52 GMT",
-      "scrape_timestamp": "2026-12-02T07:08:58.201112+00:00",
-      "content": "Tensions have been building between the superpowers over access to rare earths and export controls",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4036,11 +4003,198 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+      "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:22.238250+00:00",
+      "content": "Cryptocurrency’s sharp decline is squeezing the company’s balance sheet and has triggered multiple margin calls",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Beijing’s bid to control the South China Sea",
+      "link": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:06 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:22.438470+00:00",
+      "content": "The country is stepping up maritime patrols and land reclamation in one of the Pacific’s most strategic waterways",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China shock 2.0 is shaking global trade",
+      "link": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:22.638675+00:00",
+      "content": "The dominance of western producers is at an end",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Young people’s financial desperation is being exploited",
+      "link": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:22.838877+00:00",
+      "content": "Poor financial literacy and predatory products threaten young investors who are locked out of traditional routes to economic security",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+      "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 04:51:58 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:23.239275+00:00",
+      "content": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Investors bet on higher interest rates into 2029",
+      "link": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:23.439512+00:00",
+      "content": "Markets expect borrowing costs to remain above current levels across major economies despite economists’ predictions of inflation easing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Polymarket’s $1bn fundraising held up as investors fret over political backlash",
+      "link": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:06 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:23.639722+00:00",
+      "content": "The prediction market operator has fallen behind rival Kalshi while US Democrats have promised to crack down on the sector",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US budget watchdog chief warns of reckoning over ballooning debt",
+      "link": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:24.040082+00:00",
+      "content": "Departing Congressional Budget Office director Phillip Swagel is still optimistic that the country has time to avert the worst",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Pakistan and Afghanistan trade attacks after copper mine assault",
+      "link": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:08:30 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:24.681185+00:00",
+      "content": "Dozens killed after Islamabad blames Taliban for backing attack on Reko Diq project",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The rating agencies fuelling the AI boom",
+      "link": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:32 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:24.881374+00:00",
+      "content": "Investment grade-rated deals are helping private capital pour into AI. How sturdy are the ratings?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Like the Mary Celeste’: English mayoralty’s inactivity sparks concern",
+      "link": "https://www.ft.com/content/fe6b5337-3465-45c1-ad9a-70e1f94af8df?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:25 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:25.081576+00:00",
+      "content": "Local government officials have launched a formal ‘best value’ probe following complaints of inaction and stonewalling",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "M&S is giving British board pay a helpful makeover",
+      "link": "https://www.ft.com/content/4794d11a-11b6-46c0-b6d6-a0074860a61e?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:25.281796+00:00",
+      "content": "Directors’ pay in the UK trails peers in most of Europe as well as across the Atlantic",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt",
+      "link": "https://www.ft.com/content/f88316d5-78a1-4c3d-89e0-45823000cfcc?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:25.481992+00:00",
+      "content": "AfD expected to focus on culture wars rather than mass deportations, experts say",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan protests to Lutnick as row over $550bn funding escalates",
+      "link": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:26.282788+00:00",
+      "content": "Japanese trade minister sends two letters to US commerce secretary pushing back on demand for cash",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The shrinking UK stock market is doing its job",
+      "link": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
+      "published_date": "Wed, 09 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:26.482988+00:00",
+      "content": "Do we really need further regulatory changes that might be more profitable for market participants than end-investors?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Flutter fights $1.2bn in tax demands as disputes pile up",
+      "link": "https://www.ft.com/content/a594cd60-b92e-4bca-8981-5aa3ea1e60ec?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:26.883376+00:00",
+      "content": "The world’s largest listed online gambling company has been hit with claims in the US, UK, India and Australia",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can my ex change our children’s holiday plans without permission?",
+      "link": "https://www.ft.com/content/1644e77b-3666-4bf7-b3dd-a07812995277?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-09T06:05:27.083573+00:00",
+      "content": "I would like to know whether parental consent for a holiday extends to other countries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T05:03:30.378820+00:00",
+  "last_updated": "2026-12-09T06:05:41.816234+00:00",
   "metadata": {
-    "total_runs": 3626,
+    "total_runs": 3627,
     "sources": [
       "Financial Times"
     ],
