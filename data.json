@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
-      "link": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 09:55:52 GMT",
-      "scrape_timestamp": "2026-12-02T10:03:32.531487+00:00",
-      "content": "Nato foreign ministers meet in Brussels to discuss response to Moscow’s increasingly deadly attacks on European soil",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Licence fee expansion to fund BBC is in everyone’s interests",
-      "link": "https://www.ft.com/content/0ff901c2-8a0c-41cf-8cb8-77bda1c34413?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 09:30:03 GMT",
-      "scrape_timestamp": "2026-12-02T10:03:33.759259+00:00",
-      "content": "Extending the TV licence to include streaming services is a no-brainer, given all Britons benefit from a well-financed national broadcaster",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham right to rebuild EU ties, says Barclays boss",
       "link": "https://www.ft.com/content/695a5a98-956d-4473-9ca6-07d990655241?syn-25a6b1a6=1",
       "published_date": "Wed, 02 Dec 2026 10:14:37 GMT",
@@ -4234,11 +4212,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Adding ‘corridor care’ to list of NHS priorities is a bad idea",
+      "link": "https://www.ft.com/content/fa9211e8-1bbe-46ae-a5b2-2a535ffc583e?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 09:30:03 GMT",
+      "scrape_timestamp": "2026-12-09T10:03:16.605737+00:00",
+      "content": "Creating a new metric alongside existing A&amp;E and elective surgery targets asks hospitals to reconcile competing things",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Melrose receives £8.8bn bid from private equity firms",
+      "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a",
+      "published_date": "Wed, 09 Dec 2026 09:24:52 GMT",
+      "scrape_timestamp": "2026-12-09T10:03:16.805925+00:00",
+      "content": "Shares in aerospace company surge more than 20% after approach from Advent and Bain",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T09:03:55.349372+00:00",
+  "last_updated": "2026-12-09T10:03:33.224874+00:00",
   "metadata": {
-    "total_runs": 3630,
+    "total_runs": 3631,
     "sources": [
       "Financial Times"
     ],
