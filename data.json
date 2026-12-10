@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham was asked if he would stay Catholic as prime minister",
-      "link": "https://www.ft.com/content/d513c37d-8b67-4868-841f-0090d0a98ee0?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 16:51:12 GMT",
-      "scrape_timestamp": "2026-12-03T17:03:34.673630+00:00",
-      "content": "Britain’s first Catholic prime minister spearheaded change in the law after being told he would not be able to advise on church appointments",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Baseball billionaires want players to do as they say, not as they do",
-      "link": "https://www.ft.com/content/77657cf5-882f-4368-aba7-41a4fb463b1d?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 16:47:16 GMT",
-      "scrape_timestamp": "2026-12-03T17:03:35.073967+00:00",
-      "content": "The case for limiting pay is weakened by the sheer amount of money pouring into the sport",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mayor of Mexico’s ‘Hamptons’ arrested in extortion probe",
-      "link": "https://www.ft.com/content/c120a3d0-6169-48c9-bdf6-5ac195c2a5b5?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 16:46:26 GMT",
-      "scrape_timestamp": "2026-12-03T17:03:35.274151+00:00",
-      "content": "Government has been under pressure from US President Donald Trump to take a more aggressive approach to drug cartels",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI job cuts in tech sector are a signal of what is to come",
-      "link": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 16:34:38 GMT",
-      "scrape_timestamp": "2026-12-03T17:03:35.674523+00:00",
-      "content": "As the impact of the technology spreads, there are important lessons",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Will Guinea’s mining boom pay off?",
-      "link": "https://www.ft.com/content/b245e25a-0e2e-449d-8915-0c1648dd02c0?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 16:17:49 GMT",
-      "scrape_timestamp": "2026-12-03T17:03:35.874704+00:00",
-      "content": "President Mamadi Doumbouya bets citizens will accept strongman rule if the economy stays strong",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Jared Kushner sues book publisher over alleged billions in Gulf payments",
       "link": "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 17:46:50 GMT",
@@ -4278,11 +4223,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham orders Nandy to revisit funding options for BBC as backlash grows",
+      "link": "https://www.ft.com/content/d73f3409-d1f0-4a12-83b3-91aa9b489863?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 16:40:54 GMT",
+      "scrape_timestamp": "2026-12-10T17:03:24.033475+00:00",
+      "content": "Prime minister still aims to release white paper on national broadcaster’s future before Christmas",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "New York Times puts its faith in the power of ‘the bundle’",
+      "link": "https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 16:29:35 GMT",
+      "scrape_timestamp": "2026-12-10T17:03:24.433796+00:00",
+      "content": "Newspaper’s move to make itself just one part of a portfolio of entertainment brands has paid off financially",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "More apprenticeships in England go to those already in work, data shows",
+      "link": "https://www.ft.com/content/9553b84b-2b70-4a31-ab1d-fc8f8d9c248c?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 16:12:02 GMT",
+      "scrape_timestamp": "2026-12-10T17:03:24.633969+00:00",
+      "content": "Proportion of placements started by under-19s in England fell from 21.2% to 18.7% for full year 2025/26",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Canada plans to launch new overseas spy agency",
+      "link": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 15:54:51 GMT",
+      "scrape_timestamp": "2026-12-10T17:03:24.834139+00:00",
+      "content": "Prime Minister Mark Carney says lack of intelligence officers abroad puts country ‘at a disadvantage’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "November inflation data underpins Fed’s hawkish shift",
+      "link": "https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14",
+      "published_date": "Thu, 10 Dec 2026 15:45:34 GMT",
+      "scrape_timestamp": "2026-12-10T17:03:25.034316+00:00",
+      "content": "US central bank will remain alert amid some signs of broadening price pressures offsetting lower energy prices",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T16:03:39.539361+00:00",
+  "last_updated": "2026-12-10T17:03:43.897510+00:00",
   "metadata": {
-    "total_runs": 3661,
+    "total_runs": 3662,
     "sources": [
       "Financial Times"
     ],
