@@ -4168,11 +4168,99 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nscale halts construction of $45bn Anthropic data centre",
+      "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 01:44:48 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:13.773446+00:00",
+      "content": "Pause comes as UK start-up races to secure financing for flagship project",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s gender wars will soon have economic consequences",
+      "link": "https://www.ft.com/content/768dab7a-85b6-4e42-b659-bc36bd4523e9?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 01:30:01 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:16.267924+00:00",
+      "content": "As marriage falters, the country’s demographic dividend is at risk",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bristol Myers Squibb nears $2bn deal for blood cancer biotech",
+      "link": "https://www.ft.com/content/01f8637e-e2c2-489d-b184-bc0f3f7af974?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 01:00:01 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:16.668301+00:00",
+      "content": "US pharmaceutical group closes in on purchase of Halia Therapeutics as it seeks to replenish drug pipeline",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Colombian president claims to be target of ‘narco-terrorist’ drone attack",
+      "link": "https://www.ft.com/content/41608576-e635-452c-af15-b248725a7e26",
+      "published_date": "Thu, 10 Dec 2026 00:54:20 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:16.868525+00:00",
+      "content": "Abelardo de la Espriella deploys 300 troops to southern city of Pasto in response",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Brompton slides to biggest-ever loss as bike industry hits the skids",
+      "link": "https://www.ft.com/content/467ef001-2d9e-4a0e-9b33-0b32ea8db3e8",
+      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:17.068765+00:00",
+      "content": "Fold-up bike maker also forced to restate past accounts after finding accounting errors",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Is India’s bet on data centres too much?",
+      "link": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:17.268978+00:00",
+      "content": "While the sector dominates capex investment, it will do little to solve India’s jobs problem",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gap years hit 20-year high as English students feel the pinch",
+      "link": "https://www.ft.com/content/262926c2-e428-4096-8bf4-b94c7a55b56f?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:17.469181+00:00",
+      "content": "Figures reflect the growing financial squeeze from rising living and tuition costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fall in UK house prices is most widespread since 2023",
+      "link": "https://www.ft.com/content/300e35bc-0bfa-4aab-8737-960aaed589d4?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
+      "scrape_timestamp": "2026-12-10T02:04:17.669359+00:00",
+      "content": "Latest surveyors’ data shows high mortgage rates are hitting demand",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T01:09:06.679441+00:00",
+  "last_updated": "2026-12-10T02:04:34.141482+00:00",
   "metadata": {
-    "total_runs": 3646,
+    "total_runs": 3647,
     "sources": [
       "Financial Times"
     ],
