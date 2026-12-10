@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Delayed Leeds tram project estimated to cost up to £5.1bn",
-      "link": "https://www.ft.com/content/584f685f-59b6-4023-be1c-fd1cebae8554?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 14:34:19 GMT",
-      "scrape_timestamp": "2026-12-03T15:03:37.597993+00:00",
-      "content": "Government report raises serious concerns about the way the project is being run at mayoral level",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Johannesburg water outage presents new mayor with first test",
-      "link": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 14:19:50 GMT",
-      "scrape_timestamp": "2026-12-03T15:03:37.998454+00:00",
-      "content": "Herman Mashaba has placed overhauling broken services at the centre of his rescue plan for Africa’s richest city",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Can the UAE distance itself from the war in Sudan?",
-      "link": "https://www.ft.com/content/91aeba3b-6bfb-4ba9-9973-b62e212ec603?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 14:14:37 GMT",
-      "scrape_timestamp": "2026-12-03T15:03:38.198688+00:00",
-      "content": "With an Emirati bidding to lead the UN and an incoming Democrat-controlled Congress, the Gulf state is under growing scrutiny over its ties to ruthless paramilitaries",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nick Train’s investment trust delivers worst annual performance in 26 years",
       "link": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 15:42:45 GMT",
@@ -4245,11 +4212,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Man City executives deceived their auditors for a decade",
+      "link": "https://www.ft.com/content/42a81f0a-0201-4bad-99dc-b193827809f1?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T15:03:18.702442+00:00",
+      "content": "An independent commission found fake invoices and doctored sponsorship agreements helped ‘pull the wool’ over the eyes of BDO",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The US is not prepared for war in the open data era",
+      "link": "https://www.ft.com/content/07412a5b-cbe5-45ab-b399-f88ae6dd5d76",
+      "published_date": "Thu, 10 Dec 2026 14:56:25 GMT",
+      "scrape_timestamp": "2026-12-10T15:03:20.915844+00:00",
+      "content": "More robust training and encryption are needed to shield data from foreign adversaries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
+      "link": "https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 14:49:00 GMT",
+      "scrape_timestamp": "2026-12-10T15:03:21.116014+00:00",
+      "content": "Prime minister decries campaign of intimidation after days of demonstrations by Iran-backed group",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump says US and China will extend trade truce",
+      "link": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 14:36:18 GMT",
+      "scrape_timestamp": "2026-12-10T15:03:21.516342+00:00",
+      "content": "Decision comes ahead of president’s meeting with Xi Jinping next week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Healey declines to rule out UK tax increases to fund spending review",
+      "link": "https://www.ft.com/content/614910cd-e115-4d0c-946a-e00e9491d6bd?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 14:21:10 GMT",
+      "scrape_timestamp": "2026-12-10T15:03:21.916697+00:00",
+      "content": "Chancellor faces harsh decisions over how to allocate spending between departments ahead of the next election",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fed ignores Trump’s demands for deep rate cuts",
+      "link": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 14:00:09 GMT",
+      "scrape_timestamp": "2026-12-10T15:03:22.116868+00:00",
+      "content": "Also in today’s newsletter, US budget watchdog chief warns of reckoning over ballooning debt",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T14:03:50.394305+00:00",
+  "last_updated": "2026-12-10T15:03:38.284831+00:00",
   "metadata": {
-    "total_runs": 3659,
+    "total_runs": 3660,
     "sources": [
       "Financial Times"
     ],
