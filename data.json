@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Chinese robots miss Humanoids Summit, Jensen grilled",
-      "link": "https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 07:53:41 GMT",
-      "scrape_timestamp": "2026-12-03T09:03:51.513028+00:00",
-      "content": "The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Pablo Hernández de Cos is the right choice for the ECB",
       "link": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 09:58:52 GMT",
@@ -4135,11 +4124,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How London became the world’s cocktail capital",
+      "link": "https://www.ft.com/content/90b36218-393f-431f-a00f-2bfe312c9271",
+      "published_date": "Thu, 10 Dec 2026 07:25:00 GMT",
+      "scrape_timestamp": "2026-12-10T08:03:52.611024+00:00",
+      "content": "The secret ingredients? A remarkable mix of homegrown and international talent, with a generous splash of playful experimentalism",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s Modi kicks off global trade diplomacy tour",
+      "link": "https://www.ft.com/content/6200b9e7-2577-4867-9018-696b197abaab?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 07:16:33 GMT",
+      "scrape_timestamp": "2026-12-10T08:03:52.811228+00:00",
+      "content": "Prime minister looks to sign off deals with Canada and EU and push to finalise long-awaited US pact",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hawks, flying in unison",
+      "link": "https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 06:30:01 GMT",
+      "scrape_timestamp": "2026-12-10T08:03:53.011449+00:00",
+      "content": "Plus, earnings are worryingly high",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US bid for Austrian engine maker exposes Europe’s sovereignty dilemma",
+      "link": "https://www.ft.com/content/a01ca919-c2c0-4209-87e8-e6e6a8c524f2?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 06:00:02 GMT",
+      "scrape_timestamp": "2026-12-10T08:03:53.211646+00:00",
+      "content": "Also in this newsletter: A Nato field trip to visit France’s nuclear deterrent",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T07:04:56.596232+00:00",
+  "last_updated": "2026-12-10T08:04:10.571698+00:00",
   "metadata": {
-    "total_runs": 3652,
+    "total_runs": 3653,
     "sources": [
       "Financial Times"
     ],
