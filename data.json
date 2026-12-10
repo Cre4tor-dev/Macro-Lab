@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Why China rolled out the red carpet for North Korea’s Kim",
-      "link": "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 02:50:28 GMT",
-      "scrape_timestamp": "2026-12-03T04:03:36.223023+00:00",
-      "content": "First official state visit to Beijing comes as Pyongyang has strengthened ties with Moscow",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "70% of EVs sold in EU would not qualify for ‘Made in Europe’ subsidies, study says",
       "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 05:00:24 GMT",
@@ -4256,11 +4245,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
+      "link": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 02:28:17 GMT",
+      "scrape_timestamp": "2026-12-10T03:03:25.282585+00:00",
+      "content": "The deflationary era is over and costs are rising everywhere",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US stocks set to fall as forecasts show more rate rises to come",
+      "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 02:14:12 GMT",
+      "scrape_timestamp": "2026-12-10T03:03:25.683081+00:00",
+      "content": "Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T02:04:34.141482+00:00",
+  "last_updated": "2026-12-10T03:03:44.503379+00:00",
   "metadata": {
-    "total_runs": 3647,
+    "total_runs": 3648,
     "sources": [
       "Financial Times"
     ],
