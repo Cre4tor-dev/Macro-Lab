@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Russia hits Kyiv shopping centre",
-      "link": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
-      "published_date": "Thu, 03 Dec 2026 11:39:09 GMT",
-      "scrape_timestamp": "2026-12-03T12:04:41.764847+00:00",
-      "content": "Daytime strikes increasingly target once-shielded areas of Ukrainian capital",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The AI dilemma: should I speed or should I slow?",
       "link": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 12:10:27 GMT",
@@ -40,28 +29,6 @@
       "published_date": "Thu, 03 Dec 2026 12:06:19 GMT",
       "scrape_timestamp": "2026-12-03T13:04:26.663545+00:00",
       "content": "Russian embassy in the US has demanded immediate release of Channel One correspondent",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Head of Britain’s electricity system operator quits after grid strains",
-      "link": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 12:04:14 GMT",
-      "scrape_timestamp": "2026-12-03T13:04:28.298902+00:00",
-      "content": "Fintan Slye’s resignation comes after a report raised doubts about the organisation’s internal culture",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How much of US power demand is actually real?",
-      "link": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 12:00:07 GMT",
-      "scrape_timestamp": "2026-12-03T13:04:28.499092+00:00",
-      "content": "The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4212,11 +4179,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Israel’s Eisenkot readies for vote to oust Netanyahu",
+      "link": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:25:41 GMT",
+      "scrape_timestamp": "2026-12-10T12:04:23.075008+00:00",
+      "content": "Former general will put his minority coalition to a vote of confidence in Israel’s parliament on Thursday",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
+      "link": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:31:49 GMT",
+      "scrape_timestamp": "2026-12-10T12:04:23.275200+00:00",
+      "content": "Russian president issues veiled nuclear threat to European countries and brings up fake call between Andy Burnham and Emmanuel Macron",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Where Trump and Democrats could compromise on US energy policy",
+      "link": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 12:00:10 GMT",
+      "scrape_timestamp": "2026-12-10T12:04:24.429246+00:00",
+      "content": "Ernest Moniz, former US energy secretary and Iran nuclear deal architect, discusses the implications of the midterm blue wave",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Labour minister’s wife holds £2mn stake in NHS tech contractor",
+      "link": "https://www.ft.com/content/c111aa34-4f44-46bf-baac-3940490e927c?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:32:55 GMT",
+      "scrape_timestamp": "2026-12-10T12:04:24.829623+00:00",
+      "content": "Stephen Kinnock denies any involvement in the awarding of work to Palo Alto Networks, of which his partner Helle Thorning-Schmidt is a director",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Met forecasts 2027 to be hottest year by far",
+      "link": "https://www.ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:09:57 GMT",
+      "scrape_timestamp": "2026-12-10T12:04:25.430148+00:00",
+      "content": "Average global temperature rise next year could reach 1.7C above pre-industrial levels",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T11:03:42.384831+00:00",
+  "last_updated": "2026-12-10T12:04:41.658758+00:00",
   "metadata": {
-    "total_runs": 3656,
+    "total_runs": 3657,
     "sources": [
       "Financial Times"
     ],
