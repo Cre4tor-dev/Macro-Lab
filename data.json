@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "And the Oscar goes to: YouTube. For a lot less than Disney used to pay",
-      "link": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 21:38:21 GMT",
-      "scrape_timestamp": "2026-12-03T22:02:21.724957+00:00",
-      "content": "Platform to pay $83mn a year to show the Academy Awards, a steep drop from the $149mn Disney will pay for its last showing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
       "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 01:02:35 GMT",
@@ -4245,11 +4234,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Who’s who in Israel’s new government",
+      "link": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 21:15:28 GMT",
+      "scrape_timestamp": "2026-12-10T22:03:08.629106+00:00",
+      "content": "Ex-military chief Gadi Eisenkot has managed to form a five-party coalition that spans the country’s political spectrum",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
+      "link": "https://www.ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 21:29:46 GMT",
+      "scrape_timestamp": "2026-12-10T22:03:10.030327+00:00",
+      "content": "Move comes after Cahill has endured a series of partner defections this year in volatile US legal market",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Gadi Eisenkot wins confidence vote to replace Netanyahu as Israel’s prime minister",
+      "link": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 21:53:42 GMT",
+      "scrape_timestamp": "2026-12-10T22:03:11.043769+00:00",
+      "content": "Also in today’s newsletter: US and China to extend trade truce and Nvidia proposes renting its chips to foreign customers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T21:03:34.379851+00:00",
+  "last_updated": "2026-12-10T22:03:30.027940+00:00",
   "metadata": {
-    "total_runs": 3666,
+    "total_runs": 3667,
     "sources": [
       "Financial Times"
     ],
