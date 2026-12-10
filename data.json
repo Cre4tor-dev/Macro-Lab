@@ -4168,11 +4168,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Honda appoints 49-year-old software head as chief executive",
+      "link": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 07:58:38 GMT",
+      "scrape_timestamp": "2026-12-10T09:03:34.882645+00:00",
+      "content": "Appointment of Mahito Shikama raises expectations of revival in merger talks with rival Nissan",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T08:04:10.571698+00:00",
+  "last_updated": "2026-12-10T09:03:54.010642+00:00",
   "metadata": {
-    "total_runs": 3653,
+    "total_runs": 3654,
     "sources": [
       "Financial Times"
     ],
