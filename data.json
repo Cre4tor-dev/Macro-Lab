@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China plans rules to stop people falling for their robots",
-      "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 05:46:43 GMT",
-      "scrape_timestamp": "2026-12-03T06:06:32.924936+00:00",
-      "content": "Beijing wants to limit ‘excessive emotional companionship’ and require consent for ‘intimate’ physical interaction",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russia’s daytime strikes threaten to become a grim new normal in Kyiv",
-      "link": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 06:00:05 GMT",
-      "scrape_timestamp": "2026-12-03T06:06:33.670033+00:00",
-      "content": "Also in this newsletter: Estonia criticises Brussels’ proposed social media ban for children",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Compare international economic statistics at your peril",
-      "link": "https://www.ft.com/content/e76e1a7e-42e3-486a-8f61-50f588765264?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 06:00:05 GMT",
-      "scrape_timestamp": "2026-12-03T06:06:33.870207+00:00",
-      "content": "A deep dive down the telecom productivity rabbit hole",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tech firms and US warn of urgent encryption threat",
       "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 06:33:04 GMT",
@@ -4047,11 +4014,143 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How the plan to topple Iran’s regime fell apart",
+      "link": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:51.172680+00:00",
+      "content": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
+      "link": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:51.373001+00:00",
+      "content": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ukraine’s postwar defence to cost up to $900bn",
+      "link": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:52.173893+00:00",
+      "content": "Estimate covering 10 years after a truce with Russia would halve if Kyiv joined Nato, according to scenarios agreed with western partners",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU to ensure nobody gets fired by an AI agent",
+      "link": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:11 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:52.574332+00:00",
+      "content": "Employment commissioner Roxana Mînzatu says companies should not delegate HR processes to artificial intelligence without human oversight",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Vietnam plans Trump Tower as it pushes for trade deal",
+      "link": "https://www.ft.com/content/30c3f324-199e-4ef3-883d-ccf24e972baa?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:23:57 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:54.074438+00:00",
+      "content": "With leader To Lam expected to travel to Miami in the coming days, Hanoi hopes it can avoid steep tariffs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The London raider facing barbarians at its gate",
+      "link": "https://www.ft.com/content/88b6732c-942b-4ba9-8015-70a6141ed398?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:54.274605+00:00",
+      "content": "Melrose Industries received its own £8.8bn takeover offer from a private equity consortium",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Drone swarm start-up Auterion triples valuation to $1.75bn",
+      "link": "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:54.474806+00:00",
+      "content": "US company, which raised $150mn from a Valor Equity-led funding round, plans to  expand production and geographic footprint",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lowest-rated junk issuers hit by higher borrowing costs",
+      "link": "https://www.ft.com/content/7c4c0457-8e05-4791-999a-05945d74eb46?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:54.875240+00:00",
+      "content": "Gap between triple C and double B issuers’ yields reaches widest since start of Covid-19 pandemic",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe becomes net plastics importer as domestic production falls",
+      "link": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:55.075463+00:00",
+      "content": "Industry warns EU risks becoming reliant on China in another vital industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Critical chemicals are the next hidden vulnerability",
+      "link": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:55.475875+00:00",
+      "content": "There needs to be more visibility on industry data to identify risks and build resilience",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Andy Burnham: small fixes and big gambles",
+      "link": "https://www.ft.com/content/856f4837-3646-4282-9566-f448f526d4b1?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:55.676074+00:00",
+      "content": "The British prime minister is deploying ‘precision populism’ but delaying the most important decisions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Exiled Bangladesh ex-minister claims loan signature was forged",
+      "link": "https://www.ft.com/content/09b42b23-c235-4ced-b352-9ab98762c31e?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-10T06:05:56.276787+00:00",
+      "content": "Saifuzzaman Chowdhury fights bankruptcy proceedings amid Dhaka banks’ push to reclaim assets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T05:04:05.766468+00:00",
+  "last_updated": "2026-12-10T06:06:12.286341+00:00",
   "metadata": {
-    "total_runs": 3650,
+    "total_runs": 3651,
     "sources": [
       "Financial Times"
     ],
