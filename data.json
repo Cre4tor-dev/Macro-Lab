@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Pablo Hernández de Cos is the right choice for the ECB",
-      "link": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 09:58:52 GMT",
-      "scrape_timestamp": "2026-12-03T10:03:42.625511+00:00",
-      "content": "Incoming central bank president will face multiple challenges from the start",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Powell’s education proposals remove vital measures of accountability",
-      "link": "https://www.ft.com/content/d60ea332-84f3-4c27-b123-6a77f12af4a8?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 09:44:20 GMT",
-      "scrape_timestamp": "2026-12-03T10:03:43.025713+00:00",
-      "content": "While vocational GCSEs are a welcome measure, removing spelling and grammar tests will inevitably result in a dilution of standards",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
       "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 10:39:51 GMT",
@@ -4179,11 +4157,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "South Korea impeaches top judge as judiciary fight deepens",
+      "link": "https://www.ft.com/content/33020216-f10f-4b04-a079-b7099cd2f5be",
+      "published_date": "Thu, 10 Dec 2026 09:50:34 GMT",
+      "scrape_timestamp": "2026-12-10T10:03:22.590215+00:00",
+      "content": "President Lee Jae Myung’s overhaul has drawn warnings from the UN over judicial independence",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A declining BBC puts distinctly British drama and comedy under threat",
+      "link": "https://www.ft.com/content/341f6106-5d9f-4e90-9f4a-7a647c46019a?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 09:30:01 GMT",
+      "scrape_timestamp": "2026-12-10T10:03:22.790401+00:00",
+      "content": "Domestically focused output cannot survive without a public broadcaster contributing on the scale of the BBC",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T09:03:54.010642+00:00",
+  "last_updated": "2026-12-10T10:03:40.334475+00:00",
   "metadata": {
-    "total_runs": 3654,
+    "total_runs": 3655,
     "sources": [
       "Financial Times"
     ],
