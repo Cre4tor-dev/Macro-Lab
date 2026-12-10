@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The AI dilemma: should I speed or should I slow?",
-      "link": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 12:10:27 GMT",
-      "scrape_timestamp": "2026-12-03T13:04:25.662363+00:00",
-      "content": "Investors and tech companies themselves seem confused about the answer",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
-      "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 12:37:19 GMT",
-      "scrape_timestamp": "2026-12-03T13:04:25.862601+00:00",
-      "content": "CEO faces questions over alleged affair with suspected Chinese spy in televised Senate testimony",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "ICE detains Russian state journalist",
-      "link": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 12:06:19 GMT",
-      "scrape_timestamp": "2026-12-03T13:04:26.663545+00:00",
-      "content": "Russian embassy in the US has demanded immediate release of Channel One correspondent",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "French government bonds rally on Lisnard polling surge",
       "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 13:39:51 GMT",
@@ -4234,11 +4201,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham’s 10-year plan is a manifesto in search of an election",
+      "link": "https://www.ft.com/content/6427f904-ced8-42a2-89c0-ef2f2eb5fb17?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 12:46:04 GMT",
+      "scrape_timestamp": "2026-12-10T13:03:33.184995+00:00",
+      "content": "The prime minister’s ‘politics of trying’ is also turning out to be the politics of ‘later’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T12:04:41.658758+00:00",
+  "last_updated": "2026-12-10T13:03:51.274204+00:00",
   "metadata": {
-    "total_runs": 3657,
+    "total_runs": 3658,
     "sources": [
       "Financial Times"
     ],
