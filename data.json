@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-      "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 10:39:51 GMT",
-      "scrape_timestamp": "2026-12-03T11:03:43.004262+00:00",
-      "content": "Circle and other US digital asset firms down in pre-market trading",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Israeli opposition party at odds over plan to oust Netanyahu",
-      "link": "https://www.ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 10:41:47 GMT",
-      "scrape_timestamp": "2026-12-03T11:03:44.606109+00:00",
-      "content": "Naftali Bennett’s B’Yachad splits over proposed co-operation with Arab lawmakers as Gadi Eisenkot pushes to form new government",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Making up for Elon Musk’s vandalism of foreign aid",
-      "link": "https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 11:00:06 GMT",
-      "scrape_timestamp": "2026-12-03T12:04:40.964061+00:00",
-      "content": "More grants and loans from institutions like the World Bank are probably the best way of increasing development finance",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Russia hits Kyiv shopping centre",
       "link": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
       "published_date": "Thu, 03 Dec 2026 11:39:09 GMT",
@@ -95,17 +62,6 @@
       "published_date": "Thu, 03 Dec 2026 12:00:07 GMT",
       "scrape_timestamp": "2026-12-03T13:04:28.499092+00:00",
       "content": "The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "It ain’t easy being a European social democrat",
-      "link": "https://www.ft.com/content/fb10e933-770c-4397-b086-2d0b47e04bce?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 11:00:06 GMT",
-      "scrape_timestamp": "2026-12-03T13:04:28.699371+00:00",
-      "content": "Their hold on power is becoming untethered from how many votes they actually get",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4179,11 +4135,88 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nestlé hit by cyber attack",
+      "link": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 10:14:26 GMT",
+      "scrape_timestamp": "2026-12-10T11:03:23.902729+00:00",
+      "content": "Hackers have accessed some employee and customer data, says Swiss food group",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China’s success isn’t what you think it is",
+      "link": "https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:00:06 GMT",
+      "scrape_timestamp": "2026-12-10T11:03:24.563435+00:00",
+      "content": "An interview with MIT Sloan professor Yasheng Huang",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The ‘personality cult’ running South Africa’s largest port city",
+      "link": "https://www.ft.com/content/62dd8cad-b2e5-4d57-a756-896b698042bf?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:00:06 GMT",
+      "scrape_timestamp": "2026-12-10T11:03:24.763619+00:00",
+      "content": "Rise of former president’s MK party, which is now in charge of Durban, heralds a fractious era for the country’s politics",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cantor Fitzgerald suing US-backed rare earths company in fee dispute",
+      "link": "https://www.ft.com/content/6404d506-999e-44b8-a981-35ca023b52f5?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:00:06 GMT",
+      "scrape_timestamp": "2026-12-10T11:03:24.963796+00:00",
+      "content": "ReElement Technologies has ties to the Pentagon and US commerce department",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "JPMorgan set to build giant glass pyramid for London HQ",
+      "link": "https://www.ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:00:06 GMT",
+      "scrape_timestamp": "2026-12-10T11:03:25.163979+00:00",
+      "content": "New tower would dwarf Canary Wharf’s existing skyscrapers at 265 metres high",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US prosecutors lay out case against soldier who bet on Maduro raid",
+      "link": "https://www.ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 11:00:06 GMT",
+      "scrape_timestamp": "2026-12-10T11:03:25.364166+00:00",
+      "content": "Special forces operative’s $400,000 Polymarket windfall puts insider trading rules for prediction markets to the test",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK suspends all Eritrean visitor visas in first blanket ban",
+      "link": "https://www.ft.com/content/74dee426-cfcc-4953-8bed-0ad87d00bc6b?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 10:55:36 GMT",
+      "scrape_timestamp": "2026-12-10T11:03:25.564349+00:00",
+      "content": "Home secretary Shabana Mahmood warns more countries could face similar action if they refuse to co-operate on returns",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T10:03:40.334475+00:00",
+  "last_updated": "2026-12-10T11:03:42.384831+00:00",
   "metadata": {
-    "total_runs": 3655,
+    "total_runs": 3656,
     "sources": [
       "Financial Times"
     ],
