@@ -2,55 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Jared Kushner sues book publisher over alleged billions in Gulf payments",
-      "link": "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 17:46:50 GMT",
-      "scrape_timestamp": "2026-12-03T18:03:56.445947+00:00",
-      "content": "Donald Trump’s son-in-law seeking damages over what he calls ‘preposterous’ bribery claims",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Could AI fix the public finances?",
-      "link": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 17:30:09 GMT",
-      "scrape_timestamp": "2026-12-03T18:03:57.764943+00:00",
-      "content": "It would take spectacular growth or spectacular restraint",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Criminal gangs trying to run children’s homes, warns England’s education regulator",
-      "link": "https://www.ft.com/content/1872be17-9d64-4937-bb82-a73832eebf01?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 17:09:07 GMT",
-      "scrape_timestamp": "2026-12-03T18:03:57.965139+00:00",
-      "content": "Ofsted raises alarm about quality of provision and motives of some operators",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
       "link": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 18:08:36 GMT",
       "scrape_timestamp": "2026-12-03T19:03:00.302783+00:00",
       "content": "Regulators have urged lenders to move faster on encryption technology before it is undermined by rapid advances in AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Russia escalates rhetoric over Kaliningrad",
-      "link": "https://www.ft.com/content/3b1d5269-2ed6-452b-9945-f52a70ff1828?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 17:50:25 GMT",
-      "scrape_timestamp": "2026-12-03T19:03:03.053847+00:00",
-      "content": "Moscow angry over western moves to further restrict its borders with Europe",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4278,11 +4234,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "KPMG headcount falls for first time since 2010",
+      "link": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 16:39:03 GMT",
+      "scrape_timestamp": "2026-12-10T18:02:25.345280+00:00",
+      "content": "Big Four firm reports slight reduction in 276,000-person workforce",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Britain is making housebuilding unviable",
+      "link": "https://www.ft.com/content/9f44f524-8f40-43dc-b05d-025566555309?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 17:36:55 GMT",
+      "scrape_timestamp": "2026-12-10T18:02:26.752145+00:00",
+      "content": "A cumulative burden of taxes and regulation is buffeting the construction industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Kremlin is running out of options",
+      "link": "https://www.ft.com/content/43521079-4caa-437e-847c-035d1f059f5e",
+      "published_date": "Thu, 10 Dec 2026 17:26:12 GMT",
+      "scrape_timestamp": "2026-12-10T18:02:26.952318+00:00",
+      "content": "Putin may have secured US pressure on Ukraine thanks to his relationship with Donald Trump, but not a durable economic reprieve",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jensen Huang to face intelligence committee grilling",
+      "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 17:19:08 GMT",
+      "scrape_timestamp": "2026-12-10T18:02:27.152505+00:00",
+      "content": "Lawmakers will demand answers from Nvidia boss after 15 hours of questioning last week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T17:03:43.897510+00:00",
+  "last_updated": "2026-12-10T18:02:46.079547+00:00",
   "metadata": {
-    "total_runs": 3662,
+    "total_runs": 3663,
     "sources": [
       "Financial Times"
     ],
