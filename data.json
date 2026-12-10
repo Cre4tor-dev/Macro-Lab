@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "French government bonds rally on Lisnard polling surge",
-      "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 13:39:51 GMT",
-      "scrape_timestamp": "2026-12-03T14:04:08.715241+00:00",
-      "content": "Emergence of rightwing presidential hopeful has sparked investor hopes of avoiding Le Pen-Mélenchon run-off and pushes yields to lowest point since September",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Delayed Leeds tram project estimated to cost up to £5.1bn",
       "link": "https://www.ft.com/content/584f685f-59b6-4023-be1c-fd1cebae8554?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 14:34:19 GMT",
@@ -40,17 +29,6 @@
       "published_date": "Thu, 03 Dec 2026 14:14:37 GMT",
       "scrape_timestamp": "2026-12-03T15:03:38.198688+00:00",
       "content": "With an Emirati bidding to lead the UN and an incoming Democrat-controlled Congress, the Gulf state is under growing scrutiny over its ties to ruthless paramilitaries",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Data reveals Reform UK’s reliance on its two crypto mega donors",
-      "link": "https://www.ft.com/content/a3a75ef3-eba3-4ca8-98af-a6fae7d6797e?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 14:03:43 GMT",
-      "scrape_timestamp": "2026-12-03T15:03:38.599207+00:00",
-      "content": "Electoral Commission figures show party received more than £72mn between July and September",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4212,11 +4190,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US inflation held steady at 3.7% in November",
+      "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 13:53:46 GMT",
+      "scrape_timestamp": "2026-12-10T14:03:31.846570+00:00",
+      "content": "Figure boosted by hospitality sector underlines persistent price pressures in world’s biggest economy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Maserati pins revival on tech tie-up with Huawei",
+      "link": "https://www.ft.com/content/d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 13:44:40 GMT",
+      "scrape_timestamp": "2026-12-10T14:03:34.285856+00:00",
+      "content": "Deal deepens owner Stellantis’s links with China as it looks for ways to save luxury marque",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU postpones budget summit after Spain opposes deal",
+      "link": "https://www.ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 13:23:57 GMT",
+      "scrape_timestamp": "2026-12-10T14:03:34.486076+00:00",
+      "content": "January delay after Pedro Sánchez says caretaker government cannot make long-term financial commitments",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Turkey holds interest rates after foreign reserves drop",
+      "link": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 13:21:33 GMT",
+      "scrape_timestamp": "2026-12-10T14:03:34.686267+00:00",
+      "content": "Decision marks third interruption to Turkish central bank’s rate-cutting cycle",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gatwick to build second runway in £7bn expansion drive",
+      "link": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 13:00:09 GMT",
+      "scrape_timestamp": "2026-12-10T14:03:34.886473+00:00",
+      "content": "Airport aims to double its capacity and attract more long-haul flights from London rival Heathrow",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T13:03:51.274204+00:00",
+  "last_updated": "2026-12-10T14:03:50.394305+00:00",
   "metadata": {
-    "total_runs": 3658,
+    "total_runs": 3659,
     "sources": [
       "Financial Times"
     ],
