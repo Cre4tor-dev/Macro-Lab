@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’",
-      "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 03:13:30 GMT",
-      "scrape_timestamp": "2026-12-03T04:03:33.385595+00:00",
-      "content": "John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Vietnam races to secure US trade deal",
-      "link": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 03:26:18 GMT",
-      "scrape_timestamp": "2026-12-03T04:03:34.987130+00:00",
-      "content": "South-east Asian country faces fresh tariff threats and is a vital production hub for manufacturers moving away from China",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "70% of EVs sold in EU would not qualify for ‘Made in Europe’ subsidies, study says",
       "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 05:00:24 GMT",
@@ -4269,9 +4247,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T03:03:44.503379+00:00",
+  "last_updated": "2026-12-10T04:03:41.342826+00:00",
   "metadata": {
-    "total_runs": 3648,
+    "total_runs": 3649,
     "sources": [
       "Financial Times"
     ],
