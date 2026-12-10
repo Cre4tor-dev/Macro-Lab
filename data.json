@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nick Train’s investment trust delivers worst annual performance in 26 years",
-      "link": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 15:42:45 GMT",
-      "scrape_timestamp": "2026-12-03T16:03:41.903968+00:00",
-      "content": "UK fund manager admits his ‘patience has been tested’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Extreme weather to cost European regions €300bn in 2030, study shows",
-      "link": "https://www.ft.com/content/c1003542-ebfb-47f9-a304-e72ff5a1dae0?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 15:37:20 GMT",
-      "scrape_timestamp": "2026-12-03T16:03:42.104141+00:00",
-      "content": "First comprehensive research on long-term effects reveals the cost of a single intense weather season mounts for years afterwards",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham was asked if he would stay Catholic as prime minister",
       "link": "https://www.ft.com/content/d513c37d-8b67-4868-841f-0090d0a98ee0?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 16:51:12 GMT",
@@ -4278,11 +4256,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+      "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 15:24:23 GMT",
+      "scrape_timestamp": "2026-12-10T16:03:21.427576+00:00",
+      "content": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Burnham era: so far, so good?",
+      "link": "https://www.ft.com/content/00e5d50a-22bd-4e6b-a77f-e809644a38a8?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 15:14:17 GMT",
+      "scrape_timestamp": "2026-12-10T16:03:21.627757+00:00",
+      "content": "Plus, the risks for the PM in 2027",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T15:03:38.284831+00:00",
+  "last_updated": "2026-12-10T16:03:39.539361+00:00",
   "metadata": {
-    "total_runs": 3660,
+    "total_runs": 3661,
     "sources": [
       "Financial Times"
     ],
