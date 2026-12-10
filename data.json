@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Berkshire Hathaway faces its future without Buffett",
-      "link": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 23:07:51 GMT",
-      "scrape_timestamp": "2026-12-03T00:10:15.143290+00:00",
-      "content": "Greg Abel must chart a path forward for the $1.2tn conglomerate while preserving its distinctive investment culture",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
-      "link": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 23:05:45 GMT",
-      "scrape_timestamp": "2026-12-03T00:10:15.943871+00:00",
-      "content": "US oil majors prioritise paying down debt and shareholder returns",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "English universities watchdog warns of 15% fall in foreign students",
-      "link": "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1",
-      "published_date": "Thu, 03 Dec 2026 00:01:02 GMT",
-      "scrape_timestamp": "2026-12-03T01:17:01.909591+00:00",
-      "content": "Regulator urges institutions to stop ‘over-optimistic’ financial planning as they face a hit of more than £1bn",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Paraguay charges ex-first lady with laundering money through summer house",
-      "link": "https://www.ft.com/content/abe76523-8a84-4652-8d5f-d68d7e0849bf?syn-25a6b1a6=1",
-      "published_date": "Wed, 02 Dec 2026 23:04:46 GMT",
-      "scrape_timestamp": "2026-12-03T02:06:59.209413+00:00",
-      "content": "Prosecutors widen probe to include former president Santiago Peña’s wife after bank collapse",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’",
       "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
       "published_date": "Thu, 03 Dec 2026 03:13:30 GMT",
@@ -4190,11 +4146,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US government shutdown looms as Senate holds out for sweeping funding deal",
+      "link": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 23:31:02 GMT",
+      "scrape_timestamp": "2026-12-10T00:08:13.339021+00:00",
+      "content": "The House of Representatives has passed a narrow bill to keep the government funded until March",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "PKF accounting firms in US and UK in advanced talks to merge",
+      "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+      "published_date": "Wed, 09 Dec 2026 23:41:30 GMT",
+      "scrape_timestamp": "2026-12-10T00:08:14.365983+00:00",
+      "content": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-09T23:03:38.988152+00:00",
+  "last_updated": "2026-12-10T00:08:31.703007+00:00",
   "metadata": {
-    "total_runs": 3644,
+    "total_runs": 3645,
     "sources": [
       "Financial Times"
     ],
