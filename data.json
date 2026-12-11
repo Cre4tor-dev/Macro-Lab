@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Quangos offer ministers a convenient alibi",
-      "link": "https://www.ft.com/content/c0dffc84-262d-44d4-85e6-2b367d1a828a?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 09:35:51 GMT",
-      "scrape_timestamp": "2026-12-04T10:03:02.074187+00:00",
-      "content": "Without ‘accountability sinks’, politicians might find it harder to act when they have nowhere to hide",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
-      "link": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 10:00:04 GMT",
-      "scrape_timestamp": "2026-12-04T11:02:35.090180+00:00",
-      "content": "Paris-based forecaster says artificial intelligence can cause ‘real-world harm’ even as it is driving global economic growth",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK’s growth upgraded most of any G7 country",
-      "link": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 10:00:04 GMT",
-      "scrape_timestamp": "2026-12-04T11:02:37.934448+00:00",
-      "content": "OECD now expects GDP to expand 1.6% this year despite Iran war",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The humbling of Jensen Huang",
       "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 11:00:31 GMT",
@@ -4212,11 +4179,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+      "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 09:45:00 GMT",
+      "scrape_timestamp": "2026-12-11T10:03:11.156208+00:00",
+      "content": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Government reviews must recognise that not every concern is equal",
+      "link": "https://www.ft.com/content/6c6dd604-43e7-4803-965d-10c0c914a67f?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 09:30:01 GMT",
+      "scrape_timestamp": "2026-12-11T10:03:11.797013+00:00",
+      "content": "‘Co-production’ approach to policy probes leads to recommendations that inevitably founder when they have to be implemented",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T09:03:36.120389+00:00",
+  "last_updated": "2026-12-11T10:03:29.023308+00:00",
   "metadata": {
-    "total_runs": 3678,
+    "total_runs": 3679,
     "sources": [
       "Financial Times"
     ],
