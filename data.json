@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Tesla chair points to ‘progress’ on SpaceX merger",
-      "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 00:04:38 GMT",
-      "scrape_timestamp": "2026-12-04T01:25:35.229140+00:00",
-      "content": "Robyn Denholm cautions that there is no ‘guarantee’ the deal will succeed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tata Steel forced to redraw acquisition of APL Apollo",
       "link": "https://www.ft.com/content/82445675-6c87-4cfa-9113-627f209dca0b?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 01:30:01 GMT",
@@ -4278,11 +4267,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US regulators to scale back systemic risk designations for non-banks",
+      "link": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
+      "published_date": "Thu, 10 Dec 2026 23:29:57 GMT",
+      "scrape_timestamp": "2026-12-11T00:08:38.439529+00:00",
+      "content": "Trump administration to shift focus from individual institutions to risky practices across markets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-10T23:03:14.882622+00:00",
+  "last_updated": "2026-12-11T00:08:59.019183+00:00",
   "metadata": {
-    "total_runs": 3668,
+    "total_runs": 3669,
     "sources": [
       "Financial Times"
     ],
