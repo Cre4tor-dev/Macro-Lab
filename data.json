@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Treading water",
-      "link": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
-      "published_date": "Fri, 04 Dec 2026 16:44:29 GMT",
-      "scrape_timestamp": "2026-12-04T17:02:38.693041+00:00",
-      "content": "This week’s data will not deter the Fed and ECB from delivering well-signposted rate rises at their December meetings",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nato simulates massive co-ordinated cyber attack on Europe",
-      "link": "https://www.ft.com/content/e3c959c0-9501-4404-b3a4-473e6b1c2826?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 16:44:18 GMT",
-      "scrape_timestamp": "2026-12-04T17:02:38.893181+00:00",
-      "content": "Alliance staged record cyber exercise in Estonia to prepare for potential destructive hacks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The meaning of Warren Buffett",
       "link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 17:45:10 GMT",
@@ -4212,11 +4190,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Dude, where’s my Santa rally?",
+      "link": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 15:52:09 GMT",
+      "scrape_timestamp": "2026-12-11T17:02:49.463259+00:00",
+      "content": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US officials optimistic about post-Netanyahu Israel",
+      "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 16:23:09 GMT",
+      "scrape_timestamp": "2026-12-11T17:02:50.264015+00:00",
+      "content": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
+      "link": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 16:01:42 GMT",
+      "scrape_timestamp": "2026-12-11T17:02:50.864602+00:00",
+      "content": "Funding provided by Arkansas-based lender to help begin work on a housing development in West Palm Beach",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Inflation and interest rates tracker: see how your country compares",
+      "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 16:14:20 GMT",
+      "scrape_timestamp": "2026-12-11T17:02:52.169062+00:00",
+      "content": "Explore the latest data through interactive charts",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Home Office refuses to tell universities new visa criteria",
+      "link": "https://www.ft.com/content/97fd8449-b820-4f97-b431-10669b7ae74a?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 15:55:13 GMT",
+      "scrape_timestamp": "2026-12-11T17:02:52.569497+00:00",
+      "content": "Institutions will have to turn away more international students, industry body warns",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T16:03:45.098320+00:00",
+  "last_updated": "2026-12-11T17:03:10.137296+00:00",
   "metadata": {
-    "total_runs": 3685,
+    "total_runs": 3686,
     "sources": [
       "Financial Times"
     ],
