@@ -13,28 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "US Supreme Court allows firing squad execution of former soldier",
-      "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 20:47:13 GMT",
-      "scrape_timestamp": "2026-12-04T22:02:41.180108+00:00",
-      "content": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
-      "link": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 20:16:00 GMT",
-      "scrape_timestamp": "2026-12-04T22:02:41.380290+00:00",
-      "content": "Brazilian president’s policy shift escalates fight with Argentina over the South American customs bloc’s future",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
       "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 22:28:41 GMT",
@@ -4234,11 +4212,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+      "link": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 20:23:49 GMT",
+      "scrape_timestamp": "2026-12-11T21:02:56.580088+00:00",
+      "content": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T20:03:28.350071+00:00",
+  "last_updated": "2026-12-11T21:03:15.762999+00:00",
   "metadata": {
-    "total_runs": 3689,
+    "total_runs": 3690,
     "sources": [
       "Financial Times"
     ],
