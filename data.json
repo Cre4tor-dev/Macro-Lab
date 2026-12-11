@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "YouTube to stop paying subscription royalties for AI-made music",
-      "link": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 21:34:18 GMT",
-      "scrape_timestamp": "2026-12-04T22:02:39.834887+00:00",
-      "content": "Platform says ‘low-effort music’ has been drawing money away from artists",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
       "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 22:28:41 GMT",
@@ -4223,11 +4212,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
+      "link": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 21:00:06 GMT",
+      "scrape_timestamp": "2026-12-11T22:02:56.461680+00:00",
+      "content": "Labour MPs and officials are nervous the plan is a ‘rush job’ put out  before the Christmas break",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T21:03:15.762999+00:00",
+  "last_updated": "2026-12-11T22:03:15.053553+00:00",
   "metadata": {
-    "total_runs": 3690,
+    "total_runs": 3691,
     "sources": [
       "Financial Times"
     ],
