@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-      "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 20:00:08 GMT",
-      "scrape_timestamp": "2026-12-04T20:02:47.365231+00:00",
-      "content": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Kazakh billionaire charged with $4bn fraud by SEC",
-      "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 19:22:10 GMT",
-      "scrape_timestamp": "2026-12-04T21:02:43.445065+00:00",
-      "content": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "YouTube to stop paying subscription royalties for AI-made music",
       "link": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 21:34:18 GMT",
@@ -4234,11 +4212,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ryanair reveals data breach affecting 500,000 customers",
+      "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 19:55:42 GMT",
+      "scrape_timestamp": "2026-12-11T20:03:09.592270+00:00",
+      "content": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
+      "link": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 18:46:49 GMT",
+      "scrape_timestamp": "2026-12-11T20:03:10.426912+00:00",
+      "content": "Apollo and CVC separately expressed early interest in buying FTSE 100 group’s airframes unit",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T19:03:09.521655+00:00",
+  "last_updated": "2026-12-11T20:03:28.350071+00:00",
   "metadata": {
-    "total_runs": 3688,
+    "total_runs": 3689,
     "sources": [
       "Financial Times"
     ],
