@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "BA owner braced for ruling in £500mn Avios tax case",
-      "link": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 15:04:07 GMT",
-      "scrape_timestamp": "2026-12-04T16:03:12.333313+00:00",
-      "content": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Treading water",
       "link": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
       "published_date": "Fri, 04 Dec 2026 16:44:29 GMT",
@@ -4179,11 +4168,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK accounting regulator probes BDO’s audit of Man City",
+      "link": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 15:38:34 GMT",
+      "scrape_timestamp": "2026-12-11T16:03:27.555907+00:00",
+      "content": "Investigations launched into accounting firm and four individuals involved in football club’s funding arrangements",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Social media platforms should pay for polluting childhood",
+      "link": "https://www.ft.com/content/aedaf384-124c-4232-a5ea-b8a8fbe7f016",
+      "published_date": "Fri, 11 Dec 2026 15:31:44 GMT",
+      "scrape_timestamp": "2026-12-11T16:03:27.756093+00:00",
+      "content": "Britain can learn from Australia, one year on from the ban on accounts for the under-16s",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
+      "link": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 15:15:22 GMT",
+      "scrape_timestamp": "2026-12-11T16:03:27.956261+00:00",
+      "content": "More than a dozen tech titans including Meta and Google are likely to be hit with the levy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "HMRC email blunder reveals higher interest write-off policy",
+      "link": "https://www.ft.com/content/1b374d81-8985-4cdf-86d8-bd8e6a38ad20?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 15:12:20 GMT",
+      "scrape_timestamp": "2026-12-11T16:03:28.156440+00:00",
+      "content": "Tax authority says it writes off interest up to £150 on unpaid tax bills after copying FT journalist into email chain",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T15:03:25.409961+00:00",
+  "last_updated": "2026-12-11T16:03:45.098320+00:00",
   "metadata": {
-    "total_runs": 3684,
+    "total_runs": 3685,
     "sources": [
       "Financial Times"
     ],
