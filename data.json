@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "We know what works in schools: this government plan is not it",
-      "link": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
-      "published_date": "Fri, 04 Dec 2026 14:50:50 GMT",
-      "scrape_timestamp": "2026-12-04T15:02:44.451692+00:00",
-      "content": "Powell’s proposed curriculum changes will cloud the clear focus on high academic standards which secured a better education for England’s young people",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Hizbollah stages protests across Lebanon over disarmament drive",
-      "link": "https://www.ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 14:38:27 GMT",
-      "scrape_timestamp": "2026-12-04T15:02:44.651897+00:00",
-      "content": "Demonstrators block roads and clash with security forces in growing stand-off over  government push to disarm militant group",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "BA owner braced for ruling in £500mn Avios tax case",
       "link": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 15:04:07 GMT",
@@ -4190,11 +4168,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Car bomb kills three senior military officers in Kyiv",
+      "link": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 14:05:10 GMT",
+      "scrape_timestamp": "2026-12-11T15:03:04.851030+00:00",
+      "content": "Ukraine blames Russia for explosion that also killed former National Guardsman",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T14:03:48.229027+00:00",
+  "last_updated": "2026-12-11T15:03:25.409961+00:00",
   "metadata": {
-    "total_runs": 3683,
+    "total_runs": 3684,
     "sources": [
       "Financial Times"
     ],
