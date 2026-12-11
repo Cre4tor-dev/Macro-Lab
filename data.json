@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Anthropic to join Nasdaq 100 in December",
-      "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-      "published_date": "Fri, 04 Dec 2026 08:03:12 GMT",
-      "scrape_timestamp": "2026-12-04T09:03:06.530114+00:00",
-      "content": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Quangos offer ministers a convenient alibi",
       "link": "https://www.ft.com/content/c0dffc84-262d-44d4-85e6-2b367d1a828a?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 09:35:51 GMT",
@@ -4203,9 +4192,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T07:04:48.958988+00:00",
+  "last_updated": "2026-12-11T08:03:56.705240+00:00",
   "metadata": {
-    "total_runs": 3676,
+    "total_runs": 3677,
     "sources": [
       "Financial Times"
     ],
