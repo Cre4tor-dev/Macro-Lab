@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
-      "link": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 11:47:35 GMT",
-      "scrape_timestamp": "2026-12-04T12:03:33.230552+00:00",
-      "content": "Authorities say propellant detonated at Soviet-era atomic research facility, but no fissile materials were affected",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China steps up to avoid UN climate science body running out of funding",
       "link": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 12:38:49 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Fri, 04 Dec 2026 12:30:02 GMT",
       "scrape_timestamp": "2026-12-04T13:02:57.047275+00:00",
       "content": "The LSE professor and government adviser on managing innovation — and why Britain could be well placed to benefit from AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How I defeated Lord Vol-demort in November",
-      "link": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 12:00:03 GMT",
-      "scrape_timestamp": "2026-12-04T13:02:57.647873+00:00",
-      "content": "For equities, it was one of the most volatile months in half a decade",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4190,11 +4168,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Oil sinks to four-month low on Iran peace hopes",
+      "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 11:21:45 GMT",
+      "scrape_timestamp": "2026-12-11T12:03:46.086335+00:00",
+      "content": "Brent crude tumbles more than 5% following the ousting of Netanyahu as Israeli prime minister and US House resolution to withdraw troops",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T11:03:26.696699+00:00",
+  "last_updated": "2026-12-11T12:04:06.208068+00:00",
   "metadata": {
-    "total_runs": 3680,
+    "total_runs": 3681,
     "sources": [
       "Financial Times"
     ],
