@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
-      "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 01:02:35 GMT",
-      "scrape_timestamp": "2026-12-04T01:25:34.428302+00:00",
-      "content": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tata Steel forced to redraw acquisition of APL Apollo",
       "link": "https://www.ft.com/content/82445675-6c87-4cfa-9113-627f209dca0b?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 01:30:01 GMT",
@@ -29,72 +18,6 @@
       "published_date": "Fri, 04 Dec 2026 01:26:31 GMT",
       "scrape_timestamp": "2026-12-04T02:03:44.258708+00:00",
       "content": "Narendra Modi hailed a sweeping expansion as a victory for women, but critics fear it will entrench BJP rule",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "English whisky makers search for identity in a crowded market",
-      "link": "https://www.ft.com/content/96f860e5-f353-4133-aa32-79ee5f58b77c?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 01:00:03 GMT",
-      "scrape_timestamp": "2026-12-04T02:03:44.659137+00:00",
-      "content": "Industry has expanded quickly, but has also been hit by global pressures",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India’s thirst for whisky offers light in gloom for industry",
-      "link": "https://www.ft.com/content/c2fad4d7-55f8-47d0-a856-d8d8cc83f66c?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 01:00:03 GMT",
-      "scrape_timestamp": "2026-12-04T02:03:44.859317+00:00",
-      "content": "Rising affluence, a young population and strong demand for premium spirits make the country attractive to local and global producers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Bourbon whiskey pressures leave coopers over a barrel",
-      "link": "https://www.ft.com/content/b9d59fda-dab3-4e0f-aa6e-cc221a3d5744?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
-      "scrape_timestamp": "2026-12-04T02:03:45.059564+00:00",
-      "content": "Slowdown in demand for the spirit has a knock-on effect on sales of new and used casks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Whisky tourism lightens the mood for Scotch distillers",
-      "link": "https://www.ft.com/content/fd96affb-d0f2-491d-ad4d-64e4cd7e3958?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
-      "scrape_timestamp": "2026-12-04T02:03:45.259738+00:00",
-      "content": "Tours and experiences are helping the industry to weather the downturn while their stocks mature",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Distillers face up to a global whisky problem",
-      "link": "https://www.ft.com/content/ef6f325b-83fc-45f8-989c-34ec0adeeebd?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
-      "scrape_timestamp": "2026-12-04T02:03:45.459937+00:00",
-      "content": "A painful confluence of supply glut, higher costs and lower demand is forcing producers to pare back operations",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Whisky buyers seek out rare drams in Asia and US",
-      "link": "https://www.ft.com/content/0fca7faa-b0d4-4afc-9845-19e839b67b90?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 01:00:02 GMT",
-      "scrape_timestamp": "2026-12-04T02:03:45.660122+00:00",
-      "content": "After a fall in prices over the past few years, there are signs demand is recovering for scarce ultra-premium bottles",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4278,11 +4201,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cost of Palantir’s NHS contract set to be more than three times original estimate",
+      "link": "https://www.ft.com/content/d4fa8904-69e1-43eb-86dd-60046a0d1690?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 00:01:10 GMT",
+      "scrape_timestamp": "2026-12-11T01:07:52.751095+00:00",
+      "content": "National Audit Office found the cost had risen substantially despite uneven uptake of the software and a struggle to quantify its benefits",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T00:08:59.019183+00:00",
+  "last_updated": "2026-12-11T01:08:12.278323+00:00",
   "metadata": {
-    "total_runs": 3669,
+    "total_runs": 3670,
     "sources": [
       "Financial Times"
     ],
