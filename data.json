@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
-      "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 04:00:32 GMT",
-      "scrape_timestamp": "2026-12-04T05:03:05.831482+00:00",
-      "content": "TeraWulf’s bond offering will cover cost of building Kentucky facility",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
       "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 05:00:23 GMT",
@@ -4212,11 +4201,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Asian markets tumble on fears of further US rate rises",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 03:19:09 GMT",
+      "scrape_timestamp": "2026-12-11T04:03:32.646693+00:00",
+      "content": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tata Power warns Chinese controls could disrupt India’s solar ambitions",
+      "link": "https://www.ft.com/content/bff76e92-00c7-475f-b9a0-81e00d390d21?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 02:20:10 GMT",
+      "scrape_timestamp": "2026-12-11T04:03:34.951089+00:00",
+      "content": "Beijing’s plan to limit technology exports could drive up costs of wafer production",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T03:04:01.850865+00:00",
+  "last_updated": "2026-12-11T04:03:53.909563+00:00",
   "metadata": {
-    "total_runs": 3672,
+    "total_runs": 3673,
     "sources": [
       "Financial Times"
     ],
