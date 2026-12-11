@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-      "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 22:28:41 GMT",
-      "scrape_timestamp": "2026-12-04T23:02:42.862006+00:00",
-      "content": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US pilot rescued after F-16 fighter jet downed near Iran",
       "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
       "published_date": "Sat, 05 Dec 2026 00:15:11 GMT",
@@ -4225,9 +4214,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T22:03:15.053553+00:00",
+  "last_updated": "2026-12-11T23:03:32.082937+00:00",
   "metadata": {
-    "total_runs": 3691,
+    "total_runs": 3692,
     "sources": [
       "Financial Times"
     ],
