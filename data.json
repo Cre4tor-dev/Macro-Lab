@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The humbling of Jensen Huang",
-      "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 11:00:31 GMT",
-      "scrape_timestamp": "2026-12-04T12:03:31.543895+00:00",
-      "content": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘GTA VI’ sparks outrage in China over Taiwanese flag",
-      "link": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 10:55:47 GMT",
-      "scrape_timestamp": "2026-12-04T12:03:32.544877+00:00",
-      "content": "Blockbuster video game is latest in list of foreign properties to offend Chinese censors",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
       "link": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 11:47:35 GMT",
       "scrape_timestamp": "2026-12-04T12:03:33.230552+00:00",
       "content": "Authorities say propellant detonated at Soviet-era atomic research facility, but no fissile materials were affected",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "New York companies splash out on luxury loos in office amenity boom",
-      "link": "https://www.ft.com/content/1548f9ac-ec16-4b0f-8e6f-399f0ad12016?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 11:00:04 GMT",
-      "scrape_timestamp": "2026-12-04T12:03:33.630852+00:00",
-      "content": "Designers, architects and real estate executives say groups are spending large sums to upgrade restrooms",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4201,11 +4168,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ukraine’s central bank governor resigns over tensions with Zelenskyy",
+      "link": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 10:38:56 GMT",
+      "scrape_timestamp": "2026-12-11T11:03:09.446495+00:00",
+      "content": "An analysis by the National Bank of Ukraine found evidence of increasing online attacks against Andriy Pyshnyi",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Businessman linked to coal baron becomes Indonesia’s vice-president",
+      "link": "https://www.ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 10:13:00 GMT",
+      "scrape_timestamp": "2026-12-11T11:03:09.846853+00:00",
+      "content": "Parliament appoints Andi Amran Sulaiman, a close ally of President Prabowo Subianto",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T10:03:29.023308+00:00",
+  "last_updated": "2026-12-11T11:03:26.696699+00:00",
   "metadata": {
-    "total_runs": 3679,
+    "total_runs": 3680,
     "sources": [
       "Financial Times"
     ],
