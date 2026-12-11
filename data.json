@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China steps up to avoid UN climate science body running out of funding",
-      "link": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 12:38:49 GMT",
-      "scrape_timestamp": "2026-12-04T13:02:56.847084+00:00",
-      "content": "‘We won a battle but we have not won the war,’ diplomat warns over IPCC fight",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Economist John Van Reenen: ‘The UK has a lot of strengths. It’s just that we’re under-exploiting them’",
-      "link": "https://www.ft.com/content/f59c350a-6b03-4671-9da7-ee7f78bb7874?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 12:30:02 GMT",
-      "scrape_timestamp": "2026-12-04T13:02:57.047275+00:00",
-      "content": "The LSE professor and government adviser on managing innovation — and why Britain could be well placed to benefit from AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US economy unexpectedly loses 6,000 jobs in November",
       "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 13:31:29 GMT",
@@ -35,33 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "Buffett’s ‘one of a kind’ example for investors",
-      "link": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 12:56:52 GMT",
-      "scrape_timestamp": "2026-12-04T14:03:09.032527+00:00",
-      "content": "Calling the Berkshire Hathaway sage the best is a significant understatement",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham’s AI tipping point",
       "link": "https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 13:35:48 GMT",
       "scrape_timestamp": "2026-12-04T14:03:11.253261+00:00",
       "content": "Plus, a curriculum shake-up and ‘micro’ cost of living measures",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK housebuilders are paying the price for fire safety foot-dragging",
-      "link": "https://www.ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 12:53:43 GMT",
-      "scrape_timestamp": "2026-12-04T14:03:11.653868+00:00",
-      "content": "Groups have underestimated the extent of problems that emerged after the Grenfell tragedy and have been slow to take action",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4179,11 +4135,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Majority of proposed data centres in Texas do not have customers",
+      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:01:59 GMT",
+      "scrape_timestamp": "2026-12-11T13:03:29.114969+00:00",
+      "content": "Revelation by state grid operator casts doubt over financial viability of projects at heart of AI boom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Amphibious homes: the quest to help bolster flood resilience",
+      "link": "https://www.ft.com/content/ba78efc2-21b4-4035-80ed-016a1828116b",
+      "published_date": "Fri, 11 Dec 2026 12:00:02 GMT",
+      "scrape_timestamp": "2026-12-11T13:03:30.248403+00:00",
+      "content": "As governments grapple with the effects of a more volatile climate, architects are exploring how to reset our relationship with water, creating test-bed homes for strategies that could be scaled up",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Young people embrace powers of attorney after Covid mortality shock",
+      "link": "https://www.ft.com/content/156983bd-8e49-4594-a932-b26086b30e91?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 12:00:02 GMT",
+      "scrape_timestamp": "2026-12-11T13:03:30.448608+00:00",
+      "content": "Greater awareness of caring responsibilities and easier digital access have driven a boom in LPA applications",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Britain and Europe need grand strategy, not micromanagement",
+      "link": "https://www.ft.com/content/4699ae25-97a9-4f8f-b582-9b5a16e786a6",
+      "published_date": "Fri, 11 Dec 2026 11:28:04 GMT",
+      "scrape_timestamp": "2026-12-11T13:03:30.648797+00:00",
+      "content": "We must work together to protect our interests in a world of much greater disorder",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T12:04:06.208068+00:00",
+  "last_updated": "2026-12-11T13:03:49.147469+00:00",
   "metadata": {
-    "total_runs": 3681,
+    "total_runs": 3682,
     "sources": [
       "Financial Times"
     ],
