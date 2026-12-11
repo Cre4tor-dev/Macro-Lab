@@ -2,55 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Wall Street set to open lower after new AI fears spook investors",
-      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 05:35:18 GMT",
-      "scrape_timestamp": "2026-12-04T06:04:52.123375+00:00",
-      "content": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India raises rates by half a percentage point",
-      "link": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 05:37:00 GMT",
-      "scrape_timestamp": "2026-12-04T06:04:53.440831+00:00",
-      "content": "RBI’s larger than expected move comes as economic growth and rupee’s rebound create room to fight inflation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security",
-      "link": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 05:31:51 GMT",
-      "scrape_timestamp": "2026-12-04T06:04:53.841223+00:00",
-      "content": "Also in today’s newsletter: ‘existential’ threat to bitcoin and gold’s weirdness",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Indonesia and MSCI",
       "link": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 06:30:03 GMT",
       "scrape_timestamp": "2026-12-04T07:03:02.609550+00:00",
       "content": "Is the cart going before the horse?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Immigration high on the agenda for Spain’s rightwing coalition talks",
-      "link": "https://www.ft.com/content/831bedc8-ff28-429e-aea4-5e5646debc29?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 06:00:03 GMT",
-      "scrape_timestamp": "2026-12-04T07:03:02.809721+00:00",
-      "content": "Also in this newsletter: Brussels set to delay application of post-Brexit EV trade rules",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4069,11 +4025,176 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can Netanyahu make a comeback?",
+      "link": "https://www.ft.com/content/ca9240ef-d205-48e5-8bbe-20f8b644e54b?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:43.960193+00:00",
+      "content": "Few expect the veteran right-winger’s ousting on Thursday to mark the end of his 30-year political career",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Emerging markets aren’t what you think",
+      "link": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:44.360628+00:00",
+      "content": "Just three chip stocks account for the entire return in the benchmark index this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s fight for cultural capital in his new Gilded Age",
+      "link": "https://www.ft.com/content/f961dfb0-2e86-44e8-af3a-5d3ea2621481?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:44.560878+00:00",
+      "content": "Whatever you think of his aesthetic, the president has changed the ‘habitus’ of America",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China takes aim at Europe’s last shipbuilding stronghold",
+      "link": "https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:11 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:44.761128+00:00",
+      "content": "Large cruise liners risk becoming the ‘automotive industry 2.0’, says MSC executive",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Germany to install anti-ballistic radars on Nato’s eastern flank",
+      "link": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:45.161609+00:00",
+      "content": "Berlin in talks with Polish and Romanian authorities about stationing equipment capable of detecting Russian ballistic missiles",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan plots tax breaks to kick-start corporate consolidation",
+      "link": "https://www.ft.com/content/26cd8f63-df47-4e14-81ea-c8e979149bd9?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:11:28 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:45.762357+00:00",
+      "content": "Move would defer bulk of charges on disposals if those gains are used to make acquisitions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+      "link": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:30 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:46.789706+00:00",
+      "content": "Ambassador Roelf Meyer offers Washington sweeping mineral concessions and up to $31bn worth of LNG purchases",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham aims to win Trump’s support for regulators inside AI labs",
+      "link": "https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:30 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:46.989927+00:00",
+      "content": "PM keen to push so-called embedded evaluations as he starts attempts to broker an agreement at G20 summit next week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jamie Dimon’s love-hate relationship with the UK",
+      "link": "https://www.ft.com/content/35018236-a5ba-42f9-9270-79ee7103c77e?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:30 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:47.190153+00:00",
+      "content": "JPMorgan Chase is building a flashy new London HQ, but its boss is frustrated with the UK government’s tax plans",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK close to finalising plans to increase tariffs on Chinese EVs",
+      "link": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:30 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:47.390401+00:00",
+      "content": "Move would almost certainly lead to customers paying more for Chinese cars",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Rice prices surge as extreme weather hits global harvests",
+      "link": "https://www.ft.com/content/8d503533-b538-4b8b-80dd-292a5f6b0872?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:47.590603+00:00",
+      "content": "Falling production and higher consumption threaten to drive up food inflation in Asia and west Africa",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Teesworks scheme ‘has driven investors away’, government figures say",
+      "link": "https://www.ft.com/content/f676b405-99aa-4354-b348-d6fca98fea2e?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:47.991076+00:00",
+      "content": "Regeneration project accused of insisting on unrealistic terms with developers exploring data centre deals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Investors aren’t buying the AI-adjacent M&A boom",
+      "link": "https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:48.191270+00:00",
+      "content": "In some ways, the response is reassuring",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jarak Qaribak: Jalsa — Jonny Greenwood and Dudu Tassa reunite for an inventive yet evasive album",
+      "link": "https://www.ft.com/content/165950b7-1069-46b2-b1a0-a1df1038c0ce?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:48.391483+00:00",
+      "content": "This celebration of Israeli-Jewish and Arab harmony stubbornly persists in imagining a more peaceful world",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Six of Paris’s best sapphic spaces",
+      "link": "https://www.ft.com/content/5064032b-074c-4b97-8fa5-1043ad67ddb2",
+      "published_date": "Fri, 11 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-11T06:05:48.791953+00:00",
+      "content": "A century after the heyday of the pioneering Le Monocle bar, the French capital’s lesbian scene is thriving. Here’s where to drink, dance, eat and read",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T05:04:07.417409+00:00",
+  "last_updated": "2026-12-11T06:06:03.756467+00:00",
   "metadata": {
-    "total_runs": 3674,
+    "total_runs": 3675,
     "sources": [
       "Financial Times"
     ],
