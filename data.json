@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The meaning of Warren Buffett",
-      "link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 17:45:10 GMT",
-      "scrape_timestamp": "2026-12-04T18:03:03.131323+00:00",
-      "content": "An American icon leaves enduring lessons for business and society",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
-      "link": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 17:04:25 GMT",
-      "scrape_timestamp": "2026-12-04T18:03:03.932162+00:00",
-      "content": "Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
-      "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 17:37:31 GMT",
-      "scrape_timestamp": "2026-12-04T18:03:04.970338+00:00",
-      "content": "US president defends the Nvidia chief executive after a bruising hearing in Congress",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
       "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 18:36:42 GMT",
@@ -57,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Stockpickers: Paragon Banking, Optima Health, On The Beach",
-      "link": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104",
-      "published_date": "Fri, 04 Dec 2026 18:00:11 GMT",
-      "scrape_timestamp": "2026-12-04T19:02:24.559165+00:00",
-      "content": "Our experts discuss which companies to buy, sell or hold this week",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
       "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 20:00:08 GMT",
@@ -84,17 +40,6 @@
       "published_date": "Fri, 04 Dec 2026 19:22:10 GMT",
       "scrape_timestamp": "2026-12-04T21:02:43.445065+00:00",
       "content": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
-      "link": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 18:00:11 GMT",
-      "scrape_timestamp": "2026-12-04T22:02:38.633756+00:00",
-      "content": "The smooth-talking Frenchman has been tasked with reviving momentum at LVMH’s crown jewel",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4245,11 +4190,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+      "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 17:19:01 GMT",
+      "scrape_timestamp": "2026-12-11T18:03:20.933951+00:00",
+      "content": "US president claims Russia’s leader agreed to pause fighting after a ‘productive’ phone call",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lonesome dove",
+      "link": "https://www.ft.com/content/425d9200-943d-491e-8b6e-c7b38194a3c3",
+      "published_date": "Fri, 11 Dec 2026 17:42:43 GMT",
+      "scrape_timestamp": "2026-12-11T18:03:22.279638+00:00",
+      "content": "The Fed’s tightening decision and hawkish language set the tone for next week’s roster of central bank meetings",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "In the rough: small vendors burned by collapse of LIV golf league",
+      "link": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 17:10:32 GMT",
+      "scrape_timestamp": "2026-12-11T18:03:22.880157+00:00",
+      "content": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+      "link": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 16:58:04 GMT",
+      "scrape_timestamp": "2026-12-11T18:03:23.080348+00:00",
+      "content": "Rise in military budget comes amid rising strains with China following prime minister’s remarks on Taiwan",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T17:03:10.137296+00:00",
+  "last_updated": "2026-12-11T18:03:40.926118+00:00",
   "metadata": {
-    "total_runs": 3686,
+    "total_runs": 3687,
     "sources": [
       "Financial Times"
     ],
