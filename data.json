@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US economy unexpectedly loses 6,000 jobs in November",
-      "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 13:31:29 GMT",
-      "scrape_timestamp": "2026-12-04T14:03:08.431883+00:00",
-      "content": "Report comes ahead of Federal Reserve meeting next week",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham’s AI tipping point",
-      "link": "https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 13:35:48 GMT",
-      "scrape_timestamp": "2026-12-04T14:03:11.253261+00:00",
-      "content": "Plus, a curriculum shake-up and ‘micro’ cost of living measures",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "We know what works in schools: this government plan is not it",
       "link": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
       "published_date": "Fri, 04 Dec 2026 14:50:50 GMT",
@@ -4179,11 +4157,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What are your top investment tips for 2027?",
+      "link": "https://www.ft.com/content/bb7b1eab-27f8-4f97-b85d-53c0226f832e?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 12:00:02 GMT",
+      "scrape_timestamp": "2026-12-11T14:03:26.680169+00:00",
+      "content": "You flooded my inbox with great ideas — here are my favourites",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Democrats are flirting with competence",
+      "link": "https://www.ft.com/content/27e40d1b-0dab-4426-a410-e7e925d4fa37?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 14:00:01 GMT",
+      "scrape_timestamp": "2026-12-11T14:03:29.022875+00:00",
+      "content": "Wiser heads recognise that the party’s midterms victory was the first act in a two-part play",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Swiss parliament delays crucial vote on UBS capital rules",
+      "link": "https://www.ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 13:11:34 GMT",
+      "scrape_timestamp": "2026-12-11T14:03:29.423201+00:00",
+      "content": "Postponement of decision until at least March will prolong uncertainty for bank",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T13:03:49.147469+00:00",
+  "last_updated": "2026-12-11T14:03:48.229027+00:00",
   "metadata": {
-    "total_runs": 3682,
+    "total_runs": 3683,
     "sources": [
       "Financial Times"
     ],
