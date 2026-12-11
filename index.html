@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-11 06:06 UTC</title>
+  <title>Macro Lab — 2026-12-11 07:04 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,15 +130,15 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-11 06:06 UTC<br>Seuil alerte: 5.0 · 99 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-11 07:04 UTC<br>Seuil alerte: 5.0 · 100 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">381</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">382</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">99</div></div>
-    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.9</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">100</div></div>
+    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
 
@@ -190,7 +190,21 @@
 
   <div class="view active" id="view-top">
     <div class="section-title">Top 20 articles — cette heure</div>
-    <div id="cards-top"><article class="card card-alert" data-score="17.13" data-date="2026-12-10" data-themes="war_conflict" data-text="ukraine’s postwar defence to cost up to $900bn estimate covering 10 years after a truce with russia would halve if kyiv joined nato, according to scenarios agreed with western partners">
+    <div id="cards-top"><article class="card card-alert" data-score="17.68" data-date="2026-12-11" data-themes="market_crash,recession" data-text="stop worrying about stock market wealth effects a market crash could cause a recession, but consumption won’t be the crucial channel">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 17.68 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: stock market, market crash, recession">17.7 <sup>ℹ</sup></span>
+    <span class="theme-tag">💥 Market Crash</span><span class="theme-tag">📉 Recession</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1" target="_blank" rel="noopener">Stop worrying about stock market wealth effects</a></h3>
+  <p class="preview card-detail">A market crash could cause a recession, but consumption won’t be the crucial channel</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-11">Fri, 11 Dec 2026 06:30:10</time>
+    <span class="kw-hint">🔑 stock market, market crash, recession</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="17.13" data-date="2026-12-10" data-themes="war_conflict" data-text="ukraine’s postwar defence to cost up to $900bn estimate covering 10 years after a truce with russia would halve if kyiv joined nato, according to scenarios agreed with western partners">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 17.13 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, nato, ukraine, russia">17.1 <sup>ℹ</sup></span>
@@ -218,7 +232,7 @@
     <span class="kw-hint">🔑 fed, gdp, war</span>
   </div>
 </article>
-<article class="card card-alert" data-score="15.58" data-date="2026-12-08" data-themes="war_conflict" data-text="nato countries can withstand russian air strikes for just a week, estonia warns defence minister martin herem says shooting drones with anti-aircraft missiles is not economical">
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="15.58" data-date="2026-12-08" data-themes="war_conflict" data-text="nato countries can withstand russian air strikes for just a week, estonia warns defence minister martin herem says shooting drones with anti-aircraft missiles is not economical">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 15.58 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, nato, russia">15.6 <sup>ℹ</sup></span>
@@ -231,7 +245,7 @@
     <time datetime="2026-12-08">Tue, 08 Dec 2026 14:54:54</time>
     <span class="kw-hint">🔑 war, nato, russia</span>
   </div>
-</article>
+</article></div></div>
 <div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="15.15" data-date="2026-12-10" data-themes="war_conflict" data-text="fed ignores trump’s demands for deep rate cuts also in today’s newsletter, us budget watchdog chief warns of reckoning over ballooning debt">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -455,26 +469,26 @@
     <time datetime="2026-12-09">Wed, 09 Dec 2026 04:51:58</time>
     <span class="kw-hint">🔑 fed, rate cut</span>
   </div>
-</article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="10.66" data-date="2026-12-08" data-themes="" data-text="eu clothes industry faces ‘silent crisis’ as chinese imports flood the market industry group euratex claims high us tariffs have diverted cheap china-made products from america to europe">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 10.66 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: china, crisis, tariff">10.7 <sup>ℹ</sup></span>
-    
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231?syn-25a6b1a6=1" target="_blank" rel="noopener">EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market</a></h3>
-  <p class="preview card-detail">Industry group Euratex claims high US tariffs have diverted cheap China-made products from America to Europe</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-08">Tue, 08 Dec 2026 05:00:37</time>
-    <span class="kw-hint">🔑 china, crisis, tariff</span>
-  </div>
 </article></div></div></div>
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (381 articles)</div>
-    <div id="cards-all"><article class="card card-alert" data-score="17.13" data-date="2026-12-10" data-themes="war_conflict" data-text="ukraine’s postwar defence to cost up to $900bn estimate covering 10 years after a truce with russia would halve if kyiv joined nato, according to scenarios agreed with western partners">
+    <div class="section-title">Historique complet — 7 derniers jours (382 articles)</div>
+    <div id="cards-all"><article class="card card-alert" data-score="17.68" data-date="2026-12-11" data-themes="market_crash,recession" data-text="stop worrying about stock market wealth effects a market crash could cause a recession, but consumption won’t be the crucial channel">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 17.68 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: stock market, market crash, recession">17.7 <sup>ℹ</sup></span>
+    <span class="theme-tag">💥 Market Crash</span><span class="theme-tag">📉 Recession</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1" target="_blank" rel="noopener">Stop worrying about stock market wealth effects</a></h3>
+  <p class="preview card-detail">A market crash could cause a recession, but consumption won’t be the crucial channel</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-11">Fri, 11 Dec 2026 06:30:10</time>
+    <span class="kw-hint">🔑 stock market, market crash, recession</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="17.13" data-date="2026-12-10" data-themes="war_conflict" data-text="ukraine’s postwar defence to cost up to $900bn estimate covering 10 years after a truce with russia would halve if kyiv joined nato, according to scenarios agreed with western partners">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 17.13 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, nato, ukraine, russia">17.1 <sup>ℹ</sup></span>
@@ -4016,20 +4030,6 @@
     
   </div>
 </article>
-<article class="card" data-score="0.00" data-date="2026-12-04" data-themes="" data-text="indonesia and msci is the cart going before the horse?">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1" target="_blank" rel="noopener">Indonesia and MSCI</a></h3>
-  <p class="preview card-detail">Is the cart going before the horse?</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-04">Fri, 04 Dec 2026 06:30:03</time>
-    
-  </div>
-</article>
 <article class="card" data-score="0.00" data-date="2026-12-04" data-themes="" data-text="quangos offer ministers a convenient alibi without ‘accountability sinks’, politicians might find it harder to act when they have nowhere to hide">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -5807,6 +5807,20 @@
     <time datetime="2026-12-11">Fri, 11 Dec 2026 05:00:12</time>
     
   </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-11" data-themes="" data-text="sánchez holds eu budget hostage to make mockery of costa’s year-end goal also in this newsletter: eu countries set to raise tobacco taxes">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/e16d7358-8aa1-45a9-a3c3-561437950bbd?syn-25a6b1a6=1" target="_blank" rel="noopener">Sánchez holds EU budget hostage to make mockery of Costa’s year-end goal</a></h3>
+  <p class="preview card-detail">Also in this newsletter: EU countries set to raise tobacco taxes</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-11">Fri, 11 Dec 2026 06:00:11</time>
+    
+  </div>
 </article></div>
   </div>
 </main>
@@ -5921,7 +5935,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11"],
     datasets: [{
-      data: [28, 37, 58, 64, 64, 75, 21],
+      data: [28, 37, 58, 64, 64, 75, 23],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -5935,12 +5949,12 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [62, 6, 1, 2, 2, 1];
+const themeValues = [62, 6, 1, 2, 2, 1, 1, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
     data: {
-      labels: ["\u2694\ufe0f War/Conflict", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udc80 Default", "\ud83d\udeab Sanctions", "\ud83c\udf10 Geo Shock", "\ud83d\udee2\ufe0f Oil/Energy"],
+      labels: ["\u2694\ufe0f War/Conflict", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udc80 Default", "\ud83d\udeab Sanctions", "\ud83c\udf10 Geo Shock", "\ud83d\udee2\ufe0f Oil/Energy", "\ud83d\udca5 Market Crash", "\ud83d\udcc9 Recession"],
       datasets: [{
         data: themeValues,
         backgroundColor: ['#f85149','#d29922','#3fb950','#58a6ff','#ff7b72','#79c0ff','#56d364','#e3b341','#ffa657','#d2a8ff','#7ee787','#a5d6ff'],

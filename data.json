@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Indonesia and MSCI",
-      "link": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 06:30:03 GMT",
-      "scrape_timestamp": "2026-12-04T07:03:02.609550+00:00",
-      "content": "Is the cart going before the horse?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Anthropic to join Nasdaq 100 in December",
       "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
       "published_date": "Fri, 04 Dec 2026 08:03:12 GMT",
@@ -4190,11 +4179,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Stop worrying about stock market wealth effects",
+      "link": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 06:30:10 GMT",
+      "scrape_timestamp": "2026-12-11T07:04:30.919392+00:00",
+      "content": "A market crash could cause a recession, but consumption won’t be the crucial channel",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sánchez holds EU budget hostage to make mockery of Costa’s year-end goal",
+      "link": "https://www.ft.com/content/e16d7358-8aa1-45a9-a3c3-561437950bbd?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 06:00:11 GMT",
+      "scrape_timestamp": "2026-12-11T07:04:31.319856+00:00",
+      "content": "Also in this newsletter: EU countries set to raise tobacco taxes",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T06:06:03.756467+00:00",
+  "last_updated": "2026-12-11T07:04:48.958988+00:00",
   "metadata": {
-    "total_runs": 3675,
+    "total_runs": 3676,
     "sources": [
       "Financial Times"
     ],
