@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
-      "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 18:36:42 GMT",
-      "scrape_timestamp": "2026-12-04T19:02:23.209726+00:00",
-      "content": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India overhauls tax relief system for offshore transactions",
-      "link": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1",
-      "published_date": "Fri, 04 Dec 2026 18:24:24 GMT",
-      "scrape_timestamp": "2026-12-04T19:02:23.958598+00:00",
-      "content": "Narendra Modi’s government is trying to assuage overseas investors who were alarmed about a case involving US investment firm Tiger Global",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
       "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
       "published_date": "Fri, 04 Dec 2026 20:00:08 GMT",
@@ -4234,11 +4212,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Space is becoming the next battlefield",
+      "link": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 18:08:41 GMT",
+      "scrape_timestamp": "2026-12-11T19:02:50.596569+00:00",
+      "content": "Cold war treaties need updating for the new orbital arms race",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "John Healey vows to watch UK fuel retailers ‘like a hawk’",
+      "link": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 18:00:06 GMT",
+      "scrape_timestamp": "2026-12-11T19:02:50.796746+00:00",
+      "content": "CMA report shows drivers being charged up to 12 pence more per litre in areas with less competition",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-11T18:03:40.926118+00:00",
+  "last_updated": "2026-12-11T19:03:09.521655+00:00",
   "metadata": {
-    "total_runs": 3687,
+    "total_runs": 3688,
     "sources": [
       "Financial Times"
     ],
