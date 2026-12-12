@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Alleged assassination plot fuels febrile mood in Indonesian politics",
-      "link": "https://www.ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83?syn-25a6b1a6=1",
-      "published_date": "Sat, 05 Dec 2026 01:32:17 GMT",
-      "scrape_timestamp": "2026-12-05T02:03:19.685905+00:00",
-      "content": "Shock and incredulity in Jakarta as president alleges vast conspiracy including wiretap against him",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia filing delay raises new questions for chip group",
       "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
       "published_date": "Sat, 05 Dec 2026 02:50:21 GMT",
@@ -4203,9 +4192,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T01:08:09.970042+00:00",
+  "last_updated": "2026-12-12T02:04:13.220599+00:00",
   "metadata": {
-    "total_runs": 3694,
+    "total_runs": 3695,
     "sources": [
       "Financial Times"
     ],
