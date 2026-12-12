@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US pilot rescued after F-16 fighter jet downed near Iran",
-      "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
-      "published_date": "Sat, 05 Dec 2026 00:15:11 GMT",
-      "scrape_timestamp": "2026-12-05T01:02:38.309365+00:00",
-      "content": "Donald Trump confirmed incident near Strait of Hormuz but did not say if the plane had been shot down",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Alleged assassination plot fuels febrile mood in Indonesian politics",
       "link": "https://www.ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83?syn-25a6b1a6=1",
       "published_date": "Sat, 05 Dec 2026 01:32:17 GMT",
@@ -4214,9 +4203,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T00:08:27.566339+00:00",
+  "last_updated": "2026-12-12T01:08:09.970042+00:00",
   "metadata": {
-    "total_runs": 3693,
+    "total_runs": 3694,
     "sources": [
       "Financial Times"
     ],
