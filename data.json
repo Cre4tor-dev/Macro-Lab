@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-      "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-      "published_date": "Sat, 05 Dec 2026 21:31:08 GMT",
-      "scrape_timestamp": "2026-12-05T22:02:26.676906+00:00",
-      "content": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Venezuelan opposition leader Machado targeted by violent protesters",
       "link": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
       "published_date": "Sun, 06 Dec 2026 00:49:53 GMT",
@@ -4179,11 +4168,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Vance declares end of globalism as he hones populist pitch",
+      "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 20:41:44 GMT",
+      "scrape_timestamp": "2026-12-12T22:02:57.065142+00:00",
+      "content": "Vice-president’s address to business executives will mark a break from decades of Republican economic orthodoxy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T21:02:55.796725+00:00",
+  "last_updated": "2026-12-12T22:03:14.985198+00:00",
   "metadata": {
-    "total_runs": 3714,
+    "total_runs": 3715,
     "sources": [
       "Financial Times"
     ],
