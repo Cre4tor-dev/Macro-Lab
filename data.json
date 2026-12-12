@@ -4036,11 +4036,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cyber security stocks soar as AI fears mount",
+      "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+      "published_date": "Fri, 11 Dec 2026 21:00:06 GMT",
+      "scrape_timestamp": "2026-12-12T06:05:17.731838+00:00",
+      "content": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The booming business of being alone",
+      "link": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-12T06:05:18.132332+00:00",
+      "content": "Companies have discovered a lucrative market for solo leisure and living",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How to tell whether AI is safe",
+      "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+      "published_date": "Sat, 12 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-12T06:05:18.332510+00:00",
+      "content": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Britain’s fatal laughter",
+      "link": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-12T06:05:18.532707+00:00",
+      "content": "How the nation’s sense of humour has contributed to its malaise",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T05:03:32.759202+00:00",
+  "last_updated": "2026-12-12T06:05:37.446512+00:00",
   "metadata": {
-    "total_runs": 3698,
+    "total_runs": 3699,
     "sources": [
       "Financial Times"
     ],
