@@ -4080,11 +4080,110 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Early Anthropic backer accuses AI labs of putting profits over safety",
+      "link": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:01.532121+00:00",
+      "content": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, says AI companies are walking humanity off a cliff",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The divisions laid bare on Israel’s streets",
+      "link": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:02.175823+00:00",
+      "content": "Election that ousted Benjamin Netanyahu exposed deep rifts in Israeli society",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MPs’ pension fund pulls BlackRock equity investments",
+      "link": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
+      "published_date": "Sat, 12 Dec 2026 05:00:37 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:02.375991+00:00",
+      "content": "The mandate accounted for more than 18% of the £895.9mn fund and was transferred to Legal & General in June",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hizbollah confronts Lebanon’s government in the streets of Beirut",
+      "link": "https://www.ft.com/content/6c1f0bef-53fa-4193-9b29-06bb7b6ef760?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:28 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:02.576151+00:00",
+      "content": "Iran-backed militant group sets up barricades of burning tyres in days-long stand-off over disarmament plan",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The unbearable loneliness of Flávio Bolsonaro",
+      "link": "https://www.ft.com/content/fdca10e2-dbdf-48c7-9e8e-96987a232d7f?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:02.776346+00:00",
+      "content": "Political influence of Brazil’s most powerful rightwing family is fading after their defeated presidential candidate fled to the US",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK borrowers coming off five-year mortgages face ‘massive’ payment shock",
+      "link": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:02.976519+00:00",
+      "content": "This year’s increases in fixed rates have dramatically sharpened the impact of when the previous deal was secured",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How often do you pick up a pen?",
+      "link": "https://www.ft.com/content/7c4488d2-e88c-427a-8736-9eedf4388bbc?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:03.176686+00:00",
+      "content": "Writing by hand is an intimate form of expression — and one we shouldn’t take for granted",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The problem with the ‘big money’ Christmas gift",
+      "link": "https://www.ft.com/content/8b1f6c61-e9e6-4171-a8c7-925eb082caeb",
+      "published_date": "Sat, 12 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:03.376814+00:00",
+      "content": "If you’re doing it to lower an inheritance tax bill, there are better ways",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lawrence Abu Hamdan, the ‘detective of sound’, leads a listening tour of London",
+      "link": "https://www.ft.com/content/d54b3636-d94d-497c-b748-77877b943adf",
+      "published_date": "Sat, 12 Dec 2026 05:00:08 GMT",
+      "scrape_timestamp": "2026-12-12T07:03:03.777023+00:00",
+      "content": "The artist and activist offers an aural history of the capital",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T06:05:37.446512+00:00",
+  "last_updated": "2026-12-12T07:03:19.409996+00:00",
   "metadata": {
-    "total_runs": 3699,
+    "total_runs": 3700,
     "sources": [
       "Financial Times"
     ],
