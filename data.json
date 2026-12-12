@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nvidia filing delay raises new questions for chip group",
-      "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-      "published_date": "Sat, 05 Dec 2026 02:50:21 GMT",
-      "scrape_timestamp": "2026-12-05T03:02:40.575320+00:00",
-      "content": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Jensen Huang’s closed-door House testimony: five takeaways",
       "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
       "published_date": "Sat, 05 Dec 2026 04:18:42 GMT",
@@ -4190,11 +4179,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US Senate averts shutdown by passing short-term funding bill",
+      "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 02:26:58 GMT",
+      "scrape_timestamp": "2026-12-12T03:03:34.363436+00:00",
+      "content": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T02:04:13.220599+00:00",
+  "last_updated": "2026-12-12T03:03:54.199510+00:00",
   "metadata": {
-    "total_runs": 3695,
+    "total_runs": 3696,
     "sources": [
       "Financial Times"
     ],
