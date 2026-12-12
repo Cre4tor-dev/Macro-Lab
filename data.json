@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "At least 5 killed in separatist attack on Pakistan copper mine",
-      "link": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
-      "published_date": "Sat, 05 Dec 2026 12:42:45 GMT",
-      "scrape_timestamp": "2026-12-05T14:02:35.773185+00:00",
-      "content": "Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
       "link": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
       "published_date": "Sat, 05 Dec 2026 15:37:42 GMT",
@@ -4168,11 +4157,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hundreds injured as Serbian arms factory rocked by explosions",
+      "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 12:09:52 GMT",
+      "scrape_timestamp": "2026-12-12T13:03:04.267494+00:00",
+      "content": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A Club Med for nationalists",
+      "link": "https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 11:00:08 GMT",
+      "scrape_timestamp": "2026-12-12T13:03:05.777162+00:00",
+      "content": "Beneath a veneer of nationalist fellow-feeling, Marine Le Pen and Giorgia Meloni would be diametrically opposed on key EU issues",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
+      "link": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 11:00:08 GMT",
+      "scrape_timestamp": "2026-12-12T13:03:06.177509+00:00",
+      "content": "Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+      "link": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+      "published_date": "Sat, 12 Dec 2026 10:30:06 GMT",
+      "scrape_timestamp": "2026-12-12T13:03:06.377714+00:00",
+      "content": "The high correlation overshadows other parts of the investment story",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T12:04:10.411281+00:00",
+  "last_updated": "2026-12-12T13:03:24.098279+00:00",
   "metadata": {
-    "total_runs": 3705,
+    "total_runs": 3706,
     "sources": [
       "Financial Times"
     ],
