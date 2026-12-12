@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-11 23:03 UTC</title>
+  <title>Macro Lab — 2026-12-12 00:08 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,7 +130,7 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-11 23:03 UTC<br>Seuil alerte: 5.0 · 104 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-12 00:08 UTC<br>Seuil alerte: 5.0 · 104 alertes</div>
 </header>
 
 <main>
@@ -160,13 +160,13 @@
       <span class="toolbar-label" style="min-width:36px">📅 Jour</span>
       <select class="date-select" id="dateSelect" onchange="applyFilters()">
         <option value="">Tous</option>
-        <option value="2026-12-11">Fri 11 Dec</option>
+        <option value="2026-12-12">Sat 12 Dec</option>
+<option value="2026-12-11">Fri 11 Dec</option>
 <option value="2026-12-10">Thu 10 Dec</option>
 <option value="2026-12-09">Wed 09 Dec</option>
 <option value="2026-12-08">Tue 08 Dec</option>
 <option value="2026-12-07">Mon 07 Dec</option>
 <option value="2026-12-06">Sun 06 Dec</option>
-<option value="2026-12-05">Sat 05 Dec</option>
       </select>
       <span class="result-count" id="resultCount"></span>
     </div>
@@ -5947,9 +5947,9 @@ const axisOpts  = { grid: { color: gridColor }, ticks: { color: tickColor, font:
 new Chart(document.getElementById('chartDays'), {
   type: 'bar',
   data: {
-    labels: ["12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11"],
+    labels: ["12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12"],
     datasets: [{
-      data: [28, 37, 58, 64, 64, 75, 57],
+      data: [37, 58, 64, 64, 75, 57, 0],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
