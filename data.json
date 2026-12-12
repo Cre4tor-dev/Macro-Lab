@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-      "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-      "published_date": "Sat, 05 Dec 2026 19:33:59 GMT",
-      "scrape_timestamp": "2026-12-05T20:02:44.142574+00:00",
-      "content": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US military executes Fort Hood murderer by firing squad",
       "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
       "published_date": "Sat, 05 Dec 2026 20:04:42 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Sat, 05 Dec 2026 21:31:08 GMT",
       "scrape_timestamp": "2026-12-05T22:02:26.676906+00:00",
       "content": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mercedes workers agree longer hours to avoid closure of German plants",
-      "link": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
-      "published_date": "Sat, 05 Dec 2026 20:00:16 GMT",
-      "scrape_timestamp": "2026-12-05T22:02:27.716702+00:00",
-      "content": "Carmaker will invest  €7bn in its vehicle assembly and component facilities",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4214,9 +4192,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-12T19:03:10.716610+00:00",
+  "last_updated": "2026-12-12T20:03:25.151825+00:00",
   "metadata": {
-    "total_runs": 3712,
+    "total_runs": 3713,
     "sources": [
       "Financial Times"
     ],
