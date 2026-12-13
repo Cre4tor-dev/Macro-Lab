@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US F-16 downed near Iran was involved in friendly fire incident",
-      "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 21:28:58 GMT",
-      "scrape_timestamp": "2026-12-06T22:02:47.596163+00:00",
-      "content": "Military says pilot is in good condition after aircraft mistakenly targeted by another American plane over Strait of Hormuz",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
-      "link": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 21:13:47 GMT",
-      "scrape_timestamp": "2026-12-06T22:02:47.796395+00:00",
-      "content": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
       "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 01:40:27 GMT",
@@ -73,17 +51,6 @@
       "published_date": "Mon, 07 Dec 2026 04:00:02 GMT",
       "scrape_timestamp": "2026-12-07T05:03:12.374491+00:00",
       "content": "The move marks a break with decades of collective bargaining over labour conditions",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Israel’s Eisenkot says he can form government",
-      "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 21:30:14 GMT",
-      "scrape_timestamp": "2026-12-07T06:06:36.756412+00:00",
-      "content": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4192,9 +4159,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T21:03:09.410981+00:00",
+  "last_updated": "2026-12-13T22:03:07.739294+00:00",
   "metadata": {
-    "total_runs": 3737,
+    "total_runs": 3738,
     "sources": [
       "Financial Times"
     ],
