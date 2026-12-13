@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Man City leaders attacked in full misconduct ruling",
-      "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 14:46:44 GMT",
-      "scrape_timestamp": "2026-12-06T16:02:36.786537+00:00",
-      "content": "Independent commission finds chair ‘sanctioned and approved’ scheme to disguise owner funding",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "America must not turn its chip controls on allies",
       "link": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
       "published_date": "Sun, 06 Dec 2026 16:00:08 GMT",
@@ -4179,11 +4168,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Judge blocks Trump’s attempt to redesign historic public golf course",
+      "link": "https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 14:53:51 GMT",
+      "scrape_timestamp": "2026-12-13T15:02:59.982739+00:00",
+      "content": "Ruling is latest blow to president’s attempt to refashion Washington landmarks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+      "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 14:00:07 GMT",
+      "scrape_timestamp": "2026-12-13T15:03:00.897169+00:00",
+      "content": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Everybody should have a 10-year plan",
+      "link": "https://www.ft.com/content/53b656af-955c-4474-9fd6-76dedeb1b5e0?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 13:00:07 GMT",
+      "scrape_timestamp": "2026-12-13T15:03:01.297555+00:00",
+      "content": "Real change is only achieved in the space between short-term vote-chasing and long-term visions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T14:03:17.104421+00:00",
+  "last_updated": "2026-12-13T15:03:16.691706+00:00",
   "metadata": {
-    "total_runs": 3731,
+    "total_runs": 3732,
     "sources": [
       "Financial Times"
     ],
