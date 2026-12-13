@@ -4179,11 +4179,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "El Niño casts another cloud over south-east Asia’s data centre boom",
+      "link": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 01:00:07 GMT",
+      "scrape_timestamp": "2026-12-13T02:03:41.152369+00:00",
+      "content": "Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Presidential candidate’s convoy attacked in southern Nigeria",
+      "link": "https://www.ft.com/content/26fd3749-d068-4c38-be78-5c8fef95dcc6?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 00:26:53 GMT",
+      "scrape_timestamp": "2026-12-13T02:03:41.352564+00:00",
+      "content": "Atiku Abubakar’s party says gunmen were part of an ‘assassination attempt’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T01:10:12.202901+00:00",
+  "last_updated": "2026-12-13T02:03:58.690913+00:00",
   "metadata": {
-    "total_runs": 3718,
+    "total_runs": 3719,
     "sources": [
       "Financial Times"
     ],
