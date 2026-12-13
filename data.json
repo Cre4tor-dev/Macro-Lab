@@ -4190,11 +4190,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How AI is helping bosses hack Christmas",
+      "link": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-13T09:03:00.680652+00:00",
+      "content": "From sifting emails to managing festive rotas and shopping, senior executives share tips on making the most of tech tools",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T08:03:42.043181+00:00",
+  "last_updated": "2026-12-13T09:03:17.544856+00:00",
   "metadata": {
-    "total_runs": 3725,
+    "total_runs": 3726,
     "sources": [
       "Financial Times"
     ],
