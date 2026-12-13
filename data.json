@@ -4179,11 +4179,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham and Costa will not boycott Putin video call at G20 summit",
+      "link": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 20:00:07 GMT",
+      "scrape_timestamp": "2026-12-13T20:02:58.511804+00:00",
+      "content": "UK prime minister and European Council president intend to stay in the room and ‘call out’ Russia’s full-scale invasion of Ukraine",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "National leaders head to Miami",
+      "link": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 18:15:08 GMT",
+      "scrape_timestamp": "2026-12-13T20:02:58.711998+00:00",
+      "content": "G20 summit kicks off in Florida, Lutnick to be grilled on Nvidia, inflation stations",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK lobbies Nato to broaden definition of defence spending",
+      "link": "https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 18:00:07 GMT",
+      "scrape_timestamp": "2026-12-13T20:02:58.912202+00:00",
+      "content": "Treasury explores whether state-backed investments in military suppliers can count towards alliance’s 2035 target",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T19:02:51.750416+00:00",
+  "last_updated": "2026-12-13T20:03:16.179477+00:00",
   "metadata": {
-    "total_runs": 3735,
+    "total_runs": 3736,
     "sources": [
       "Financial Times"
     ],
