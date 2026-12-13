@@ -4157,11 +4157,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chip-backed AI debt deals surpass $200bn",
+      "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 21:00:07 GMT",
+      "scrape_timestamp": "2026-12-13T23:02:48.109137+00:00",
+      "content": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Glitz and low expectations at Trump’s Miami G20 summit",
+      "link": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 21:42:57 GMT",
+      "scrape_timestamp": "2026-12-13T23:02:49.242126+00:00",
+      "content": "Also in today’s newsletter: Kremlin-backed fintech laundered $10bn using Tether and Serbia steps up security after arms factory explosions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham says he probably met Man United more than Man City",
+      "link": "https://www.ft.com/content/18ce94e7-ed1c-4550-b8d3-af830fd692e3?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 21:00:07 GMT",
+      "scrape_timestamp": "2026-12-13T23:02:49.642523+00:00",
+      "content": "Prime minister seeks to defuse accusations that he was too close to City’s Emirati owners",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T22:03:07.739294+00:00",
+  "last_updated": "2026-12-13T23:03:06.138688+00:00",
   "metadata": {
-    "total_runs": 3738,
+    "total_runs": 3739,
     "sources": [
       "Financial Times"
     ],
