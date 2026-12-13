@@ -4146,11 +4146,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A year of unintended consequences",
+      "link": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 12:00:09 GMT",
+      "scrape_timestamp": "2026-12-13T13:02:59.649902+00:00",
+      "content": "2026 is a reminder of how simplistic and well-intentioned policies can boomerang",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
+      "link": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 12:00:08 GMT",
+      "scrape_timestamp": "2026-12-13T13:03:00.050308+00:00",
+      "content": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A desperately needed reset in Israel",
+      "link": "https://www.ft.com/content/4dc32aaf-91bb-40fb-96cb-74752f35e4fa?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 12:00:08 GMT",
+      "scrape_timestamp": "2026-12-13T13:03:01.288600+00:00",
+      "content": "Gadi Eisenkot has promised a fresh chapter for the country. He needs to deliver",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will markets deliver a ‘Santa rally’ this Christmas?",
+      "link": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 12:00:08 GMT",
+      "scrape_timestamp": "2026-12-13T13:03:01.488749+00:00",
+      "content": "Market Questions is the FT’s guide to the week ahead",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T12:04:02.113185+00:00",
+  "last_updated": "2026-12-13T13:03:17.409507+00:00",
   "metadata": {
-    "total_runs": 3729,
+    "total_runs": 3730,
     "sources": [
       "Financial Times"
     ],
