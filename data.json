@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
-      "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-      "published_date": "Sun, 06 Dec 2026 20:23:17 GMT",
-      "scrape_timestamp": "2026-12-06T21:02:33.139784+00:00",
-      "content": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Six things we learnt from the Man City ruling",
-      "link": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 20:41:00 GMT",
-      "scrape_timestamp": "2026-12-06T22:02:46.691204+00:00",
-      "content": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US F-16 downed near Iran was involved in friendly fire incident",
       "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
       "published_date": "Sun, 06 Dec 2026 21:28:58 GMT",
@@ -4214,9 +4192,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T20:03:16.179477+00:00",
+  "last_updated": "2026-12-13T21:03:09.410981+00:00",
   "metadata": {
-    "total_runs": 3736,
+    "total_runs": 3737,
     "sources": [
       "Financial Times"
     ],
