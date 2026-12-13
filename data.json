@@ -13,39 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "A Wall Street flame-thrower learns the art of diplomacy",
-      "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 11:00:07 GMT",
-      "scrape_timestamp": "2026-12-06T12:03:20.829511+00:00",
-      "content": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "David Ellison’s prized Warner Bros is having a bad year at the box office",
-      "link": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 11:00:07 GMT",
-      "scrape_timestamp": "2026-12-06T12:03:22.032402+00:00",
-      "content": "The studio at the centre of the $111bn Hollywood takeover has produced a series of expensive flops",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
-      "link": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
-      "published_date": "Sun, 06 Dec 2026 11:00:07 GMT",
-      "scrape_timestamp": "2026-12-06T12:03:22.666904+00:00",
-      "content": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Senate Democratic leader Schumer to step down in 2028",
       "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
       "published_date": "Sun, 06 Dec 2026 13:22:00 GMT",
@@ -4190,11 +4157,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham’s 10-year plan looks to squeeze empty shops and revive libraries",
+      "link": "https://www.ft.com/content/f45dfbb5-0dfa-45da-9e6b-827a11f80af2?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 10:52:34 GMT",
+      "scrape_timestamp": "2026-12-13T11:02:58.626429+00:00",
+      "content": "UK prime minister proposes charging landlords higher business rates if their properties remain unoccupied, alongside other reforms to create ‘thriving high streets’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cameron could be removed from Lords for low attendance",
+      "link": "https://www.ft.com/content/aec7f905-5ed1-45fa-baca-68ad46078c4f?syn-25a6b1a6=1",
+      "published_date": "Sun, 13 Dec 2026 10:01:42 GMT",
+      "scrape_timestamp": "2026-12-13T11:02:58.826592+00:00",
+      "content": "Former Tory prime minister among those peers at risk of being ejected from chamber under government plans",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-13T10:03:12.560398+00:00",
+  "last_updated": "2026-12-13T11:03:15.512056+00:00",
   "metadata": {
-    "total_runs": 3727,
+    "total_runs": 3728,
     "sources": [
       "Financial Times"
     ],
