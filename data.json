@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-      "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 16:20:11 GMT",
-      "scrape_timestamp": "2026-12-07T17:02:41.302380+00:00",
-      "content": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments.",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mexico raises minimum wage by double digits for ninth time",
-      "link": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 16:06:58 GMT",
-      "scrape_timestamp": "2026-12-07T17:02:41.502594+00:00",
-      "content": "Basic salary is almost four times 2018 levels at $17.55 per day, but some economists warn it could now hurt formal job creation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Lula needs to do much more to save the Brazilian Amazon",
       "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607",
       "published_date": "Mon, 07 Dec 2026 17:24:10 GMT",
@@ -4168,11 +4146,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nscale executive accused of stealing trade secrets from rival",
+      "link": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 16:45:47 GMT",
+      "scrape_timestamp": "2026-12-14T17:03:03.759207+00:00",
+      "content": "Lawsuit filed by Applied Digital accused UK neocloud’s chief revenue officer of ‘ongoing corporate espionage’ after leaving competitor",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T16:03:52.039184+00:00",
+  "last_updated": "2026-12-14T17:03:23.256219+00:00",
   "metadata": {
-    "total_runs": 3756,
+    "total_runs": 3757,
     "sources": [
       "Financial Times"
     ],
