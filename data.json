@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "How can Burnham fund the BBC?",
-      "link": "https://www.ft.com/content/fbbdc0e9-7609-4e25-975d-a17107afea48?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 14:34:06 GMT",
-      "scrape_timestamp": "2026-12-07T15:02:53.132489+00:00",
-      "content": "Britain’s public service broadcaster says it is being forced to cut services as the rise of streaming eats into its income",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "SpaceX-Tesla is still more ‘when’ than ‘if’",
       "link": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 15:37:13 GMT",
@@ -4157,11 +4146,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "North Sea oil is now in the hands of the B-team",
+      "link": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 14:45:07 GMT",
+      "scrape_timestamp": "2026-12-14T15:03:21.962656+00:00",
+      "content": "After BP’s deal with Serica, the second line-up has a chance to outperform the big guns",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham must avoid the consensus trap on social care",
+      "link": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 14:36:21 GMT",
+      "scrape_timestamp": "2026-12-14T15:03:22.162850+00:00",
+      "content": "The proposed new National Care Service must be set up this parliament",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can the US and Europe make each other great again?",
+      "link": "https://www.ft.com/content/4818fbc8-e0ec-445f-92be-2c1d0670723a?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 14:00:05 GMT",
+      "scrape_timestamp": "2026-12-14T15:03:22.363053+00:00",
+      "content": "Both have struggled to reach a consensus about how to deal with Chinese mercantilism",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+      "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 13:20:58 GMT",
+      "scrape_timestamp": "2026-12-14T15:03:22.563268+00:00",
+      "content": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Billionaires face a backlash in America. Will that influence judges?",
+      "link": "https://www.ft.com/content/117d5451-1586-4e11-8fb5-99f31d94989d?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 13:17:18 GMT",
+      "scrape_timestamp": "2026-12-14T15:03:22.763454+00:00",
+      "content": "Delaware lawsuit against founders of software group Cloudflare will provide test of whether legal views are changing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T14:03:37.938188+00:00",
+  "last_updated": "2026-12-14T15:03:40.446195+00:00",
   "metadata": {
-    "total_runs": 3754,
+    "total_runs": 3755,
     "sources": [
       "Financial Times"
     ],
