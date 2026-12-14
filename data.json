@@ -4201,11 +4201,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan Inc reports most bullish sentiment in three decades",
+      "link": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 02:50:56 GMT",
+      "scrape_timestamp": "2026-12-14T03:03:43.888689+00:00",
+      "content": "Bank of Japan’s quarterly Tankan survey of business confidence boosted by global AI investment boom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T02:05:31.610617+00:00",
+  "last_updated": "2026-12-14T03:04:01.293558+00:00",
   "metadata": {
-    "total_runs": 3742,
+    "total_runs": 3743,
     "sources": [
       "Financial Times"
     ],
