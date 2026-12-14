@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Carney gears up for electoral test as Trump fears fade in Canada",
-      "link": "https://www.ft.com/content/53c04fed-0a4d-4b1e-b737-631d9b0f51e7?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 21:00:53 GMT",
-      "scrape_timestamp": "2026-12-07T22:02:34.686973+00:00",
-      "content": "Voters are more concerned about the cost of living than threats from the US president",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK demands India ‘immediately’ resolve whisky trade dispute",
-      "link": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 21:00:06 GMT",
-      "scrape_timestamp": "2026-12-07T22:02:35.941045+00:00",
-      "content": "The issue is set to be part of talks between chancellor John Healey and his Indian counterpart",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "ID checks for UK social media sites to stop under-16s circumventing ban",
       "link": "https://www.ft.com/content/b1292c0a-b98a-477c-b8b7-45fbc74c1cfa?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 22:30:05 GMT",
@@ -4212,11 +4190,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
+      "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 20:11:51 GMT",
+      "scrape_timestamp": "2026-12-14T21:03:06.277393+00:00",
+      "content": "Russian president’s hardline comments condemned by European leaders",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T20:03:41.235539+00:00",
+  "last_updated": "2026-12-14T21:03:27.113872+00:00",
   "metadata": {
-    "total_runs": 3760,
+    "total_runs": 3761,
     "sources": [
       "Financial Times"
     ],
