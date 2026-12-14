@@ -13,50 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Japanese trading house buys Gen Z wellness brand Kitsch",
-      "link": "https://www.ft.com/content/b4581536-da25-4b4d-aef3-615679100f40?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 22:01:05 GMT",
-      "scrape_timestamp": "2026-12-07T23:02:43.475336+00:00",
-      "content": "Berkshire Hathaway-backed Marubeni to pay about $650mn for 85% stake",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The City must be freed to function",
-      "link": "https://www.ft.com/content/0f2d8ad1-d32e-43dc-a91d-e8649768edce?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 22:00:05 GMT",
-      "scrape_timestamp": "2026-12-07T23:02:43.675433+00:00",
-      "content": "Reasonable people can disagree on the shape and size of regulation, but it is difficult to deny that the system is not working",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Tories promise stamp duty cut on shares and Isa shake-up",
-      "link": "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 22:00:05 GMT",
-      "scrape_timestamp": "2026-12-07T23:02:43.875525+00:00",
-      "content": "Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are trying to win back support in the City of London",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: AI encryption warnings prompt ‘panic and confusion’ for US companies",
-      "link": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 21:50:55 GMT",
-      "scrape_timestamp": "2026-12-07T23:02:44.075617+00:00",
-      "content": "Also in today’s newsletter: Tesla and SpaceX end talks over blockbuster merger and China signals loose fiscal policy for 2027",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
       "link": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 22:58:55 GMT",
@@ -4201,11 +4157,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Judge throws out second case against James Comey",
+      "link": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 21:50:11 GMT",
+      "scrape_timestamp": "2026-12-14T22:03:06.395986+00:00",
+      "content": "Former FBI director has been pursued by the Department of Justice after clashing with Trump",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Oracle announces early completion of OpenAI data centre",
+      "link": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 21:29:22 GMT",
+      "scrape_timestamp": "2026-12-14T22:03:06.596144+00:00",
+      "content": "Database group reports better than expected revenue in the latest quarter, pushing shares higher",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "$11bn deal exposes battle to consolidate chip supply chain",
+      "link": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 21:00:07 GMT",
+      "scrape_timestamp": "2026-12-14T22:03:07.784477+00:00",
+      "content": "Critics say JSR’s acquisition by Mitsui Chemicals risks squandering Japan’s lead in next-generation semiconductor technology",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T21:03:27.113872+00:00",
+  "last_updated": "2026-12-14T22:03:26.832072+00:00",
   "metadata": {
-    "total_runs": 3761,
+    "total_runs": 3762,
     "sources": [
       "Financial Times"
     ],
