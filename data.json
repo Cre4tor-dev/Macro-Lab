@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
-      "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 01:40:27 GMT",
-      "scrape_timestamp": "2026-12-07T02:03:43.225499+00:00",
-      "content": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Wall Street begins 23-hour trading",
       "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 03:09:20 GMT",
@@ -4214,9 +4203,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T01:11:24.256707+00:00",
+  "last_updated": "2026-12-14T02:05:31.610617+00:00",
   "metadata": {
-    "total_runs": 3741,
+    "total_runs": 3742,
     "sources": [
       "Financial Times"
     ],
