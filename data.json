@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Lula needs to do much more to save the Brazilian Amazon",
-      "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607",
-      "published_date": "Mon, 07 Dec 2026 17:24:10 GMT",
-      "scrape_timestamp": "2026-12-07T18:02:59.338222+00:00",
-      "content": "He may have reversed some damage done by Bolsonaro but will need to act more aggressively to face down a hostile Congress",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The BBC needs a sustainable financial future",
       "link": "https://www.ft.com/content/e1e12d8c-a36a-4099-827c-e82fe703abec?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 18:42:12 GMT",
@@ -678,17 +667,6 @@
       "published_date": "Tue, 08 Dec 2026 17:36:02 GMT",
       "scrape_timestamp": "2026-12-08T18:03:14.083931+00:00",
       "content": "Statement comes amid growing concerns over cyber security",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Submit your questions: What happens if AI cracks encryption?",
-      "link": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 17:47:36 GMT",
-      "scrape_timestamp": "2026-12-08T18:03:14.484321+00:00",
-      "content": "Take part in a live written Q&amp;A with cyber security correspondent Tom Wilson and global tech correspondent Tim Bradshaw on Wednesday, December 9 at 2pm GMT",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4157,11 +4135,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham targets linking of EU and UK electricity markets",
+      "link": "https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 17:35:47 GMT",
+      "scrape_timestamp": "2026-12-14T18:03:28.000769+00:00",
+      "content": "Prime minister signals next priorities for closer co-operation, but Brussels says progress is conditional on tuition fee deal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jeep-owner Stellantis to idle North American production in early 2027",
+      "link": "https://www.ft.com/content/f050aa90-db6b-46ee-8e19-a9e53116d6d9?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 17:30:28 GMT",
+      "scrape_timestamp": "2026-12-14T18:03:28.200932+00:00",
+      "content": "Carmaker struggles with unsold vehicles piling up at dealerships as more Americans are priced out of the market",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham refuses to back down in opposing UAE’s UN candidate",
+      "link": "https://www.ft.com/content/74a28695-9352-4999-96d9-6e66970143a9?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 17:27:25 GMT",
+      "scrape_timestamp": "2026-12-14T18:03:28.401121+00:00",
+      "content": "Race to succeed António Guterres as secretary-general has become embroiled in power politics",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T17:03:23.256219+00:00",
+  "last_updated": "2026-12-14T18:03:45.710106+00:00",
   "metadata": {
-    "total_runs": 3757,
+    "total_runs": 3758,
     "sources": [
       "Financial Times"
     ],
