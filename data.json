@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Crypto companies accelerate plans to tackle AI security threat",
-      "link": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 13:21:48 GMT",
-      "scrape_timestamp": "2026-12-07T15:02:52.671063+00:00",
-      "content": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How can Burnham fund the BBC?",
       "link": "https://www.ft.com/content/fbbdc0e9-7609-4e25-975d-a17107afea48?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 14:34:06 GMT",
       "scrape_timestamp": "2026-12-07T15:02:53.132489+00:00",
       "content": "Britain’s public service broadcaster says it is being forced to cut services as the rise of streaming eats into its income",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Risks ahead in 2027",
-      "link": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 14:00:08 GMT",
-      "scrape_timestamp": "2026-12-07T15:02:53.532861+00:00",
-      "content": "From the labour market to shifting political winds, we are in a strange and dynamic environment",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4181,9 +4159,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T13:03:44.889887+00:00",
+  "last_updated": "2026-12-14T14:03:37.938188+00:00",
   "metadata": {
-    "total_runs": 3753,
+    "total_runs": 3754,
     "sources": [
       "Financial Times"
     ],
