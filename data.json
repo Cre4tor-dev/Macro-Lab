@@ -13,33 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
-      "link": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 09:17:32 GMT",
-      "scrape_timestamp": "2026-12-07T11:02:48.440067+00:00",
-      "content": "Beijing’s biennial showcase of military tech aims to demonstrate military ambitions and deter rivals",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
       "link": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 10:30:04 GMT",
       "scrape_timestamp": "2026-12-07T11:02:48.640243+00:00",
       "content": "Rocket company raises additional $10bn in push to challenge SpaceX’s dominance of launch market",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Labour’s plan to widen licence fee scope could leave BBC worse off",
-      "link": "https://www.ft.com/content/ae65b3b9-7a2b-4837-af53-383972223157?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 09:30:04 GMT",
-      "scrape_timestamp": "2026-12-07T11:02:49.472480+00:00",
-      "content": "Cutting headline rate while expanding liable base could reduce revenues if non-paying users are no more likely to subscribe to streaming services",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4201,11 +4179,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan’s Takaichi pushes through controversial food tax cut",
+      "link": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 08:59:00 GMT",
+      "scrape_timestamp": "2026-12-14T10:03:14.606381+00:00",
+      "content": "Bill aimed at easing inflationary burden on households draws concerns over how it will be funded",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T09:04:11.728934+00:00",
+  "last_updated": "2026-12-14T10:03:34.707460+00:00",
   "metadata": {
-    "total_runs": 3749,
+    "total_runs": 3750,
     "sources": [
       "Financial Times"
     ],
