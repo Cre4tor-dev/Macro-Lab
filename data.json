@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The BBC needs a sustainable financial future",
-      "link": "https://www.ft.com/content/e1e12d8c-a36a-4099-827c-e82fe703abec?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 18:42:12 GMT",
-      "scrape_timestamp": "2026-12-07T20:02:43.283681+00:00",
-      "content": "But the UK government badly blundered by floating a ‘Netflix tax’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Carney gears up for electoral test as Trump fears fade in Canada",
       "link": "https://www.ft.com/content/53c04fed-0a4d-4b1e-b737-631d9b0f51e7?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 21:00:53 GMT",
@@ -4168,11 +4157,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wall Street banks bullish on Anthropic as quiet period ends",
+      "link": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 18:30:36 GMT",
+      "scrape_timestamp": "2026-12-14T19:02:53.600875+00:00",
+      "content": "A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump Media group’s merger with nuclear fusion company approved",
+      "link": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 17:52:19 GMT",
+      "scrape_timestamp": "2026-12-14T19:02:55.402579+00:00",
+      "content": "Lossmaking companies to merge in bid to commercialise reaction that powers the Sun in latest pivot for the entity behind Truth Social",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake",
+      "link": "https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 18:52:30 GMT",
+      "scrape_timestamp": "2026-12-14T19:02:56.524408+00:00",
+      "content": "Wall Street’s colourful bank chief takes a stake in parent company of private members’ club",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Where globalisation is still alive and well",
+      "link": "https://www.ft.com/content/657eaceb-9323-43a6-9e97-bd1751f9f22f?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 18:10:26 GMT",
+      "scrape_timestamp": "2026-12-14T19:02:56.924752+00:00",
+      "content": "Anti-globalism is making political advances, but commerce tells another story",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK waters down green jet fuel rules after airline lobbying",
+      "link": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 18:06:22 GMT",
+      "scrape_timestamp": "2026-12-14T19:02:57.124925+00:00",
+      "content": "Government says it ‘will continue our work with industry to deliver on our ambitions to reach 10% sustainable fuel by 2030’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T18:03:45.710106+00:00",
+  "last_updated": "2026-12-14T19:03:16.617312+00:00",
   "metadata": {
-    "total_runs": 3758,
+    "total_runs": 3759,
     "sources": [
       "Financial Times"
     ],
