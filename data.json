@@ -4179,11 +4179,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hyperscaler valuations are not OK",
+      "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
+      "published_date": "Mon, 14 Dec 2026 06:00:10 GMT",
+      "scrape_timestamp": "2026-12-14T08:03:48.794974+00:00",
+      "content": "The depreciation illusion that suppresses big-tech’s PE ratios",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK watchdog blocks £2bn broadband merger",
+      "link": "https://www.ft.com/content/f91f92bd-ec29-43ab-aeb1-a3c0bf9e701f",
+      "published_date": "Mon, 14 Dec 2026 07:57:57 GMT",
+      "scrape_timestamp": "2026-12-14T08:03:51.594969+00:00",
+      "content": "CMA says proposed combination of Netomnia and Nexfibre would substantially weaken competition",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T07:14:33.085284+00:00",
+  "last_updated": "2026-12-14T08:04:09.664490+00:00",
   "metadata": {
-    "total_runs": 3747,
+    "total_runs": 3748,
     "sources": [
       "Financial Times"
     ],
