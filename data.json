@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Wall Street begins 23-hour trading",
-      "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 03:09:20 GMT",
-      "scrape_timestamp": "2026-12-07T04:03:17.927481+00:00",
-      "content": "Start of US stock exchange activity moves up to Asia morning",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How much will food contribute to higher inflation in 2027?",
       "link": "https://www.ft.com/content/4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b",
       "published_date": "Mon, 07 Dec 2026 04:30:04 GMT",
       "scrape_timestamp": "2026-12-07T05:03:11.974121+00:00",
       "content": "Energy prices and weather dynamics are set to push agricultural prices up, but fierce competition between retailers could mitigate the impact on UK consumers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘Not a single day’ without a power cut: life as Ukraine’s steel chief",
-      "link": "https://www.ft.com/content/9ce1643a-0f44-4ba9-a1c5-3bc54c98c39a?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 04:00:02 GMT",
-      "scrape_timestamp": "2026-12-07T05:03:12.174307+00:00",
-      "content": "Yuriy Ryzhenkov criticises EU for undermining aid as he battles to keep the country’s biggest company alive",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mercedes deal to suspend 35-hour  week offers blueprint for German industry",
-      "link": "https://www.ft.com/content/a42fa967-73ae-47e3-bf9c-f6e9a8d30624?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 04:00:02 GMT",
-      "scrape_timestamp": "2026-12-07T05:03:12.374491+00:00",
-      "content": "The move marks a break with decades of collective bargaining over labour conditions",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4212,11 +4179,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+      "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 03:57:25 GMT",
+      "scrape_timestamp": "2026-12-14T04:03:21.142669+00:00",
+      "content": "Comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T03:04:01.293558+00:00",
+  "last_updated": "2026-12-14T04:03:37.365424+00:00",
   "metadata": {
-    "total_runs": 3743,
+    "total_runs": 3744,
     "sources": [
       "Financial Times"
     ],
