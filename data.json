@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "How US-China rivalry makes AI more dangerous",
-      "link": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 12:29:58 GMT",
-      "scrape_timestamp": "2026-12-07T13:03:07.218296+00:00",
-      "content": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "EU’s trade posse turns on the sheriff",
-      "link": "https://www.ft.com/content/3ccae962-d8cd-4c13-9e2b-90077e9fce5a?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 12:31:10 GMT",
-      "scrape_timestamp": "2026-12-07T13:03:09.551935+00:00",
-      "content": "Trading partners team up to criticise bloc’s decisions on pesticides, fishing imports and made-in-Europe policies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The small group flashing a big warning for the UK economy",
-      "link": "https://www.ft.com/content/39a01fe0-060e-45ef-8013-9dbcae2070ae?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 12:30:43 GMT",
-      "scrape_timestamp": "2026-12-07T13:03:09.752116+00:00",
-      "content": "Johnson Service Group provides a pretty good insight into the health of the hospitality industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Eisenkot’s gambit to oust Netanyahu",
-      "link": "https://www.ft.com/content/d6584362-f8cd-4fa3-9ea5-833d2b5dac1a",
-      "published_date": "Mon, 07 Dec 2026 12:14:01 GMT",
-      "scrape_timestamp": "2026-12-07T13:03:10.152527+00:00",
-      "content": "After weeks of torturous negotiations, the opposition leader is pushing ahead with a vote for a new government — even as he remains short of a majority",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
-      "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 13:00:08 GMT",
-      "scrape_timestamp": "2026-12-07T15:02:52.470779+00:00",
-      "content": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Crypto companies accelerate plans to tackle AI security threat",
       "link": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 13:21:48 GMT",
@@ -4146,11 +4091,99 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU calls for ‘terrorism’ probe into Serbia arms factory blast",
+      "link": "https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 11:54:28 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:25.247821+00:00",
+      "content": "Destruction of Prva Iskra explosives facility south-west of Belgrade leaves Europe with diminished supplies for defence industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI-powered hacking tools behind recent surge in attacks",
+      "link": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 13:00:05 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:26.159754+00:00",
+      "content": "Senior executives warn wave of incidents beginning in November is ‘just the prelude’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+      "link": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 13:00:05 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:26.359906+00:00",
+      "content": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Eisenkot can turn the page on Israel’s Netanyahu era",
+      "link": "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 12:59:41 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:26.560081+00:00",
+      "content": "Progress on peace with the Palestinians cannot be put into the ‘too difficult’ basket",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "In praise of pointless diplomacy",
+      "link": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
+      "published_date": "Mon, 14 Dec 2026 12:52:15 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:26.760231+00:00",
+      "content": "‘Nothing burger’ summits can help to build trust — and four US-China leader-level meetings in a year is unprecedented",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The trade disasters of 2026 that just didn’t happen",
+      "link": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 12:31:06 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:26.960417+00:00",
+      "content": "The constitutional crises, global food calamities and US-Canada trade wars notable by their absence this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "One Day — David Nicholls’ will-they-won’t-they duo get the musical treatment",
+      "link": "https://www.ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 12:23:23 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:27.160596+00:00",
+      "content": "The bestselling novel has already been adapted into a film and a Netflix series — now it’s a heartwarming production at London’s Garrick Theatre",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The world’s best bar is now in Hong Kong",
+      "link": "https://www.ft.com/content/ad6944ab-31c7-444e-8236-b2ae1d65eddc?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 11:58:22 GMT",
+      "scrape_timestamp": "2026-12-14T13:03:27.360752+00:00",
+      "content": "According to voters of the international ‘50 Best’ list, there is nowhere as good as Bar Leone",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T12:04:46.340225+00:00",
+  "last_updated": "2026-12-14T13:03:44.889887+00:00",
   "metadata": {
-    "total_runs": 3752,
+    "total_runs": 3753,
     "sources": [
       "Financial Times"
     ],
