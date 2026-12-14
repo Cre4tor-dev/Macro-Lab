@@ -4190,11 +4190,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Property asking prices fall as sellers offer Christmas bargains",
+      "link": "https://www.ft.com/content/c9fdf2ae-1772-4ca2-b166-fc18db5d8981?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 00:01:08 GMT",
+      "scrape_timestamp": "2026-12-14T01:11:06.539326+00:00",
+      "content": "Larger than usual seasonal decline reflects high mortgage rates and a glut of supply",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief",
+      "link": "https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 00:01:07 GMT",
+      "scrape_timestamp": "2026-12-14T01:11:06.739484+00:00",
+      "content": "Top commander sounds alarm over rising Russian threat, including escalation of hybrid warfare against Nato countries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T00:08:50.022961+00:00",
+  "last_updated": "2026-12-14T01:11:24.256707+00:00",
   "metadata": {
-    "total_runs": 3740,
+    "total_runs": 3741,
     "sources": [
       "Financial Times"
     ],
