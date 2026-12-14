@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The real bad news is wages, not payrolls",
-      "link": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 06:30:03 GMT",
-      "scrape_timestamp": "2026-12-07T07:05:10.958411+00:00",
-      "content": "Plus, the sustainability of the market recovery",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US insurer Brighthouse walks away from $4.1bn sale",
       "link": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 08:33:11 GMT",
@@ -4157,11 +4146,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
+      "link": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 06:00:10 GMT",
+      "scrape_timestamp": "2026-12-14T07:14:15.198090+00:00",
+      "content": "Financial Stability Board presents plan to collect data on leveraged trades seen as key risk to financial system",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russian spies attacked UK energy sector this summer, says Burnham",
+      "link": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 07:00:08 GMT",
+      "scrape_timestamp": "2026-12-14T07:14:15.646215+00:00",
+      "content": "Cyber operation linked to Russia’s FSB security service marks a rise in Moscow’s hybrid warfare campaign against Britain",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Key Nvidia China partner cuts financial backing for chip purchases",
+      "link": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 06:28:40 GMT",
+      "scrape_timestamp": "2026-12-14T07:14:15.846389+00:00",
+      "content": "Server supplier H3C halves credit guarantee for subsidiaries’ orders as companies prepare for tighter US controls",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T06:07:48.022994+00:00",
+  "last_updated": "2026-12-14T07:14:33.085284+00:00",
   "metadata": {
-    "total_runs": 3746,
+    "total_runs": 3747,
     "sources": [
       "Financial Times"
     ],
