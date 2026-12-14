@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nvidia shares fall 3.5% in pre-market trading after delay to quarterly report",
-      "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 10:28:46 GMT",
-      "scrape_timestamp": "2026-12-07T11:02:48.039746+00:00",
-      "content": "Chipmaker’s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
-      "link": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
-      "published_date": "Mon, 07 Dec 2026 10:30:04 GMT",
-      "scrape_timestamp": "2026-12-07T11:02:48.640243+00:00",
-      "content": "Rocket company raises additional $10bn in push to challenge SpaceX’s dominance of launch market",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Accenture fires Americas chief over relationship with employee",
       "link": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
       "published_date": "Mon, 07 Dec 2026 11:35:08 GMT",
@@ -4190,11 +4168,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Israel’s Eisenkot sets up inquiry into October 7 security failures",
+      "link": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 10:44:53 GMT",
+      "scrape_timestamp": "2026-12-14T11:03:20.084649+00:00",
+      "content": "New government pushes ahead with probe into lapses that preceded Hamas attack following years of resistance by Netanyahu",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Labour misunderstands the challenges facing the high street",
+      "link": "https://www.ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 09:35:25 GMT",
+      "scrape_timestamp": "2026-12-14T11:03:20.885661+00:00",
+      "content": "Plan to end tax relief on vacant commercial properties will drive up the cost of doing business, not revitalise shopping thoroughfares",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T10:03:34.707460+00:00",
+  "last_updated": "2026-12-14T11:03:38.661271+00:00",
   "metadata": {
-    "total_runs": 3750,
+    "total_runs": 3751,
     "sources": [
       "Financial Times"
     ],
