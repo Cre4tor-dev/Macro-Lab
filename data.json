@@ -13,39 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
-      "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 21:41:59 GMT",
-      "scrape_timestamp": "2026-12-09T00:07:12.945901+00:00",
-      "content": "Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Saudi Arabia nears deal to combine EA and Savvy Games",
-      "link": "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 21:41:31 GMT",
-      "scrape_timestamp": "2026-12-09T00:07:13.146085+00:00",
-      "content": "Reorganisation would bring assets together after the Public Investment Fund completed its $55bn takeover of EA this year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: US charges Chinese businessman in Nvidia chip-smuggling probe",
-      "link": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 21:39:45 GMT",
-      "scrape_timestamp": "2026-12-09T00:07:13.346291+00:00",
-      "content": "Also in today’s newsletter: Citi’s latest setback and NSA says foreign actors are ‘actively targeting’ US AI companies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’",
       "link": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 00:48:47 GMT",
@@ -4212,11 +4179,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UN readies caretaker secretary-general after election deadlock",
+      "link": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 21:00:50 GMT",
+      "scrape_timestamp": "2026-12-15T22:03:17.922473+00:00",
+      "content": "Global organisation could have a stopgap leader for the first time since the 1960s",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
+      "link": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 21:50:14 GMT",
+      "scrape_timestamp": "2026-12-15T22:03:19.078737+00:00",
+      "content": "Also in today’s newsletter: US bank stocks slide and the UN readies a caretaker secretary-general",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T21:03:39.510740+00:00",
+  "last_updated": "2026-12-15T22:03:36.360148+00:00",
   "metadata": {
-    "total_runs": 3785,
+    "total_runs": 3786,
     "sources": [
       "Financial Times"
     ],
