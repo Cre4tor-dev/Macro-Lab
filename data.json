@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Making second homes great again for billionaires",
-      "link": "https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 14:21:37 GMT",
-      "scrape_timestamp": "2026-12-08T15:02:43.270150+00:00",
-      "content": "DoJ attack on New York’s pied-à-terre tax carries risks for millions of ordinary homeowners",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK private school fined for taking fees from jailed Putin associate",
-      "link": "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 14:11:01 GMT",
-      "scrape_timestamp": "2026-12-08T15:02:45.789607+00:00",
-      "content": "Royal Russell School in Croydon hit with £140,000 penalty for breaching UK sanctions",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
-      "link": "https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 14:54:54 GMT",
-      "scrape_timestamp": "2026-12-08T16:03:04.452904+00:00",
-      "content": "Defence minister Martin Herem says shooting drones with anti-aircraft missiles is not economical",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents",
       "link": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 15:54:34 GMT",
@@ -4168,11 +4135,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK government scraps low-emissions hydrogen target",
+      "link": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 14:01:14 GMT",
+      "scrape_timestamp": "2026-12-15T15:03:10.966299+00:00",
+      "content": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was ‘misaligned’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Putin steals Trump’s thunder in Miami",
+      "link": "https://www.ft.com/content/b72c579c-a827-40da-ba04-028646159bb4?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 14:00:03 GMT",
+      "scrape_timestamp": "2026-12-15T15:03:11.166612+00:00",
+      "content": "Also in today’s newsletter: a Trump merger success and the winning streak for US banks fades",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Thames Water falls behind on critical infrastructure upgrades",
+      "link": "https://www.ft.com/content/b3f71542-b225-49a4-9b1a-b551458f5f6e?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 13:41:02 GMT",
+      "scrape_timestamp": "2026-12-15T15:03:11.366928+00:00",
+      "content": "Water regulator Ofwat says embattled utility is tackling a significant backlog of work",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Punting on a Santa rally?",
+      "link": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
+      "published_date": "Tue, 15 Dec 2026 13:39:08 GMT",
+      "scrape_timestamp": "2026-12-15T15:03:11.567158+00:00",
+      "content": "All I want for Christmas is equities",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK state pension may be too low due to pay data errors",
+      "link": "https://www.ft.com/content/b6ecc1ef-71db-4ef8-8a90-401f9779d58a?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 13:20:24 GMT",
+      "scrape_timestamp": "2026-12-15T15:03:11.767345+00:00",
+      "content": "ONS discloses possible ‘small understatement of recent earnings growth’, which means next April’s increase could be £26 a year lower than it should have been",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T14:03:21.294189+00:00",
+  "last_updated": "2026-12-15T15:03:28.471796+00:00",
   "metadata": {
-    "total_runs": 3778,
+    "total_runs": 3779,
     "sources": [
       "Financial Times"
     ],
