@@ -4179,11 +4179,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The rise of the chip-dollar",
+      "link": "https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 06:30:07 GMT",
+      "scrape_timestamp": "2026-12-15T07:05:05.172854+00:00",
+      "content": "De-dollarisation, postponed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Europe turned the tables on Putin’s scene-stealing G20 return",
+      "link": "https://www.ft.com/content/592e170a-c2da-4a43-b930-d650252471ad?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 06:00:08 GMT",
+      "scrape_timestamp": "2026-12-15T07:05:05.373020+00:00",
+      "content": "Also in this newsletter: The return of Greece’s ‘Predator’ spyware scandal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T06:05:53.117658+00:00",
+  "last_updated": "2026-12-15T07:05:22.051762+00:00",
   "metadata": {
-    "total_runs": 3770,
+    "total_runs": 3771,
     "sources": [
       "Financial Times"
     ],
