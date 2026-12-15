@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China’s exports jump by a third despite pushback from EU and US",
-      "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 03:14:05 GMT",
-      "scrape_timestamp": "2026-12-08T04:03:00.993773+00:00",
-      "content": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Chinese smugglers reroute AI chips through Europe",
       "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 05:00:29 GMT",
@@ -4179,11 +4168,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The defence show open to the US, North Korea and Iran",
+      "link": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 03:06:19 GMT",
+      "scrape_timestamp": "2026-12-15T04:03:33.739084+00:00",
+      "content": "Event in Vietnam underscores ruling Communist Party’s deft balancing act as global geopolitical rivalries intensify",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T03:03:44.642378+00:00",
+  "last_updated": "2026-12-15T04:03:52.145690+00:00",
   "metadata": {
-    "total_runs": 3767,
+    "total_runs": 3768,
     "sources": [
       "Financial Times"
     ],
