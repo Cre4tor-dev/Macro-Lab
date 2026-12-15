@@ -2,55 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Rubio and Vance’s futile battle to succeed Trump",
-      "link": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 12:42:10 GMT",
-      "scrape_timestamp": "2026-12-08T13:02:51.927647+00:00",
-      "content": "The US president’s endorsement is a kiss of death that neither can live without",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How is AI reshaping the economy?",
-      "link": "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 12:30:02 GMT",
-      "scrape_timestamp": "2026-12-08T13:02:53.970673+00:00",
-      "content": "The effects of the technology are now visible, but do not yet amount to a productivity miracle",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028",
       "link": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
       "published_date": "Tue, 08 Dec 2026 13:27:54 GMT",
       "scrape_timestamp": "2026-12-08T14:02:41.689911+00:00",
       "content": "Move means leftwing Democrat has ruled out run for presidency",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI is telling us the truth about cryptography",
-      "link": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
-      "published_date": "Tue, 08 Dec 2026 13:00:01 GMT",
-      "scrape_timestamp": "2026-12-08T14:02:42.891013+00:00",
-      "content": "The technology will show us vulnerabilities but also what is secure and how to build defences",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump tax changes prompted donors to ‘frontload’ charitable giving",
-      "link": "https://www.ft.com/content/fb100afd-afd8-42b1-9ae1-ba568141cebf?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 13:00:01 GMT",
-      "scrape_timestamp": "2026-12-08T14:02:44.545018+00:00",
-      "content": "Contributions to donor-advised funds rose 22% to $113bn last year, says a new report",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4135,11 +4091,99 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Whoever masters AI phobia will succeed Trump",
+      "link": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 12:03:27 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:20.036443+00:00",
+      "content": "No one in US politics has yet found a vocabulary to channel the public’s anxieties about the technology",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "IMF to approve fresh funding for Ukraine",
+      "link": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 11:49:03 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:20.437085+00:00",
+      "content": "Fund secures enough pledges from Kyiv’s international partners to proceed with new $1.6bn of loans",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham denies weakening British support for Ukraine",
+      "link": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 10:37:24 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:20.637300+00:00",
+      "content": "UK prime minister confirms commitment to Kyiv after Boris Johnson’s claim of ‘catastrophic’ shift in policy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
+      "link": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 12:34:00 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:21.754434+00:00",
+      "content": "Carmaker will roll out assisted driving software after countries representing two-thirds of EU population vote in favour",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fed independence triumphs over Trump",
+      "link": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 12:30:08 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:21.954647+00:00",
+      "content": "US president’s aggressive moves amounted to nothing and he is out of ammunition",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s top court asks government for Air India crash report",
+      "link": "https://www.ft.com/content/87b6050f-ad26-45c4-859d-98ab80e9c55d?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 11:13:01 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:22.555225+00:00",
+      "content": "Lawyers representing pilot’s father ask Supreme Court to review findings to prevent leaks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "BlackRock-backed US utility seeks 18% rate rise after price freeze expires",
+      "link": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:22.755482+00:00",
+      "content": "Minnesota Power filed request day after expiry of moratorium imposed as a condition of its $6.2bn takeover",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US probes food and agricultural producers over surging prices",
+      "link": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-15T13:03:22.955652+00:00",
+      "content": "Republicans are under pressure to make groceries cheaper, but few believe the actions will have an impact",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T12:04:13.039624+00:00",
+  "last_updated": "2026-12-15T13:03:38.892448+00:00",
   "metadata": {
-    "total_runs": 3776,
+    "total_runs": 3777,
     "sources": [
       "Financial Times"
     ],
