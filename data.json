@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
-      "link": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 07:30:30 GMT",
-      "scrape_timestamp": "2026-12-08T09:03:09.396904+00:00",
-      "content": "Lawsuit targeting Elon Musk’s company follows similar filing brought by publisher against OpenAI and Microsoft",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US tech stocks set to rise after Nvidia sparks sell-off",
       "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 09:38:35 GMT",
@@ -4201,11 +4190,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "South Korea takes on ChatGPT with its own free AI service",
+      "link": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 07:06:43 GMT",
+      "scrape_timestamp": "2026-12-15T08:03:48.556763+00:00",
+      "content": "Ministers want Modu AI to be ‘a friend . . . and a helper’ in everyday life amid battle to compete with US and China",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T07:05:22.051762+00:00",
+  "last_updated": "2026-12-15T08:04:05.326003+00:00",
   "metadata": {
-    "total_runs": 3771,
+    "total_runs": 3772,
     "sources": [
       "Financial Times"
     ],
