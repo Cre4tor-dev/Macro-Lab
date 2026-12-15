@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
-      "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 01:50:45 GMT",
-      "scrape_timestamp": "2026-12-08T03:03:01.613846+00:00",
-      "content": "Tim Teter rejects the idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump threatens to cut military aid to Ukraine",
       "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 02:06:05 GMT",
       "scrape_timestamp": "2026-12-08T03:03:01.814047+00:00",
       "content": "The Republican-led Congress must pass bills funding the government by the end of the week",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Walmart is reshaping its India business",
-      "link": "https://www.ft.com/content/49b61140-3351-4ace-b822-b15e1e1bf599?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 01:30:06 GMT",
-      "scrape_timestamp": "2026-12-08T03:03:02.737814+00:00",
-      "content": "Also, will SpiceJet fly again?",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4201,11 +4179,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sajjan Jindal’s big bet on cars",
+      "link": "https://www.ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 01:30:07 GMT",
+      "scrape_timestamp": "2026-12-15T02:03:48.933707+00:00",
+      "content": "Also, are retail investors quitting equities?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T01:07:24.933882+00:00",
+  "last_updated": "2026-12-15T02:04:06.409972+00:00",
   "metadata": {
-    "total_runs": 3765,
+    "total_runs": 3766,
     "sources": [
       "Financial Times"
     ],
