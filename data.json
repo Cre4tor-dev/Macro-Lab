@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
-      "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 19:25:06 GMT",
-      "scrape_timestamp": "2026-12-08T20:02:42.482089+00:00",
-      "content": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "MPs approve £3bn plan for first phase of Westminster restoration",
       "link": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 20:08:17 GMT",
@@ -4146,11 +4135,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
+      "link": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 18:39:10 GMT",
+      "scrape_timestamp": "2026-12-15T20:03:32.544300+00:00",
+      "content": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
+      "link": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 19:45:11 GMT",
+      "scrape_timestamp": "2026-12-15T20:03:33.145035+00:00",
+      "content": "Justice department argues that 250ft-high project is a ‘military and national security emergency’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Giorgia Meloni’s government dilutes unpopular ‘exit tax’",
+      "link": "https://www.ft.com/content/74e50af6-c43e-48f6-be0c-379688fde6ea?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 18:35:54 GMT",
+      "scrape_timestamp": "2026-12-15T20:03:34.376631+00:00",
+      "content": "Levy will only apply to people moving from Italy to jurisdictions on the EU’s tax blacklist such as Russia",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
+      "link": "https://www.ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 18:25:12 GMT",
+      "scrape_timestamp": "2026-12-15T20:03:34.576975+00:00",
+      "content": "Acquisition creates an area the size of Mallorca for a group of investors as debate grows over rural land use",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Africa could grow faster",
+      "link": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 18:17:39 GMT",
+      "scrape_timestamp": "2026-12-15T20:03:34.777190+00:00",
+      "content": "The continent has weathered shocks to expand at 4.6 per cent this year, but must do better",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "If the AI boom is going to unravel, now would be a good time",
+      "link": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 18:05:11 GMT",
+      "scrape_timestamp": "2026-12-15T20:03:34.977382+00:00",
+      "content": "Given the trillions of dollars yet to be spent, an early reckoning is the lesser evil",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T19:02:50.579894+00:00",
+  "last_updated": "2026-12-15T20:03:51.512327+00:00",
   "metadata": {
-    "total_runs": 3783,
+    "total_runs": 3784,
     "sources": [
       "Financial Times"
     ],
