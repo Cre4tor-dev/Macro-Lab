@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
-      "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 17:36:02 GMT",
-      "scrape_timestamp": "2026-12-08T18:03:14.083931+00:00",
-      "content": "Statement comes amid growing concerns over cyber security",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
-      "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 17:15:41 GMT",
-      "scrape_timestamp": "2026-12-08T18:03:14.684513+00:00",
-      "content": "Justice department links US-listed electronics group to chip export scandal that has engulfed Jensen Huang",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Churchill portrait thief seeks leniency from Canadian court",
-      "link": "https://www.ft.com/content/91a5f66e-bc0c-4995-a20d-938c441cd510?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 17:44:08 GMT",
-      "scrape_timestamp": "2026-12-08T18:03:17.011460+00:00",
-      "content": "‘The Roaring Lion’ was stolen from an Ottawa hotel in 2022",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "America’s demographic turning point",
       "link": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 18:23:52 GMT",
@@ -51,17 +18,6 @@
       "published_date": "Tue, 08 Dec 2026 18:12:40 GMT",
       "scrape_timestamp": "2026-12-08T19:02:29.521617+00:00",
       "content": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
-      "link": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 18:01:06 GMT",
-      "scrape_timestamp": "2026-12-08T19:02:29.721833+00:00",
-      "content": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4179,11 +4135,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia’s weak governance should act as a warning",
+      "link": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
+      "published_date": "Tue, 15 Dec 2026 16:00:03 GMT",
+      "scrape_timestamp": "2026-12-15T18:03:42.422083+00:00",
+      "content": "If tech founders were sensible, they would give up controlling shares and urge regulators to protect companies from themselves",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "link": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 17:11:47 GMT",
+      "scrape_timestamp": "2026-12-15T18:03:42.622299+00:00",
+      "content": "US maker of Marlboro cigarettes and Japanese partner prepare to sweeten offer before December 24 deadline",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
+      "link": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 17:00:25 GMT",
+      "scrape_timestamp": "2026-12-15T18:03:43.342275+00:00",
+      "content": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T17:02:09.841078+00:00",
+  "last_updated": "2026-12-15T18:04:02.154269+00:00",
   "metadata": {
-    "total_runs": 3781,
+    "total_runs": 3782,
     "sources": [
       "Financial Times"
     ],
