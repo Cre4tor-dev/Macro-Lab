@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "America’s demographic turning point",
-      "link": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 18:23:52 GMT",
-      "scrape_timestamp": "2026-12-08T19:02:29.321376+00:00",
-      "content": "Negative net immigration threatens US labour supply, productivity and tax revenues",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Scotland sets out plans to ‘significantly limit’ new data centres",
-      "link": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 18:12:40 GMT",
-      "scrape_timestamp": "2026-12-08T19:02:29.521617+00:00",
-      "content": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
       "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 19:25:06 GMT",
@@ -4170,9 +4148,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T18:04:02.154269+00:00",
+  "last_updated": "2026-12-15T19:02:50.579894+00:00",
   "metadata": {
-    "total_runs": 3782,
+    "total_runs": 3783,
     "sources": [
       "Financial Times"
     ],
