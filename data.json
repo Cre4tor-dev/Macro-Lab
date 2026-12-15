@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
-      "link": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 09:02:29 GMT",
-      "scrape_timestamp": "2026-12-08T10:03:00.828680+00:00",
-      "content": "Li Qiang’s trip will be the most significant by a Chinese politician since President Xi Jinping’s 2015 state visit",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bank of Korea chief defends rising rates in face of AI boom",
       "link": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 10:05:45 GMT",
@@ -4201,11 +4190,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK wage growth slows over autumn",
+      "link": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 07:39:36 GMT",
+      "scrape_timestamp": "2026-12-15T09:03:38.936819+00:00",
+      "content": "Labour market snapshot comes ahead of Bank of England interest rate decision this week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T08:04:05.326003+00:00",
+  "last_updated": "2026-12-15T09:03:56.331080+00:00",
   "metadata": {
-    "total_runs": 3772,
+    "total_runs": 3773,
     "sources": [
       "Financial Times"
     ],

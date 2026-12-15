@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-15 08:04 UTC</title>
+  <title>Macro Lab — 2026-12-15 09:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-15 08:04 UTC<br>Seuil alerte: 5.0 · 98 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-15 09:03 UTC<br>Seuil alerte: 5.0 · 99 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">382</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">98</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">99</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -906,6 +906,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-15">Tue, 15 Dec 2026 05:00:28</time>
     <span class="kw-hint">🔑 war</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="9.05" data-date="2026-12-15" data-themes="central_bank" data-text="uk wage growth slows over autumn labour market snapshot comes ahead of bank of england interest rate decision this week">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 9.05 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: interest rate, bank of england">9.1 <sup>ℹ</sup></span>
+    <span class="theme-tag">🏛️ Central Bank</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1" target="_blank" rel="noopener">UK wage growth slows over autumn</a></h3>
+  <p class="preview card-detail">Labour market snapshot comes ahead of Bank of England interest rate decision this week</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-15">Tue, 15 Dec 2026 07:39:36</time>
+    <span class="kw-hint">🔑 interest rate, bank of england</span>
   </div>
 </article>
 <article class="card card-alert" data-score="9.01" data-date="2026-12-11" data-themes="war_conflict" data-text="chinese lab restricts ai model after unexpected strength in cryptography minimax’s move follows warnings from anthropic and openai about weaknesses in widely used internet encryption">
@@ -4282,20 +4296,6 @@
     
   </div>
 </article>
-<article class="card" data-score="0.00" data-date="2026-12-08" data-themes="" data-text="chinese premier to visit uk as burnham seeks to rebuild ties li qiang’s trip will be the most significant by a chinese politician since president xi jinping’s 2015 state visit">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1" target="_blank" rel="noopener">Chinese premier to visit UK as Burnham seeks to rebuild ties</a></h3>
-  <p class="preview card-detail">Li Qiang’s trip will be the most significant by a Chinese politician since President Xi Jinping’s 2015 state visit</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-08">Tue, 08 Dec 2026 09:02:29</time>
-    
-  </div>
-</article>
 <article class="card" data-score="0.00" data-date="2026-12-08" data-themes="" data-text="eu countries set to scrap new carbon charges on flights plan to force flights departing the eu to pay for carbon emissions was opposed by airlines and many member states">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -5935,7 +5935,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15"],
     datasets: [{
-      data: [64, 75, 58, 25, 37, 60, 24],
+      data: [64, 75, 58, 25, 37, 60, 25],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -5949,7 +5949,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [61, 2, 4, 7, 4, 1, 1];
+const themeValues = [61, 2, 4, 8, 4, 1, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
