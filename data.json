@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US tech stocks set to rise after Nvidia sparks sell-off",
-      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 09:38:35 GMT",
-      "scrape_timestamp": "2026-12-08T10:02:58.929469+00:00",
-      "content": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Griffith’s overture to City aims to unite a coalition around economics",
-      "link": "https://www.ft.com/content/6d27e449-0c6c-4a82-afbe-b588e50619bf?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 09:30:06 GMT",
-      "scrape_timestamp": "2026-12-08T10:03:00.628508+00:00",
-      "content": "Shadow chancellor’s proposals move the Conservatives on to Labour’s ground, which could unsettle the government",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bank of Korea chief defends rising rates in face of AI boom",
       "link": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 10:05:45 GMT",
@@ -4201,11 +4179,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+      "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 09:30:12 GMT",
+      "scrape_timestamp": "2026-12-15T10:03:14.182811+00:00",
+      "content": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Reform’s very bad year",
+      "link": "https://www.ft.com/content/2719ff8e-631a-4804-90eb-3d317019585e?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 09:30:07 GMT",
+      "scrape_timestamp": "2026-12-15T10:03:14.382982+00:00",
+      "content": "Nigel Farage is seen as more sleazy and extreme now than in January, which is a gift to Kemi Badenoch",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Berlin police start evicting historic squat after battle with UK landlord",
+      "link": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 09:20:08 GMT",
+      "scrape_timestamp": "2026-12-15T10:03:14.583098+00:00",
+      "content": "Rigaer Straße 94 became a symbol of leftwing resistance to private real estate developers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mixed UK labour market does not require an imminent rate rise",
+      "link": "https://www.ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
+      "published_date": "Tue, 15 Dec 2026 09:15:52 GMT",
+      "scrape_timestamp": "2026-12-15T10:03:14.783271+00:00",
+      "content": "There was little in the data to suggest the Bank of England needs to act hastily",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T09:03:56.331080+00:00",
+  "last_updated": "2026-12-15T10:03:31.748726+00:00",
   "metadata": {
-    "total_runs": 3773,
+    "total_runs": 3774,
     "sources": [
       "Financial Times"
     ],
