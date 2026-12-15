@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "MPs approve £3bn plan for first phase of Westminster restoration",
-      "link": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 20:08:17 GMT",
-      "scrape_timestamp": "2026-12-08T21:02:56.433338+00:00",
-      "content": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Schwarzman gives National Theatre record £50mn",
-      "link": "https://www.ft.com/content/131f55e9-352d-42d2-a053-9c91ad986dfe?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 21:00:02 GMT",
-      "scrape_timestamp": "2026-12-08T23:02:44.256215+00:00",
-      "content": "Donation marks one of the largest reported gifts to a British performing arts organisation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump’s communications director to step down in new year",
       "link": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 22:47:19 GMT",
@@ -4201,11 +4179,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
+      "link": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 20:18:51 GMT",
+      "scrape_timestamp": "2026-12-15T21:03:21.948504+00:00",
+      "content": "SNP administration says it would oppose the proposal to finance the broadcaster through a levy on council tax bills",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
+      "link": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 19:47:49 GMT",
+      "scrape_timestamp": "2026-12-15T21:03:22.148718+00:00",
+      "content": "Barrister for former official says Abuja ultimately wants to charge him over an alleged coup attempt in 2025",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK proposal to reduce EV target risks clash with Scotland, Wales and N Ireland",
+      "link": "https://www.ft.com/content/e55a7887-0280-4ea6-bdd3-0df68a28480b?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 19:17:02 GMT",
+      "scrape_timestamp": "2026-12-15T21:03:22.549206+00:00",
+      "content": "British government is expected to cut the mandate for electric car sales from 80% to 53% by 2030",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T20:03:51.512327+00:00",
+  "last_updated": "2026-12-15T21:03:39.510740+00:00",
   "metadata": {
-    "total_runs": 3784,
+    "total_runs": 3785,
     "sources": [
       "Financial Times"
     ],
