@@ -4168,11 +4168,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump-Xi bonhomie conceals deep US-China tensions",
+      "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 16:04:23 GMT",
+      "scrape_timestamp": "2026-12-15T17:01:50.832635+00:00",
+      "content": "Historic four meetings in 12 months produce plenty of pomp but little substance",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T16:03:33.834076+00:00",
+  "last_updated": "2026-12-15T17:02:09.841078+00:00",
   "metadata": {
-    "total_runs": 3780,
+    "total_runs": 3781,
     "sources": [
       "Financial Times"
     ],
