@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump’s communications director to step down in new year",
-      "link": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 22:47:19 GMT",
-      "scrape_timestamp": "2026-12-08T23:02:44.456313+00:00",
-      "content": "Steven Cheung announces his departure weeks after the  Republicans’ heavy midterm election losses",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’",
       "link": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 00:48:47 GMT",
@@ -4201,11 +4190,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Border patrol agent charged with murder over Minneapolis shooting",
+      "link": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 22:34:46 GMT",
+      "scrape_timestamp": "2026-12-15T23:02:52.026374+00:00",
+      "content": "State charges follow the killing of Alex Pretti during the immigration enforcement ‘surge’ earlier this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T22:03:36.360148+00:00",
+  "last_updated": "2026-12-15T23:03:09.527159+00:00",
   "metadata": {
-    "total_runs": 3786,
+    "total_runs": 3787,
     "sources": [
       "Financial Times"
     ],
