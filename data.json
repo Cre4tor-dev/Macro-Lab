@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump threatens to cut military aid to Ukraine",
-      "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 02:06:05 GMT",
-      "scrape_timestamp": "2026-12-08T03:03:01.814047+00:00",
-      "content": "The Republican-led Congress must pass bills funding the government by the end of the week",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China’s exports jump by a third despite pushback from EU and US",
       "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 03:14:05 GMT",
@@ -4192,9 +4181,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T02:04:06.409972+00:00",
+  "last_updated": "2026-12-15T03:03:44.642378+00:00",
   "metadata": {
-    "total_runs": 3766,
+    "total_runs": 3767,
     "sources": [
       "Financial Times"
     ],
