@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Australia arrests citizen over alleged spying for China",
-      "link": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 05:06:49 GMT",
-      "scrape_timestamp": "2026-12-08T06:04:36.790493+00:00",
-      "content": "Federal police say accountant will be charged with providing information to Ministry of State Security",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US, Ukraine and Europe ‘aligned’ on Russia talks, claims Rutte",
-      "link": "https://www.ft.com/content/aec0055d-9123-4885-a4b0-45ffb0521e34?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 06:00:06 GMT",
-      "scrape_timestamp": "2026-12-08T07:02:36.819826+00:00",
-      "content": "Also in this newsletter: Europeans are wary of Trump, Putin — and von der Leyen",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
       "link": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 07:30:30 GMT",
@@ -4179,11 +4157,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The case of the time-travelling CVs",
+      "link": "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 05:00:28 GMT",
+      "scrape_timestamp": "2026-12-15T06:05:34.001494+00:00",
+      "content": "We are all trying to market ourselves to a world that keeps shifting beneath our feet",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Australian central bank sells almost half its gold reserves",
+      "link": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 05:39:48 GMT",
+      "scrape_timestamp": "2026-12-15T06:05:34.802286+00:00",
+      "content": "First divestment in nearly 30 years comes as weak currency prompts redistribution of forex reserves",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T05:03:52.797839+00:00",
+  "last_updated": "2026-12-15T06:05:53.117658+00:00",
   "metadata": {
-    "total_runs": 3769,
+    "total_runs": 3770,
     "sources": [
       "Financial Times"
     ],
