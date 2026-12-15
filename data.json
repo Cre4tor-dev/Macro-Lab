@@ -2,72 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Bank of Korea chief defends rising rates in face of AI boom",
-      "link": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 10:05:45 GMT",
-      "scrape_timestamp": "2026-12-08T11:02:41.823362+00:00",
-      "content": "Korea has increased borrowing costs three times since July as it seeks to spread chip windfall through economy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Audi clashes with workers over plan to cut 12,500 jobs",
-      "link": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 10:34:52 GMT",
-      "scrape_timestamp": "2026-12-08T11:02:42.468864+00:00",
-      "content": "Workers fight proposed factory closures in Germany but have backed a plan for the VW subsidiary to open a new US plant",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Alphaville LLC releases its 2027 Outlook",
-      "link": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
-      "published_date": "Tue, 08 Dec 2026 10:24:24 GMT",
-      "scrape_timestamp": "2026-12-08T11:02:42.669067+00:00",
-      "content": "Years for no fears",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Pay growth supports Bank of Japan’s quarterly tightening schedule",
-      "link": "https://www.ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
-      "published_date": "Tue, 08 Dec 2026 10:19:21 GMT",
-      "scrape_timestamp": "2026-12-08T11:02:42.869241+00:00",
-      "content": "Real wage growth has been positive every month of this year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "EU countries set to scrap new carbon charges on flights",
-      "link": "https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 10:07:06 GMT",
-      "scrape_timestamp": "2026-12-08T11:02:43.069402+00:00",
-      "content": "Plan to force flights departing the EU to pay for carbon emissions was opposed by airlines and many member states",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trafigura to hand $8bn to traders as profits hit record",
-      "link": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 10:59:59 GMT",
-      "scrape_timestamp": "2026-12-08T12:03:28.040177+00:00",
-      "content": "Earnings at Swiss trading company soar after Middle East conflict raises volatility in energy and metals markets",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Germany elects first far-right state premier since second world war",
       "link": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 11:34:45 GMT",
@@ -84,17 +18,6 @@
       "published_date": "Tue, 08 Dec 2026 11:23:59 GMT",
       "scrape_timestamp": "2026-12-08T12:03:30.355801+00:00",
       "content": "Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Letter bombs fuel fears over dissident Irish republicans",
-      "link": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 10:52:01 GMT",
-      "scrape_timestamp": "2026-12-08T12:03:30.755983+00:00",
-      "content": "New IRA suspected of being behind packages sent to British army base and Northern Irish police officer’s home",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4223,11 +4146,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "European Central Bank’s last rate rise under Lagarde",
+      "link": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
+      "published_date": "Tue, 15 Dec 2026 09:46:50 GMT",
+      "scrape_timestamp": "2026-12-15T11:03:08.316653+00:00",
+      "content": "The FT’s guide on what to look out for on December 17",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham promises chip investment as part of AI plan",
+      "link": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 09:44:45 GMT",
+      "scrape_timestamp": "2026-12-15T11:03:08.516841+00:00",
+      "content": "PM pledges to use technology across public services and the economy to increase productivity and improve medical care and education",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T10:03:31.748726+00:00",
+  "last_updated": "2026-12-15T11:03:25.238850+00:00",
   "metadata": {
-    "total_runs": 3774,
+    "total_runs": 3775,
     "sources": [
       "Financial Times"
     ],
