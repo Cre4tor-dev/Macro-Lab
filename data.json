@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents",
-      "link": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 15:54:34 GMT",
-      "scrape_timestamp": "2026-12-08T17:02:45.771403+00:00",
-      "content": "Plan is latest in socialist mayor’s drive to ‘tax the rich’ to address the cost of living crisis",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Macron launches plan for Europe’s biggest nuclear revival",
-      "link": "https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 15:44:30 GMT",
-      "scrape_timestamp": "2026-12-08T17:02:49.206344+00:00",
-      "content": "France to build eight extra reactors in coming decades in addition to six already under way",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
       "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 17:36:02 GMT",
@@ -4192,9 +4170,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T15:03:28.471796+00:00",
+  "last_updated": "2026-12-15T16:03:33.834076+00:00",
   "metadata": {
-    "total_runs": 3779,
+    "total_runs": 3780,
     "sources": [
       "Financial Times"
     ],
