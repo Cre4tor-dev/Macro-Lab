@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Germany elects first far-right state premier since second world war",
-      "link": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 11:34:45 GMT",
-      "scrape_timestamp": "2026-12-08T12:03:29.040629+00:00",
-      "content": "Alternative for Germany leader Ulrich Siegmund voted to run eastern German state of Saxony-Anhalt",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Airline fuel bills to hit record $440bn in 2027",
-      "link": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 11:23:59 GMT",
-      "scrape_timestamp": "2026-12-08T12:03:30.355801+00:00",
-      "content": "Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Rubio and Vance’s futile battle to succeed Trump",
       "link": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 12:42:10 GMT",
@@ -35,33 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
-      "link": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 12:00:04 GMT",
-      "scrape_timestamp": "2026-12-08T13:02:52.528235+00:00",
-      "content": "Brad Smith warns that the technology poses ‘serious risk’ to food, water and electricity systems if left unchecked",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How is AI reshaping the economy?",
       "link": "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 12:30:02 GMT",
       "scrape_timestamp": "2026-12-08T13:02:53.970673+00:00",
       "content": "The effects of the technology are now visible, but do not yet amount to a productivity miracle",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
-      "link": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 12:00:04 GMT",
-      "scrape_timestamp": "2026-12-08T13:02:54.571251+00:00",
-      "content": "Traders criticised the city-state’s financial ecosystem for remaining on the sidelines at a time of huge stress across energy and metals markets",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4168,11 +4124,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Winning streak for US banks fades as threats to lenders’ profits mount",
+      "link": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-15T12:03:54.730952+00:00",
+      "content": "KBW Bank Index slides 22% since August peak as fears rise over higher interest rates and cyber risks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T11:03:25.238850+00:00",
+  "last_updated": "2026-12-15T12:04:13.039624+00:00",
   "metadata": {
-    "total_runs": 3775,
+    "total_runs": 3776,
     "sources": [
       "Financial Times"
     ],
