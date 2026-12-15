@@ -35,17 +35,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "US state department hack shuts down payment system",
-      "link": "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 00:53:40 GMT",
-      "scrape_timestamp": "2026-12-08T03:03:02.938031+00:00",
-      "content": "A series of American government networks have been breached in recent weeks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China’s exports jump by a third despite pushback from EU and US",
       "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 03:14:05 GMT",
@@ -4201,11 +4190,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK government must start ‘afresh’ on social care, says Louise Casey",
+      "link": "https://www.ft.com/content/d579b8ed-77db-4843-a1ef-f46a816d35c5?syn-25a6b1a6=1",
+      "published_date": "Tue, 15 Dec 2026 00:01:07 GMT",
+      "scrape_timestamp": "2026-12-15T01:07:06.565818+00:00",
+      "content": "Interim report prepares the case for potentially costly recommendations on reform due next year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-15T00:08:29.643553+00:00",
+  "last_updated": "2026-12-15T01:07:24.933882+00:00",
   "metadata": {
-    "total_runs": 3764,
+    "total_runs": 3765,
     "sources": [
       "Financial Times"
     ],
