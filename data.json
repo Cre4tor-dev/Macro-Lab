@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
-      "link": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1",
-      "published_date": "Tue, 08 Dec 2026 00:01:05 GMT",
-      "scrape_timestamp": "2026-12-08T00:45:01.839550+00:00",
-      "content": "Nuffield Council argues that scientific and medical benefits could follow if 14-day rule is relaxed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
       "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
       "published_date": "Tue, 08 Dec 2026 01:50:45 GMT",
@@ -4179,11 +4168,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+      "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 23:13:48 GMT",
+      "scrape_timestamp": "2026-12-15T00:08:08.817808+00:00",
+      "content": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Buffett’s final payout: $180mn in parting gifts for friends and family",
+      "link": "https://www.ft.com/content/89fc72f9-fd48-4224-a400-2d68bbae7ee2?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 23:36:42 GMT",
+      "scrape_timestamp": "2026-12-15T00:08:10.018852+00:00",
+      "content": "Former Berkshire Hathaway chief’s will offers a window into his inner circle as the bulk of $160bn fortune goes to charity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Head of Met Police’s anti-corruption unit arrested",
+      "link": "https://www.ft.com/content/7d8d21be-53cf-4816-83b7-0b0cfe25342a?syn-25a6b1a6=1",
+      "published_date": "Mon, 14 Dec 2026 23:31:08 GMT",
+      "scrape_timestamp": "2026-12-15T00:08:11.425692+00:00",
+      "content": "Officer who runs force’s Directorate of Professional Standards is one of two individuals arrested from the unit",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-14T23:03:13.009532+00:00",
+  "last_updated": "2026-12-15T00:08:29.643553+00:00",
   "metadata": {
-    "total_runs": 3763,
+    "total_runs": 3764,
     "sources": [
       "Financial Times"
     ],
