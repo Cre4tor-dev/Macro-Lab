@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Israel’s Eisenkot locked in last-ditch coalition talks",
-      "link": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 11:34:17 GMT",
-      "scrape_timestamp": "2026-12-09T12:04:17.696506+00:00",
-      "content": "Prime ministerial hopeful seeks to strike deal with ultra-Orthodox party before Thursday’s vote to form new government",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Iran holds public holiday to conserve fuel",
-      "link": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e",
-      "published_date": "Wed, 09 Dec 2026 11:22:27 GMT",
-      "scrape_timestamp": "2026-12-09T12:04:18.528309+00:00",
-      "content": "US war and blockade have exacerbated shortages of gas and medicine during the country’s cold winter",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Melrose in talks over £8.8bn private equity takeover",
-      "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 11:20:45 GMT",
-      "scrape_timestamp": "2026-12-09T12:04:18.728482+00:00",
-      "content": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How the Democrats could still mess up 2028",
       "link": "https://www.ft.com/content/2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 12:41:11 GMT",
@@ -4146,11 +4113,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Crunch time for Europe’s carbon market",
+      "link": "https://www.ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 12:00:10 GMT",
+      "scrape_timestamp": "2026-12-16T12:03:25.673283+00:00",
+      "content": "EU is struggling to agree on the details of its green industry agenda",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The world should tell China to strengthen its currency",
+      "link": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
+      "published_date": "Wed, 16 Dec 2026 11:44:07 GMT",
+      "scrape_timestamp": "2026-12-16T12:03:25.873481+00:00",
+      "content": "The G20 summit was a missed opportunity to address the rising distortions caused by the country’s economic model",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "France challenges Italy over EU plans for green vehicle industry",
+      "link": "https://www.ft.com/content/2c10b243-8a6e-48ac-978a-173e7d61d0ee?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 11:40:57 GMT",
+      "scrape_timestamp": "2026-12-16T12:03:26.073775+00:00",
+      "content": "Spat breaks out after Giorgia Meloni and allies scuppered deal on carbon market reforms",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wardrobe.NYC — now in Paris",
+      "link": "https://www.ft.com/content/ae388933-c1f2-4c10-97ff-824d19e65112",
+      "published_date": "Wed, 16 Dec 2026 11:25:28 GMT",
+      "scrape_timestamp": "2026-12-16T12:03:26.273981+00:00",
+      "content": "A first look inside Christine Centenera and Josh Goot’s new retail space",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ten-year plan will propose spending cuts, says Burnham",
+      "link": "https://www.ft.com/content/8f7c6853-e74d-4477-9e65-6ca472567bea?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 11:03:43 GMT",
+      "scrape_timestamp": "2026-12-16T12:03:26.474230+00:00",
+      "content": "Prime minister promises blueprint due out on Thursday will not be ‘fluffy’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
+      "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 11:02:44 GMT",
+      "scrape_timestamp": "2026-12-16T12:03:26.674524+00:00",
+      "content": "Commerce secretary to face lawmakers over how he allowed advanced AI chips to reach Chinese buyers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T11:02:56.637000+00:00",
+  "last_updated": "2026-12-16T12:03:43.229458+00:00",
   "metadata": {
-    "total_runs": 3799,
+    "total_runs": 3800,
     "sources": [
       "Financial Times"
     ],
