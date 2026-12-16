@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "EU tools up for prolonged trade conflict with China",
-      "link": "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 13:30:10 GMT",
-      "scrape_timestamp": "2026-12-09T14:03:19.897447+00:00",
-      "content": "European trade commissioner Maroš Šefčovič says 27-country bloc is ‘preparing and equipping ourselves’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Top New Zealand court finds its climate plans are ‘unlawful’",
-      "link": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 13:58:55 GMT",
-      "scrape_timestamp": "2026-12-09T14:03:21.464493+00:00",
-      "content": "Judgment cites cases in UK and Ireland as courts around the world are drawn into policy fights",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK tech entrepreneur Lawrence Jones loses appeal over rape convictions",
       "link": "https://www.ft.com/content/c218a7e0-2489-48ff-a047-84c5a8b85f06?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 14:42:38 GMT",
@@ -4179,11 +4157,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why strongmen are so weak abroad",
+      "link": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 13:24:24 GMT",
+      "scrape_timestamp": "2026-12-16T14:02:55.515983+00:00",
+      "content": "Domestic power has not translated into the external kind for Donald Trump and others",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T13:02:56.684866+00:00",
+  "last_updated": "2026-12-16T14:03:15.429687+00:00",
   "metadata": {
-    "total_runs": 3801,
+    "total_runs": 3802,
     "sources": [
       "Financial Times"
     ],
