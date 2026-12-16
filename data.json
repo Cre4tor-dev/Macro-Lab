@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "How the Democrats could still mess up 2028",
-      "link": "https://www.ft.com/content/2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 12:41:11 GMT",
-      "scrape_timestamp": "2026-12-09T13:03:06.819838+00:00",
-      "content": "It will be a difficult election to lose, but the party adores a challenge",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
-      "link": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 12:37:37 GMT",
-      "scrape_timestamp": "2026-12-09T13:03:07.620534+00:00",
-      "content": "Move comes with shake-up of executive pay structure using all-or-nothing milestones",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Water companies to face sliding scale of public control, minister says",
-      "link": "https://www.ft.com/content/3d7ac83d-c44b-4c65-9a9f-3575a456b95f?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 12:23:42 GMT",
-      "scrape_timestamp": "2026-12-09T13:03:09.578685+00:00",
-      "content": "Angela Eagle declines to rule out nationalising Thames Water but tells FT she sees ‘mixed system’ as way forward",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "EU tools up for prolonged trade conflict with China",
       "link": "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 13:30:10 GMT",
@@ -4179,11 +4146,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Corporate America to boost prices sharply again in 2027",
+      "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 12:30:09 GMT",
+      "scrape_timestamp": "2026-12-16T13:02:37.441112+00:00",
+      "content": "US finance chiefs expect strong inflation pressures to persist despite Federal Reserve rate rises",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
+      "link": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 12:55:09 GMT",
+      "scrape_timestamp": "2026-12-16T13:02:38.367556+00:00",
+      "content": "Erdoğan raises concerns with Merz and Macron over fears that EU plans will inflict severe damage on his country’s industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The mystic meaning of the JPMorgan Pyramid",
+      "link": "https://www.ft.com/content/d658d5f6-7f75-413c-9df8-98aeb9f67186?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 12:26:28 GMT",
+      "scrape_timestamp": "2026-12-16T13:02:38.768085+00:00",
+      "content": "Foster + Partners’ plans for a vast Canary Wharf skyscraper draw on an architectural form laden with esoteric and occult symbolism — and a centuries-old sense of mystery",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T12:03:43.229458+00:00",
+  "last_updated": "2026-12-16T13:02:56.684866+00:00",
   "metadata": {
-    "total_runs": 3800,
+    "total_runs": 3801,
     "sources": [
       "Financial Times"
     ],
