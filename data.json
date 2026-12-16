@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US existing home sales hit 16-year low in sign of housing market stress",
-      "link": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 15:43:09 GMT",
-      "scrape_timestamp": "2026-12-09T17:03:02.348927+00:00",
-      "content": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 against backdrop of high borrowing costs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
       "link": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 17:39:41 GMT",
@@ -4203,9 +4192,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T15:02:33.090092+00:00",
+  "last_updated": "2026-12-16T16:02:37.245272+00:00",
   "metadata": {
-    "total_runs": 3803,
+    "total_runs": 3804,
     "sources": [
       "Financial Times"
     ],
