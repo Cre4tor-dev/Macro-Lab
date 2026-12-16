@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-      "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 22:29:12 GMT",
-      "scrape_timestamp": "2026-12-09T23:03:18.861486+00:00",
-      "content": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of CEO Jensen Huang’s affairs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
-      "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 22:35:00 GMT",
-      "scrape_timestamp": "2026-12-09T23:03:19.862417+00:00",
-      "content": "US secretary of state casts doubt on quick end to Russia’s war in Ukraine days after FBI director visits Moscow",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US government shutdown looms as Senate holds out for sweeping funding deal",
       "link": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 23:31:02 GMT",
@@ -4223,11 +4201,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
+      "link": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 20:25:34 GMT",
+      "scrape_timestamp": "2026-12-16T23:02:12.372606+00:00",
+      "content": "Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UN Security Council deadlocked over choice of next secretary-general",
+      "link": "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 22:27:17 GMT",
+      "scrape_timestamp": "2026-12-16T23:02:13.173539+00:00",
+      "content": "World body scrambles to prepare for caretaker leader amid divisions over who should succeed António Guterres",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Argentina cancels 2027 primary elections in boost to Milei",
+      "link": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 21:55:51 GMT",
+      "scrape_timestamp": "2026-12-16T23:02:13.573958+00:00",
+      "content": "Congress suspends contest as free-market leader seeks to avoid market turmoil ahead of October’s presidential vote",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham to put welfare reform at heart of his 10-year plan for Britain",
+      "link": "https://www.ft.com/content/37cfb266-5e55-4d70-aed8-5aa3b8fd40fa?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 22:30:05 GMT",
+      "scrape_timestamp": "2026-12-16T23:02:14.006591+00:00",
+      "content": "PM’s document is also expected to include policies on greater public control over privatised utilities, re-industrialisation and social housing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Alleged conman positioned himself as broker between US and Iran",
+      "link": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 21:21:37 GMT",
+      "scrape_timestamp": "2026-12-16T23:02:14.607209+00:00",
+      "content": "Also in today’s newsletter: Nvidia nears $17bn chip sale to Anthropic and US rebuffs Ukraine in fractious G20 summit",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T22:02:55.402422+00:00",
+  "last_updated": "2026-12-16T23:02:32.122124+00:00",
   "metadata": {
-    "total_runs": 3810,
+    "total_runs": 3811,
     "sources": [
       "Financial Times"
     ],
