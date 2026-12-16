@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Samsung seals record $14.5bn data centre cooling deal",
-      "link": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 01:49:33 GMT",
-      "scrape_timestamp": "2026-12-09T02:03:35.945673+00:00",
-      "content": "Modexus purchase is set to be the largest takeover by a South Korean company",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Houthis attack Kingdom Tower in Saudi Arabian capital",
-      "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 02:00:27 GMT",
-      "scrape_timestamp": "2026-12-09T03:03:37.463705+00:00",
-      "content": "Strike is latest to target skyscrapers in the heart of Riyadh",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Surging dollar hits lucrative carry trades",
       "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 04:00:02 GMT",
@@ -4179,11 +4157,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+      "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 01:34:12 GMT",
+      "scrape_timestamp": "2026-12-16T02:03:18.816473+00:00",
+      "content": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Every UK household to pay £150 levy to fund the BBC",
+      "link": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 00:18:37 GMT",
+      "scrape_timestamp": "2026-12-16T02:03:20.036301+00:00",
+      "content": "Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Asia’s capex supercycle lives on",
+      "link": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 00:01:03 GMT",
+      "scrape_timestamp": "2026-12-16T02:03:20.236546+00:00",
+      "content": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T01:02:54.323922+00:00",
+  "last_updated": "2026-12-16T02:03:36.382155+00:00",
   "metadata": {
-    "total_runs": 3789,
+    "total_runs": 3790,
     "sources": [
       "Financial Times"
     ],
