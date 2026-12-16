@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Does the Federal Reserve need a bigger balance sheet?",
-      "link": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 06:30:03 GMT",
-      "scrape_timestamp": "2026-12-09T08:04:00.183327+00:00",
-      "content": "Plus, how not to shrink it",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US tech stocks under pressure ahead of Fed decision",
       "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 08:29:30 GMT",
@@ -4146,11 +4135,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A little Christmas cheer for stocks",
+      "link": "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 06:30:04 GMT",
+      "scrape_timestamp": "2026-12-16T07:02:49.383565+00:00",
+      "content": "Plus, betting on sports in prediction markets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI-assisted cyber attack could block cash withdrawals, Burnham warns",
+      "link": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 06:03:27 GMT",
+      "scrape_timestamp": "2026-12-16T07:02:49.583767+00:00",
+      "content": "UK prime minister says government is doing ‘everything we can do to prevent that happening’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham ‘can’t say for certain’ that he still wants to rejoin EU",
+      "link": "https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 06:01:03 GMT",
+      "scrape_timestamp": "2026-12-16T07:02:49.783989+00:00",
+      "content": "Prime minister points to impending French election and other points of unpredictability in ‘changing’ Europe",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T06:04:07.578259+00:00",
+  "last_updated": "2026-12-16T07:03:06.283375+00:00",
   "metadata": {
-    "total_runs": 3794,
+    "total_runs": 3795,
     "sources": [
       "Financial Times"
     ],
