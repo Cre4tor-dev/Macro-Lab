@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Surging dollar hits lucrative carry trades",
-      "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 04:00:02 GMT",
-      "scrape_timestamp": "2026-12-09T05:03:12.879134+00:00",
-      "content": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
       "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 05:00:13 GMT",
@@ -4190,11 +4179,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
+      "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 03:31:32 GMT",
+      "scrape_timestamp": "2026-12-16T04:02:28.945443+00:00",
+      "content": "Washington’s allies left fuming as president attacks Volodymyr Zelenskyy and American officials embrace Russia’s foreign minister",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T03:02:56.103037+00:00",
+  "last_updated": "2026-12-16T04:02:48.036907+00:00",
   "metadata": {
-    "total_runs": 3791,
+    "total_runs": 3792,
     "sources": [
       "Financial Times"
     ],
