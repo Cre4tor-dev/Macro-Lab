@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
-      "link": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
-      "published_date": "Wed, 09 Dec 2026 19:22:39 GMT",
-      "scrape_timestamp": "2026-12-09T20:03:13.696621+00:00",
-      "content": "Further tightening ahead as Fed releases hawkish projections for next year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
-      "link": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 19:04:10 GMT",
-      "scrape_timestamp": "2026-12-09T20:03:13.896833+00:00",
-      "content": "Justices heard the first of three major cases on the president’s aggressive immigration policies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US urges traders and shipowners to send more oil through Strait of Hormuz",
       "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 20:46:57 GMT",
@@ -4245,11 +4223,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+      "link": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 19:06:40 GMT",
+      "scrape_timestamp": "2026-12-16T20:01:33.905710+00:00",
+      "content": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T19:02:13.204967+00:00",
+  "last_updated": "2026-12-16T20:01:53.377853+00:00",
   "metadata": {
-    "total_runs": 3807,
+    "total_runs": 3808,
     "sources": [
       "Financial Times"
     ],
