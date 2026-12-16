@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-16 14:03 UTC</title>
+  <title>Macro Lab — 2026-12-16 15:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-16 14:03 UTC<br>Seuil alerte: 5.0 · 94 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-16 15:02 UTC<br>Seuil alerte: 5.0 · 95 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">379</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">382</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">94</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">95</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -190,7 +190,21 @@
 
   <div class="view active" id="view-top">
     <div class="section-title">Top 20 articles — cette heure</div>
-    <div id="cards-top"><article class="card card-alert" data-score="22.99" data-date="2026-12-14" data-themes="war_conflict,geopolitical_shock" data-text="putin ‘highly likely’ to intensify ukraine attacks, says uk military chief top commander sounds alarm over rising russian threat, including escalation of hybrid warfare against nato countries">
+    <div id="cards-top"><article class="card card-alert" data-score="23.28" data-date="2026-12-16" data-themes="war_conflict,geopolitical_shock" data-text="tackling the global energy affordability challenge war in the middle east and the ongoing russian invasion of ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-covid rebound">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 23.28 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, invasion, ukraine, russia, middle east">23.3 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span><span class="theme-tag">🌐 Geo Shock</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342" target="_blank" rel="noopener">Tackling the global energy affordability challenge</a></h3>
+  <p class="preview card-detail">War in the Middle East and the ongoing Russian invasion of Ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-Covid rebound</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-16">Wed, 16 Dec 2026 13:16:44</time>
+    <span class="kw-hint">🔑 war, invasion, ukraine, russia, middle east</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="22.99" data-date="2026-12-14" data-themes="war_conflict,geopolitical_shock" data-text="putin ‘highly likely’ to intensify ukraine attacks, says uk military chief top commander sounds alarm over rising russian threat, including escalation of hybrid warfare against nato countries">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 22.99 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, military, nato, ukraine, russia">23.0 <sup>ℹ</sup></span>
@@ -218,7 +232,7 @@
     <span class="kw-hint">🔑 war, middle east, oil</span>
   </div>
 </article>
-<article class="card card-alert" data-score="17.68" data-date="2026-12-11" data-themes="market_crash,recession" data-text="stop worrying about stock market wealth effects a market crash could cause a recession, but consumption won’t be the crucial channel">
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="17.68" data-date="2026-12-11" data-themes="market_crash,recession" data-text="stop worrying about stock market wealth effects a market crash could cause a recession, but consumption won’t be the crucial channel">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 17.68 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: stock market, market crash, recession">17.7 <sup>ℹ</sup></span>
@@ -231,7 +245,7 @@
     <time datetime="2026-12-11">Fri, 11 Dec 2026 06:30:10</time>
     <span class="kw-hint">🔑 stock market, market crash, recession</span>
   </div>
-</article>
+</article></div></div>
 <div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="17.13" data-date="2026-12-10" data-themes="war_conflict" data-text="ukraine’s postwar defence to cost up to $900bn estimate covering 10 years after a truce with russia would halve if kyiv joined nato, according to scenarios agreed with western partners">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -455,26 +469,26 @@
     <time datetime="2026-12-13">Sun, 13 Dec 2026 05:00:09</time>
     <span class="kw-hint">🔑 sanctions, russia</span>
   </div>
-</article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="9.85" data-date="2026-12-16" data-themes="war_conflict" data-text="nvidia stock halves from october’s record high chip designer loses about $2.9tn of market value amid rising concern about ai hardware trade and us-china competition">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 9.85 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, china">9.8 <sup>ℹ</sup></span>
-    <span class="theme-tag">⚔️ War/Conflict</span>
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1" target="_blank" rel="noopener">Nvidia stock halves from October’s record high</a></h3>
-  <p class="preview card-detail">Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-16">Wed, 16 Dec 2026 04:54:18</time>
-    <span class="kw-hint">🔑 war, china</span>
-  </div>
 </article></div></div></div>
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (379 articles)</div>
-    <div id="cards-all"><article class="card card-alert" data-score="22.99" data-date="2026-12-14" data-themes="war_conflict,geopolitical_shock" data-text="putin ‘highly likely’ to intensify ukraine attacks, says uk military chief top commander sounds alarm over rising russian threat, including escalation of hybrid warfare against nato countries">
+    <div class="section-title">Historique complet — 7 derniers jours (382 articles)</div>
+    <div id="cards-all"><article class="card card-alert" data-score="23.28" data-date="2026-12-16" data-themes="war_conflict,geopolitical_shock" data-text="tackling the global energy affordability challenge war in the middle east and the ongoing russian invasion of ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-covid rebound">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 23.28 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, invasion, ukraine, russia, middle east">23.3 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span><span class="theme-tag">🌐 Geo Shock</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342" target="_blank" rel="noopener">Tackling the global energy affordability challenge</a></h3>
+  <p class="preview card-detail">War in the Middle East and the ongoing Russian invasion of Ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-Covid rebound</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-16">Wed, 16 Dec 2026 13:16:44</time>
+    <span class="kw-hint">🔑 war, invasion, ukraine, russia, middle east</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="22.99" data-date="2026-12-14" data-themes="war_conflict,geopolitical_shock" data-text="putin ‘highly likely’ to intensify ukraine attacks, says uk military chief top commander sounds alarm over rising russian threat, including escalation of hybrid warfare against nato countries">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 22.99 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, military, nato, ukraine, russia">23.0 <sup>ℹ</sup></span>
@@ -2602,6 +2616,20 @@
     <span class="kw-hint">🔑 china</span>
   </div>
 </article>
+<article class="card" data-score="2.04" data-date="2026-12-16" data-themes="" data-text="alleged conman inserted himself into us-iran talks discredited fbi informant gaurav srivastava has used us treasury contacts to present himself as a channel between washington and tehran">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 2.04 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: treasury">2.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1" target="_blank" rel="noopener">Alleged conman inserted himself into US-Iran talks</a></h3>
+  <p class="preview card-detail">Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-16">Wed, 16 Dec 2026 14:58:55</time>
+    <span class="kw-hint">🔑 treasury</span>
+  </div>
+</article>
 <article class="card" data-score="2.02" data-date="2026-12-12" data-themes="" data-text="modi hosts rally in toronto as india and canada seek trade deal prime minister’s visit to country is first since relations were scarred by murder of a sikh separatist in british columbia">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -2851,6 +2879,20 @@
   <p class="preview card-detail">Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-11">Fri, 11 Dec 2026 20:23:49</time>
+    
+  </div>
+</article>
+<article class="card" data-score="1.47" data-date="2026-12-16" data-themes="" data-text="bbc told to move hq out of london as part of new funding deal universal £150 licence fee unveiled as part of big shake-up for uk’s national broadcaster">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 1.47 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: —">1.5 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/bf291329-7b4b-4006-a3e6-db7f63e80e5e?syn-25a6b1a6=1" target="_blank" rel="noopener">BBC told to move HQ out of London as part of new funding deal</a></h3>
+  <p class="preview card-detail">Universal £150 licence fee unveiled as part of big shake-up for UK’s national broadcaster</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-16">Wed, 16 Dec 2026 14:29:13</time>
     
   </div>
 </article>
@@ -4237,20 +4279,6 @@
   <p class="preview card-detail">Despite remaining home to managers such as Baillie Gifford and Aberdeen, Edinburgh has struggled with industry consolidation</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-15">Tue, 15 Dec 2026 05:00:09</time>
-    
-  </div>
-</article>
-<article class="card" data-score="0.00" data-date="2026-12-09" data-themes="" data-text="uk tech entrepreneur lawrence jones loses appeal over rape convictions founder of tech company ukfast was found guilty three years ago of the rape of two women">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/c218a7e0-2489-48ff-a047-84c5a8b85f06?syn-25a6b1a6=1" target="_blank" rel="noopener">UK tech entrepreneur Lawrence Jones loses appeal over rape convictions</a></h3>
-  <p class="preview card-detail">Founder of tech company UKFast was found guilty three years ago of the rape of two women</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-09">Wed, 09 Dec 2026 14:42:38</time>
     
   </div>
 </article>
@@ -5779,6 +5807,20 @@
     <time datetime="2026-12-16">Wed, 16 Dec 2026 12:26:28</time>
     
   </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-16" data-themes="" data-text="ai build-out ‘more than twice as expensive as the telecoms bubble’ intense!">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7" target="_blank" rel="noopener">AI build-out ‘more than twice as expensive as the telecoms bubble’</a></h3>
+  <p class="preview card-detail">Intense!</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-16">Wed, 16 Dec 2026 14:38:50</time>
+    
+  </div>
 </article></div>
   </div>
 </main>
@@ -5893,7 +5935,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"],
     datasets: [{
-      data: [75, 58, 25, 37, 60, 63, 40],
+      data: [75, 58, 25, 37, 60, 63, 44],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -5907,7 +5949,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [56, 10, 3, 1, 1, 1, 3];
+const themeValues = [57, 10, 4, 1, 1, 1, 3];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',

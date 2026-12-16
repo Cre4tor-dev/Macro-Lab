@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK tech entrepreneur Lawrence Jones loses appeal over rape convictions",
-      "link": "https://www.ft.com/content/c218a7e0-2489-48ff-a047-84c5a8b85f06?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 14:42:38 GMT",
-      "scrape_timestamp": "2026-12-09T16:03:28.814581+00:00",
-      "content": "Founder of tech company UKFast was found guilty three years ago of the rape of two women",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US existing home sales hit 16-year low in sign of housing market stress",
       "link": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 15:43:09 GMT",
@@ -4168,11 +4157,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Alleged conman inserted himself into US-Iran talks",
+      "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 14:58:55 GMT",
+      "scrape_timestamp": "2026-12-16T15:02:13.997774+00:00",
+      "content": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI build-out ‘more than twice as expensive as the telecoms bubble’",
+      "link": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+      "published_date": "Wed, 16 Dec 2026 14:38:50 GMT",
+      "scrape_timestamp": "2026-12-16T15:02:14.398190+00:00",
+      "content": "Intense!",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "BBC told to move HQ out of London as part of new funding deal",
+      "link": "https://www.ft.com/content/bf291329-7b4b-4006-a3e6-db7f63e80e5e?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 14:29:13 GMT",
+      "scrape_timestamp": "2026-12-16T15:02:14.598379+00:00",
+      "content": "Universal £150 licence fee unveiled as part of big shake-up for UK’s national broadcaster",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tackling the global energy affordability challenge",
+      "link": "https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342",
+      "published_date": "Wed, 16 Dec 2026 13:16:44 GMT",
+      "scrape_timestamp": "2026-12-16T15:02:14.998837+00:00",
+      "content": "War in the Middle East and the ongoing Russian invasion of Ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-Covid rebound",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T14:03:15.429687+00:00",
+  "last_updated": "2026-12-16T15:02:33.090092+00:00",
   "metadata": {
-    "total_runs": 3802,
+    "total_runs": 3803,
     "sources": [
       "Financial Times"
     ],
