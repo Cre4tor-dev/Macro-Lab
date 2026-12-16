@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
-      "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 10:53:45 GMT",
-      "scrape_timestamp": "2026-12-09T11:03:15.249135+00:00",
-      "content": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "L&G to make more than 300 compulsory job cuts",
-      "link": "https://www.ft.com/content/18671d81-22ce-400a-8dad-7aa43706535f?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 10:32:22 GMT",
-      "scrape_timestamp": "2026-12-09T11:03:15.449469+00:00",
-      "content": "FTSE 100 insurer steps up efforts to simplify its business and rein in costs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
-      "link": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 10:14:24 GMT",
-      "scrape_timestamp": "2026-12-09T11:03:15.649699+00:00",
-      "content": "Exemptions will make city’s levy for fund managers one of lowest globally",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Israel’s Eisenkot locked in last-ditch coalition talks",
       "link": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 11:34:17 GMT",
@@ -62,17 +29,6 @@
       "published_date": "Wed, 09 Dec 2026 11:20:45 GMT",
       "scrape_timestamp": "2026-12-09T12:04:18.728482+00:00",
       "content": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nscale ditches $1.65bn acquisition to shore up finances",
-      "link": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 10:15:14 GMT",
-      "scrape_timestamp": "2026-12-09T12:04:19.529184+00:00",
-      "content": "Nvidia-backed group has sought to tap demand for data centres underpinning AI boom",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4179,11 +4135,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Re-examining Nvidia’s history-smashing Jexit dip",
+      "link": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e",
+      "published_date": "Wed, 16 Dec 2026 06:55:38 GMT",
+      "scrape_timestamp": "2026-12-16T11:02:38.252185+00:00",
+      "content": "Exit, pursued by a bear",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T10:03:10.926138+00:00",
+  "last_updated": "2026-12-16T11:02:56.637000+00:00",
   "metadata": {
-    "total_runs": 3798,
+    "total_runs": 3799,
     "sources": [
       "Financial Times"
     ],
