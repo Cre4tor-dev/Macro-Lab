@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Adding ‘corridor care’ to list of NHS priorities is a bad idea",
-      "link": "https://www.ft.com/content/fa9211e8-1bbe-46ae-a5b2-2a535ffc583e?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 09:30:03 GMT",
-      "scrape_timestamp": "2026-12-09T10:03:16.605737+00:00",
-      "content": "Creating a new metric alongside existing A&amp;E and elective surgery targets asks hospitals to reconcile competing things",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Melrose receives £8.8bn bid from private equity firms",
-      "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a",
-      "published_date": "Wed, 09 Dec 2026 09:24:52 GMT",
-      "scrape_timestamp": "2026-12-09T10:03:16.805925+00:00",
-      "content": "Shares in aerospace company surge more than 20% after approach from Advent and Bain",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
       "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 10:53:45 GMT",
@@ -4168,11 +4146,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Indonesia raises interest rates for fifth time this year",
+      "link": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 09:51:35 GMT",
+      "scrape_timestamp": "2026-12-16T10:02:51.652399+00:00",
+      "content": "Central bank has been among the most aggressive in raising rates as rupiah remains Asia’s worst-performing currency",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The challenge for the political centre",
+      "link": "https://www.ft.com/content/cda8b251-f888-48fc-b445-189fae851d06?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 09:30:04 GMT",
+      "scrape_timestamp": "2026-12-16T10:02:51.852577+00:00",
+      "content": "Voters tend to have a realistic sense of where the middle ground is, but recognise that the UK electoral system often squeezes it out of contention",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Turmoil at Japan’s Nidec deepens after PwC refuses to sign off accounts again",
+      "link": "https://www.ft.com/content/29b1a4a5-e0ce-4978-ac46-d9e2cce3b45c?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 08:59:21 GMT",
+      "scrape_timestamp": "2026-12-16T10:02:52.453122+00:00",
+      "content": "Audit firm declines to give opinion for fourth time since accounting scandal erupted",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T09:02:57.587349+00:00",
+  "last_updated": "2026-12-16T10:03:10.926138+00:00",
   "metadata": {
-    "total_runs": 3797,
+    "total_runs": 3798,
     "sources": [
       "Financial Times"
     ],
