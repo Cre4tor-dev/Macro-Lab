@@ -13,44 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
-      "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 21:48:49 GMT",
-      "scrape_timestamp": "2026-12-09T23:03:19.261863+00:00",
-      "content": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
       "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
       "published_date": "Wed, 09 Dec 2026 22:35:00 GMT",
       "scrape_timestamp": "2026-12-09T23:03:19.862417+00:00",
       "content": "US secretary of state casts doubt on quick end to Russia’s war in Ukraine days after FBI director visits Moscow",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Berkshire-backed Mitsui gears up for new age of food and energy scarcity",
-      "link": "https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 22:00:01 GMT",
-      "scrape_timestamp": "2026-12-09T23:03:21.860854+00:00",
-      "content": "Japanese conglomerate plans to sharpen focus on responding to rise in global supply chain chokepoints",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
-      "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 21:33:55 GMT",
-      "scrape_timestamp": "2026-12-09T23:03:22.261217+00:00",
-      "content": "Also in today’s newsletter: Nvidia files delayed quarterly financials and Hong Kong passes ‘game-changing’ tax cuts",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4245,11 +4212,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mexico City approves sweeping rent controls",
+      "link": "https://www.ft.com/content/425ed0b7-0971-46b2-9a1d-6124b0888eb4?syn-25a6b1a6=1",
+      "published_date": "Wed, 16 Dec 2026 20:24:15 GMT",
+      "scrape_timestamp": "2026-12-16T22:02:37.182191+00:00",
+      "content": "Tightened measures draw criticism from businesses and the rightwing opposition",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T21:02:35.434259+00:00",
+  "last_updated": "2026-12-16T22:02:55.402422+00:00",
   "metadata": {
-    "total_runs": 3809,
+    "total_runs": 3810,
     "sources": [
       "Financial Times"
     ],
