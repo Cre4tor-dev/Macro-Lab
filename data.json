@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
-      "link": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 02:28:17 GMT",
-      "scrape_timestamp": "2026-12-10T03:03:25.282585+00:00",
-      "content": "The deflationary era is over and costs are rising everywhere",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US stocks set to fall as forecasts show more rate rises to come",
-      "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 02:14:12 GMT",
-      "scrape_timestamp": "2026-12-10T03:03:25.683081+00:00",
-      "content": "Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How the plan to topple Iran’s regime fell apart",
       "link": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 05:00:12 GMT",
@@ -4181,9 +4159,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T02:03:37.088218+00:00",
+  "last_updated": "2026-12-17T03:02:57.165169+00:00",
   "metadata": {
-    "total_runs": 3814,
+    "total_runs": 3815,
     "sources": [
       "Financial Times"
     ],
