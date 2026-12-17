@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "How London became the world’s cocktail capital",
-      "link": "https://www.ft.com/content/90b36218-393f-431f-a00f-2bfe312c9271",
-      "published_date": "Thu, 10 Dec 2026 07:25:00 GMT",
-      "scrape_timestamp": "2026-12-10T08:03:52.611024+00:00",
-      "content": "The secret ingredients? A remarkable mix of homegrown and international talent, with a generous splash of playful experimentalism",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India’s Modi kicks off global trade diplomacy tour",
-      "link": "https://www.ft.com/content/6200b9e7-2577-4867-9018-696b197abaab?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 07:16:33 GMT",
-      "scrape_timestamp": "2026-12-10T08:03:52.811228+00:00",
-      "content": "Prime minister looks to sign off deals with Canada and EU and push to finalise long-awaited US pact",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Honda appoints 49-year-old software head as chief executive",
-      "link": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 07:58:38 GMT",
-      "scrape_timestamp": "2026-12-10T09:03:34.882645+00:00",
-      "content": "Appointment of Mahito Shikama raises expectations of revival in merger talks with rival Nissan",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "South Korea impeaches top judge as judiciary fight deepens",
       "link": "https://www.ft.com/content/33020216-f10f-4b04-a079-b7099cd2f5be",
       "published_date": "Thu, 10 Dec 2026 09:50:34 GMT",
@@ -4212,11 +4179,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Imperial Brands rejects £28.8bn bid from rivals",
+      "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0",
+      "published_date": "Thu, 17 Dec 2026 07:22:09 GMT",
+      "scrape_timestamp": "2026-12-17T08:02:45.685642+00:00",
+      "content": "London-listed cigarette maker says approach from Altria and Japan Tobacco undervalues the company",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T07:02:42.024403+00:00",
+  "last_updated": "2026-12-17T08:03:03.823237+00:00",
   "metadata": {
-    "total_runs": 3819,
+    "total_runs": 3820,
     "sources": [
       "Financial Times"
     ],
