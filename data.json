@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham orders Nandy to revisit funding options for BBC as backlash grows",
-      "link": "https://www.ft.com/content/d73f3409-d1f0-4a12-83b3-91aa9b489863?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 16:40:54 GMT",
-      "scrape_timestamp": "2026-12-10T17:03:24.033475+00:00",
-      "content": "Prime minister still aims to release white paper on national broadcaster’s future before Christmas",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "New York Times puts its faith in the power of ‘the bundle’",
-      "link": "https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 16:29:35 GMT",
-      "scrape_timestamp": "2026-12-10T17:03:24.433796+00:00",
-      "content": "Newspaper’s move to make itself just one part of a portfolio of entertainment brands has paid off financially",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "More apprenticeships in England go to those already in work, data shows",
-      "link": "https://www.ft.com/content/9553b84b-2b70-4a31-ab1d-fc8f8d9c248c?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 16:12:02 GMT",
-      "scrape_timestamp": "2026-12-10T17:03:24.633969+00:00",
-      "content": "Proportion of placements started by under-19s in England fell from 21.2% to 18.7% for full year 2025/26",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "KPMG headcount falls for first time since 2010",
-      "link": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 16:39:03 GMT",
-      "scrape_timestamp": "2026-12-10T18:02:25.345280+00:00",
-      "content": "Big Four firm reports slight reduction in 276,000-person workforce",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Britain is making housebuilding unviable",
       "link": "https://www.ft.com/content/9f44f524-8f40-43dc-b05d-025566555309?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 17:36:55 GMT",
@@ -4091,11 +4047,88 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 15:51:34 GMT",
+      "scrape_timestamp": "2026-12-17T17:02:11.118862+00:00",
+      "content": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "House votes to override Trump’s veto of Epstein bill",
+      "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 16:02:54 GMT",
+      "scrape_timestamp": "2026-12-17T17:02:12.119797+00:00",
+      "content": "Republican-controlled chamber repudiates the US president over release of files about the late sex offender",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
+      "link": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 15:36:40 GMT",
+      "scrape_timestamp": "2026-12-17T17:02:12.319960+00:00",
+      "content": "Proposal to overhaul upper chamber has sparked major constitutional row",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham’s plea for time and tax rises",
+      "link": "https://www.ft.com/content/32254b5b-fd87-4578-a5ed-f9bc2f54007a?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 16:45:28 GMT",
+      "scrape_timestamp": "2026-12-17T17:02:13.865777+00:00",
+      "content": "His 10-year plan uses the language of Brexit populists to make an argument for a larger state",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts",
+      "link": "https://www.ft.com/content/a60a1c7e-c2a6-42b6-a387-1f593c899748?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 16:36:15 GMT",
+      "scrape_timestamp": "2026-12-17T17:02:14.065971+00:00",
+      "content": "Capping the cost of long-distance journeys could diminish financial incentive for commuters to travel off-peak",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US passes bill to ban Chinese cars",
+      "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 16:34:39 GMT",
+      "scrape_timestamp": "2026-12-17T17:02:14.266167+00:00",
+      "content": "Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "New Israeli government presses ahead with air strikes and settlements",
+      "link": "https://www.ft.com/content/d24b3dab-4e81-4000-acb9-06745fdebfae?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 15:22:51 GMT",
+      "scrape_timestamp": "2026-12-17T17:02:15.066951+00:00",
+      "content": "Country has repeatedly bombed Gaza and neighbouring countries despite change in rhetoric under Gadi Eisenkot",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T16:02:49.409931+00:00",
+  "last_updated": "2026-12-17T17:02:30.940674+00:00",
   "metadata": {
-    "total_runs": 3828,
+    "total_runs": 3829,
     "sources": [
       "Financial Times"
     ],
