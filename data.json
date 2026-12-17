@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Why Trump’s targeted tariffs are needed",
-      "link": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
-      "published_date": "Thu, 10 Dec 2026 18:49:07 GMT",
-      "scrape_timestamp": "2026-12-10T19:03:01.513889+00:00",
-      "content": "China is not the only country running an industrial policy playbook that exacerbates distortions in the system",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
-      "link": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 18:45:17 GMT",
-      "scrape_timestamp": "2026-12-10T19:03:01.914246+00:00",
-      "content": "CEO Jensen Huang to tell Congress the mooted change to its business model would have avoided the smuggling issues that have plagued the chip giant",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nscale board considers selling off flagship West Virginia site",
       "link": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 19:29:53 GMT",
@@ -4113,11 +4091,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+      "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 18:19:59 GMT",
+      "scrape_timestamp": "2026-12-17T19:02:01.420450+00:00",
+      "content": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Peers lash out at Burnham’s plans to abolish House of Lords",
+      "link": "https://www.ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 18:31:47 GMT",
+      "scrape_timestamp": "2026-12-17T19:02:03.481272+00:00",
+      "content": "King Charles publicly signals concerns about proposal for new ‘senate of the nations and regions’ in PM’s 10-year plan",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham’s ambitions for UK state face test of fiscal reality",
+      "link": "https://www.ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 18:23:02 GMT",
+      "scrape_timestamp": "2026-12-17T19:02:03.681478+00:00",
+      "content": "Blueprint promises ‘public control’ in a range of areas but economists point to squeezed public finances",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T18:03:09.231954+00:00",
+  "last_updated": "2026-12-17T19:02:20.375114+00:00",
   "metadata": {
-    "total_runs": 3830,
+    "total_runs": 3831,
     "sources": [
       "Financial Times"
     ],
