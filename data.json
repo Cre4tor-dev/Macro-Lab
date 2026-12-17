@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham’s 10-year plan is a manifesto in search of an election",
-      "link": "https://www.ft.com/content/6427f904-ced8-42a2-89c0-ef2f2eb5fb17?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 12:46:04 GMT",
-      "scrape_timestamp": "2026-12-10T13:03:33.184995+00:00",
-      "content": "The prime minister’s ‘politics of trying’ is also turning out to be the politics of ‘later’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US inflation held steady at 3.7% in November",
       "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 13:53:46 GMT",
@@ -51,17 +40,6 @@
       "published_date": "Thu, 10 Dec 2026 13:21:33 GMT",
       "scrape_timestamp": "2026-12-10T14:03:34.686267+00:00",
       "content": "Decision marks third interruption to Turkish central bank’s rate-cutting cycle",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Gatwick to build second runway in £7bn expansion drive",
-      "link": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 13:00:09 GMT",
-      "scrape_timestamp": "2026-12-10T14:03:34.886473+00:00",
-      "content": "Airport aims to double its capacity and attract more long-haul flights from London rival Heathrow",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4091,11 +4069,110 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of England holds rates steady at 4%",
+      "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 12:40:36 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:18.953115+00:00",
+      "content": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
+      "link": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 13:00:00 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:20.398698+00:00",
+      "content": "Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
+      "link": "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 12:57:30 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:20.598932+00:00",
+      "content": "EPPO searches anti-immigrant party’s offices on day of key coalition talks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wall Street builds an assembly line for injury lawsuits",
+      "link": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 12:37:30 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:20.799161+00:00",
+      "content": "Legal firms have no public-market listings to provide new capital, but AI start-up Atticor has found an intriguing workaround",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of England holds rates at 4%",
+      "link": "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21",
+      "published_date": "Thu, 17 Dec 2026 12:25:25 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:20.999382+00:00",
+      "content": "A narrow majority of rate-setters thought there was not sufficient evidence for a back-to-back increase",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What is in Andy Burnham’s 10-year plan?",
+      "link": "https://www.ft.com/content/40303be3-8633-4a75-a386-139af4f9093d?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 12:12:19 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:21.199578+00:00",
+      "content": "Prime minister sets out his long-term agenda, including promises to abolish House of Lords and boost council housebuilding",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ikea to open up to 300 smaller stores across Europe",
+      "link": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 12:07:53 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:21.399761+00:00",
+      "content": "Furniture retailer’s expansion plans are its latest move to diversify away from large out-of-town warehouses",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese non-exceptionalism",
+      "link": "https://www.ft.com/content/ee0138ed-5246-4cab-9e71-d727df3e227b?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:21.599949+00:00",
+      "content": "Beijing’s turn from capitalism to statism has not brought greater economic benefits to China’s citizens, says Yasheng Huang",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘It was an apocalypse’: how a Serbian arms factory exploded",
+      "link": "https://www.ft.com/content/34e6a049-fb49-4da2-8106-f8fcebd855e6?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-17T13:02:21.800134+00:00",
+      "content": "Deadly blast followed decades of warnings over dangerous conditions at one of Europe’s largest explosives plants",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T12:03:10.030286+00:00",
+  "last_updated": "2026-12-17T13:02:37.688536+00:00",
   "metadata": {
-    "total_runs": 3824,
+    "total_runs": 3825,
     "sources": [
       "Financial Times"
     ],
