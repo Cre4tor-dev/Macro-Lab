@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "South Korea impeaches top judge as judiciary fight deepens",
-      "link": "https://www.ft.com/content/33020216-f10f-4b04-a079-b7099cd2f5be",
-      "published_date": "Thu, 10 Dec 2026 09:50:34 GMT",
-      "scrape_timestamp": "2026-12-10T10:03:22.590215+00:00",
-      "content": "President Lee Jae Myung’s overhaul has drawn warnings from the UN over judicial independence",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "A declining BBC puts distinctly British drama and comedy under threat",
-      "link": "https://www.ft.com/content/341f6106-5d9f-4e90-9f4a-7a647c46019a?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 09:30:01 GMT",
-      "scrape_timestamp": "2026-12-10T10:03:22.790401+00:00",
-      "content": "Domestically focused output cannot survive without a public broadcaster contributing on the scale of the BBC",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nestlé hit by cyber attack",
       "link": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 10:14:26 GMT",
@@ -4192,9 +4170,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T09:02:54.725576+00:00",
+  "last_updated": "2026-12-17T10:02:36.222024+00:00",
   "metadata": {
-    "total_runs": 3821,
+    "total_runs": 3822,
     "sources": [
       "Financial Times"
     ],
