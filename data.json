@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US government shutdown looms as Senate holds out for sweeping funding deal",
-      "link": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 23:31:02 GMT",
-      "scrape_timestamp": "2026-12-10T00:08:13.339021+00:00",
-      "content": "The House of Representatives has passed a narrow bill to keep the government funded until March",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "PKF accounting firms in US and UK in advanced talks to merge",
-      "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
-      "published_date": "Wed, 09 Dec 2026 23:41:30 GMT",
-      "scrape_timestamp": "2026-12-10T00:08:14.365983+00:00",
-      "content": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nscale halts construction of $45bn Anthropic data centre",
       "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 01:44:48 GMT",
@@ -62,50 +40,6 @@
       "published_date": "Thu, 10 Dec 2026 00:54:20 GMT",
       "scrape_timestamp": "2026-12-10T02:04:16.868525+00:00",
       "content": "Abelardo de la Espriella deploys 300 troops to southern city of Pasto in response",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Brompton slides to biggest-ever loss as bike industry hits the skids",
-      "link": "https://www.ft.com/content/467ef001-2d9e-4a0e-9b33-0b32ea8db3e8",
-      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
-      "scrape_timestamp": "2026-12-10T02:04:17.068765+00:00",
-      "content": "Fold-up bike maker also forced to restate past accounts after finding accounting errors",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Is India’s bet on data centres too much?",
-      "link": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
-      "scrape_timestamp": "2026-12-10T02:04:17.268978+00:00",
-      "content": "While the sector dominates capex investment, it will do little to solve India’s jobs problem",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Gap years hit 20-year high as English students feel the pinch",
-      "link": "https://www.ft.com/content/262926c2-e428-4096-8bf4-b94c7a55b56f?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
-      "scrape_timestamp": "2026-12-10T02:04:17.469181+00:00",
-      "content": "Figures reflect the growing financial squeeze from rising living and tuition costs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Fall in UK house prices is most widespread since 2023",
-      "link": "https://www.ft.com/content/300e35bc-0bfa-4aab-8737-960aaed589d4?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 00:01:01 GMT",
-      "scrape_timestamp": "2026-12-10T02:04:17.669359+00:00",
-      "content": "Latest surveyors’ data shows high mortgage rates are hitting demand",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4258,9 +4192,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-16T23:02:32.122124+00:00",
+  "last_updated": "2026-12-17T00:06:14.107020+00:00",
   "metadata": {
-    "total_runs": 3811,
+    "total_runs": 3812,
     "sources": [
       "Financial Times"
     ],
