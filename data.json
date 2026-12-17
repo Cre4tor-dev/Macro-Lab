@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Wall Street banks given $60bn capital boost by final Basel rules",
-      "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 15:24:23 GMT",
-      "scrape_timestamp": "2026-12-10T16:03:21.427576+00:00",
-      "content": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The Burnham era: so far, so good?",
-      "link": "https://www.ft.com/content/00e5d50a-22bd-4e6b-a77f-e809644a38a8?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 15:14:17 GMT",
-      "scrape_timestamp": "2026-12-10T16:03:21.627757+00:00",
-      "content": "Plus, the risks for the PM in 2027",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham orders Nandy to revisit funding options for BBC as backlash grows",
       "link": "https://www.ft.com/content/d73f3409-d1f0-4a12-83b3-91aa9b489863?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 16:40:54 GMT",
@@ -51,28 +29,6 @@
       "published_date": "Thu, 10 Dec 2026 16:12:02 GMT",
       "scrape_timestamp": "2026-12-10T17:03:24.633969+00:00",
       "content": "Proportion of placements started by under-19s in England fell from 21.2% to 18.7% for full year 2025/26",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Canada plans to launch new overseas spy agency",
-      "link": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 15:54:51 GMT",
-      "scrape_timestamp": "2026-12-10T17:03:24.834139+00:00",
-      "content": "Prime Minister Mark Carney says lack of intelligence officers abroad puts country ‘at a disadvantage’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "November inflation data underpins Fed’s hawkish shift",
-      "link": "https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14",
-      "published_date": "Thu, 10 Dec 2026 15:45:34 GMT",
-      "scrape_timestamp": "2026-12-10T17:03:25.034316+00:00",
-      "content": "US central bank will remain alert amid some signs of broadening price pressures offsetting lower energy prices",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4137,9 +4093,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T15:02:40.460944+00:00",
+  "last_updated": "2026-12-17T16:02:49.409931+00:00",
   "metadata": {
-    "total_runs": 3827,
+    "total_runs": 3828,
     "sources": [
       "Financial Times"
     ],
