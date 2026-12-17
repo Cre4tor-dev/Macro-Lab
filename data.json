@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Vietnam plans Trump Tower as it pushes for trade deal",
-      "link": "https://www.ft.com/content/30c3f324-199e-4ef3-883d-ccf24e972baa?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 05:23:57 GMT",
-      "scrape_timestamp": "2026-12-10T06:05:54.074438+00:00",
-      "content": "With leader To Lam expected to travel to Miami in the coming days, Hanoi hopes it can avoid steep tariffs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How London became the world’s cocktail capital",
       "link": "https://www.ft.com/content/90b36218-393f-431f-a00f-2bfe312c9271",
       "published_date": "Thu, 10 Dec 2026 07:25:00 GMT",
@@ -40,17 +29,6 @@
       "published_date": "Thu, 10 Dec 2026 06:30:01 GMT",
       "scrape_timestamp": "2026-12-10T08:03:53.011449+00:00",
       "content": "Plus, earnings are worryingly high",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US bid for Austrian engine maker exposes Europe’s sovereignty dilemma",
-      "link": "https://www.ft.com/content/a01ca919-c2c0-4209-87e8-e6e6a8c524f2?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 06:00:02 GMT",
-      "scrape_timestamp": "2026-12-10T08:03:53.211646+00:00",
-      "content": "Also in this newsletter: A Nato field trip to visit France’s nuclear deterrent",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4036,11 +4014,165 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+      "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:54.834050+00:00",
+      "content": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sergey Brin’s remaking of Google",
+      "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:55.034243+00:00",
+      "content": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The ghosts of corrections past",
+      "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:55.234437+00:00",
+      "content": "If things get worse for stocks, the Fed won’t be able to save us",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Think the unthinkable and nationalise AI",
+      "link": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:55.434737+00:00",
+      "content": "Market forces can’t resolve the financial, ethical and existential risks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gulf states seek their own paths out of Iran crosshairs",
+      "link": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:55.634960+00:00",
+      "content": "US allies in the region fear any action by Washington could result in attacks on their territory",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Drahi gives up control of Optimum in $25bn debt restructuring",
+      "link": "https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:19:35 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:56.435772+00:00",
+      "content": "French billionaire faces heavy losses as former Altice USA files for bankruptcy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump steps up pressure campaign on Cuba",
+      "link": "https://www.ft.com/content/33eb6ca4-d230-4c15-bc47-e25d391b43e2?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:56.635985+00:00",
+      "content": "The US president has suggested there could be military action in Cuba, but there are no signs of a military build-up",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The biggest London takeover in a decade?",
+      "link": "https://www.ft.com/content/b0c4b9a6-fd5a-45d7-9542-1eed9b113e85?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:26 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:57.541239+00:00",
+      "content": "Altria and Japan Tobacco have submitted a third bid for Imperial Brands as part of a takeover dance",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Setback for new data centres and power plants as UK grid connections delayed",
+      "link": "https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:26 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:57.741439+00:00",
+      "content": "Britain’s electricity system has been overwhelmed by growing demand from new infrastructure projects",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Merz’s reforms stall in Germany after far-right regional victory",
+      "link": "https://www.ft.com/content/be832267-3437-45e5-989a-a3804206a05c?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:57.941750+00:00",
+      "content": "Rising coalition tensions plague landmark pension and job market reforms",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can Nvidia remain the central bank of AI?",
+      "link": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:58.742727+00:00",
+      "content": "Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe’s electricity problem",
+      "link": "https://www.ft.com/content/708be6a3-58b1-4b3c-b916-686a50d47f50?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:59.343268+00:00",
+      "content": "The cost of energy is hurting the industrial competitiveness of the region",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
+      "link": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:59.543445+00:00",
+      "content": "Investors led by the private capital giant say they were forced to sell their shares in Keter at a knockdown price",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
+      "link": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-17T06:03:59.943809+00:00",
+      "content": "Past deals involving the private equity group offer clues for easyJet’s executives on what to expect",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T05:02:54.196219+00:00",
+  "last_updated": "2026-12-17T06:04:15.373837+00:00",
   "metadata": {
-    "total_runs": 3817,
+    "total_runs": 3818,
     "sources": [
       "Financial Times"
     ],
