@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nscale halts construction of $45bn Anthropic data centre",
-      "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 01:44:48 GMT",
-      "scrape_timestamp": "2026-12-10T02:04:13.773446+00:00",
-      "content": "Pause comes as UK start-up races to secure financing for flagship project",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India’s gender wars will soon have economic consequences",
-      "link": "https://www.ft.com/content/768dab7a-85b6-4e42-b659-bc36bd4523e9?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 01:30:01 GMT",
-      "scrape_timestamp": "2026-12-10T02:04:16.267924+00:00",
-      "content": "As marriage falters, the country’s demographic dividend is at risk",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
       "link": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 02:28:17 GMT",
@@ -4203,9 +4181,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T01:02:50.877939+00:00",
+  "last_updated": "2026-12-17T02:03:37.088218+00:00",
   "metadata": {
-    "total_runs": 3813,
+    "total_runs": 3814,
     "sources": [
       "Financial Times"
     ],
