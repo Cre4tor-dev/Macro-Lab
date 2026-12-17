@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US inflation held steady at 3.7% in November",
-      "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 13:53:46 GMT",
-      "scrape_timestamp": "2026-12-10T14:03:31.846570+00:00",
-      "content": "Figure boosted by hospitality sector underlines persistent price pressures in world’s biggest economy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Maserati pins revival on tech tie-up with Huawei",
-      "link": "https://www.ft.com/content/d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 13:44:40 GMT",
-      "scrape_timestamp": "2026-12-10T14:03:34.285856+00:00",
-      "content": "Deal deepens owner Stellantis’s links with China as it looks for ways to save luxury marque",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "EU postpones budget summit after Spain opposes deal",
-      "link": "https://www.ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 13:23:57 GMT",
-      "scrape_timestamp": "2026-12-10T14:03:34.486076+00:00",
-      "content": "January delay after Pedro Sánchez says caretaker government cannot make long-term financial commitments",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Turkey holds interest rates after foreign reserves drop",
-      "link": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 13:21:33 GMT",
-      "scrape_timestamp": "2026-12-10T14:03:34.686267+00:00",
-      "content": "Decision marks third interruption to Turkish central bank’s rate-cutting cycle",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The US is not prepared for war in the open data era",
       "link": "https://www.ft.com/content/07412a5b-cbe5-45ab-b399-f88ae6dd5d76",
       "published_date": "Thu, 10 Dec 2026 14:56:25 GMT",
@@ -84,17 +40,6 @@
       "published_date": "Thu, 10 Dec 2026 14:21:10 GMT",
       "scrape_timestamp": "2026-12-10T15:03:21.916697+00:00",
       "content": "Chancellor faces harsh decisions over how to allocate spending between departments ahead of the next election",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Fed ignores Trump’s demands for deep rate cuts",
-      "link": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 14:00:09 GMT",
-      "scrape_timestamp": "2026-12-10T15:03:22.116868+00:00",
-      "content": "Also in today’s newsletter, US budget watchdog chief warns of reckoning over ballooning debt",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4168,11 +4113,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lutnick to be grilled by US lawmakers about Nvidia chip scandal",
+      "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 13:42:07 GMT",
+      "scrape_timestamp": "2026-12-17T14:02:19.761065+00:00",
+      "content": "Trump administration official to be questioned by Senate banking committee over how sophisticated AI chips fell into hands of Chinese companies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham vows to replace House of Lords",
+      "link": "https://www.ft.com/content/467c1566-d883-44da-8f99-6ee99033cba4",
+      "published_date": "Thu, 17 Dec 2026 07:06:41 GMT",
+      "scrape_timestamp": "2026-12-17T14:02:20.962210+00:00",
+      "content": "UK prime minister announces measure as part of 10-year plan for the country",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "ECB raises interest rates a quarter point to 2.75%",
+      "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 13:49:57 GMT",
+      "scrape_timestamp": "2026-12-17T14:02:21.362615+00:00",
+      "content": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The ECB raises rates again and forecasts higher inflation next year",
+      "link": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
+      "published_date": "Thu, 17 Dec 2026 13:32:30 GMT",
+      "scrape_timestamp": "2026-12-17T14:02:22.905866+00:00",
+      "content": "The expected move puts the central bank into slightly restrictive territory",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T13:02:37.688536+00:00",
+  "last_updated": "2026-12-17T14:02:42.268417+00:00",
   "metadata": {
-    "total_runs": 3825,
+    "total_runs": 3826,
     "sources": [
       "Financial Times"
     ],
