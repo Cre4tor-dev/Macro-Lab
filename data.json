@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Britain is making housebuilding unviable",
-      "link": "https://www.ft.com/content/9f44f524-8f40-43dc-b05d-025566555309?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 17:36:55 GMT",
-      "scrape_timestamp": "2026-12-10T18:02:26.752145+00:00",
-      "content": "A cumulative burden of taxes and regulation is buffeting the construction industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The Kremlin is running out of options",
-      "link": "https://www.ft.com/content/43521079-4caa-437e-847c-035d1f059f5e",
-      "published_date": "Thu, 10 Dec 2026 17:26:12 GMT",
-      "scrape_timestamp": "2026-12-10T18:02:26.952318+00:00",
-      "content": "Putin may have secured US pressure on Ukraine thanks to his relationship with Donald Trump, but not a durable economic reprieve",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Jensen Huang to face intelligence committee grilling",
-      "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 17:19:08 GMT",
-      "scrape_timestamp": "2026-12-10T18:02:27.152505+00:00",
-      "content": "Lawmakers will demand answers from Nvidia boss after 15 hours of questioning last week",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Why Trump’s targeted tariffs are needed",
       "link": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
       "published_date": "Thu, 10 Dec 2026 18:49:07 GMT",
@@ -4124,11 +4091,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why Trump’s Board of Peace will fail in Gaza",
+      "link": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
+      "published_date": "Thu, 17 Dec 2026 17:54:50 GMT",
+      "scrape_timestamp": "2026-12-17T18:02:50.996972+00:00",
+      "content": "Until Israel is held accountable, reconstruction efforts in the strip cannot succeed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Don’t expect the Lords to go quietly",
+      "link": "https://www.ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
+      "published_date": "Thu, 17 Dec 2026 17:44:43 GMT",
+      "scrape_timestamp": "2026-12-17T18:02:51.197120+00:00",
+      "content": "Burnham’s plan for a new UK ‘senate of the nations and regions’ will prove easier said than done",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T17:02:30.940674+00:00",
+  "last_updated": "2026-12-17T18:03:09.231954+00:00",
   "metadata": {
-    "total_runs": 3829,
+    "total_runs": 3830,
     "sources": [
       "Financial Times"
     ],
