@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Eisenkot’s next test: ‘repair’ Israel",
-      "link": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 22:06:10 GMT",
-      "scrape_timestamp": "2026-12-10T23:02:54.271939+00:00",
-      "content": "The new prime minister and his unwieldy coalition must now try to unite a divided country and mend ties with the world",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US regulators to scale back systemic risk designations for non-banks",
       "link": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 23:29:57 GMT",
@@ -4080,11 +4069,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Nasdaq soars as AI optimism returns",
+      "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 21:43:48 GMT",
+      "scrape_timestamp": "2026-12-17T23:02:10.593223+00:00",
+      "content": "Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T22:02:30.293750+00:00",
+  "last_updated": "2026-12-17T23:02:27.776758+00:00",
   "metadata": {
-    "total_runs": 3834,
+    "total_runs": 3835,
     "sources": [
       "Financial Times"
     ],
