@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Hawks, flying in unison",
-      "link": "https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1",
-      "published_date": "Thu, 10 Dec 2026 06:30:01 GMT",
-      "scrape_timestamp": "2026-12-10T08:03:53.011449+00:00",
-      "content": "Plus, earnings are worryingly high",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Honda appoints 49-year-old software head as chief executive",
       "link": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1",
       "published_date": "Thu, 10 Dec 2026 07:58:38 GMT",
@@ -4168,11 +4157,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Donald Trump vetoes bill to release more Epstein files",
+      "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 06:41:55 GMT",
+      "scrape_timestamp": "2026-12-17T07:02:22.894558+00:00",
+      "content": "US president says legislation would not ‘result in additional public transparency’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe’s monetary plumbing",
+      "link": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 06:30:06 GMT",
+      "scrape_timestamp": "2026-12-17T07:02:25.306142+00:00",
+      "content": "Plus, the tightening US job market",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Reliance and Repsol join forces to drill Venezuelan oil",
+      "link": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 06:26:43 GMT",
+      "scrape_timestamp": "2026-12-17T07:02:25.506242+00:00",
+      "content": "India’s state-owned group ONGC will be part of the venture to develop crude reserves",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Accession progress for Ukraine as Zelenskyy meets EU leaders in Brussels",
+      "link": "https://www.ft.com/content/3bcedc95-8710-4d4c-9ae0-a1534aee889b?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 06:00:06 GMT",
+      "scrape_timestamp": "2026-12-17T07:02:25.706339+00:00",
+      "content": "Also in this newsletter: political uncertainty in Belgium",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Miss the short sellers yet?",
+      "link": "https://www.ft.com/content/5c786d9a-fc8a-4a87-a435-9c8f8878bf3f",
+      "published_date": "Thu, 17 Dec 2026 06:00:06 GMT",
+      "scrape_timestamp": "2026-12-17T07:02:25.906448+00:00",
+      "content": "This could have been the year of the bear",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-17T06:04:15.373837+00:00",
+  "last_updated": "2026-12-17T07:02:42.024403+00:00",
   "metadata": {
-    "total_runs": 3818,
+    "total_runs": 3819,
     "sources": [
       "Financial Times"
     ],
