@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Asian markets tumble on fears of further US rate rises",
-      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 03:19:09 GMT",
-      "scrape_timestamp": "2026-12-11T04:03:32.646693+00:00",
-      "content": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Air show marks ‘graduation party’ for China’s weapons technology",
       "link": "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 04:48:08 GMT",
@@ -4069,11 +4058,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of Japan raises rates to 31-year high",
+      "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 03:00:05 GMT",
+      "scrape_timestamp": "2026-12-18T04:02:36.863326+00:00",
+      "content": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T03:03:04.700584+00:00",
+  "last_updated": "2026-12-18T04:02:54.627835+00:00",
   "metadata": {
-    "total_runs": 3839,
+    "total_runs": 3840,
     "sources": [
       "Financial Times"
     ],
