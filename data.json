@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Stop worrying about stock market wealth effects",
-      "link": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 06:30:10 GMT",
-      "scrape_timestamp": "2026-12-11T07:04:30.919392+00:00",
-      "content": "A market crash could cause a recession, but consumption won’t be the crucial channel",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Chinese lab restricts AI model after unexpected strength in cryptography",
       "link": "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 08:14:43 GMT",
       "scrape_timestamp": "2026-12-11T09:03:18.278663+00:00",
       "content": "MiniMax’s move follows warnings from Anthropic and OpenAI about weaknesses in widely used internet encryption",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK economy unexpectedly failed to grow in October",
-      "link": "https://www.ft.com/content/fb3dc863-614f-4df7-866b-42cd95cc736e?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 07:01:41 GMT",
-      "scrape_timestamp": "2026-12-11T09:03:18.678843+00:00",
-      "content": "Figure follows several months of resilient activity",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4058,11 +4036,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The twin trials dragging down a political dynasty",
+      "link": "https://www.ft.com/content/65975ddb-d1e3-4793-b190-9b1b9c5dfd93?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 06:30:55 GMT",
+      "scrape_timestamp": "2026-12-18T07:02:37.329266+00:00",
+      "content": "Philippine vice-president Sara Duterte has been barred from office while her father faces charges of crimes against humanity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
+      "link": "https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 06:00:02 GMT",
+      "scrape_timestamp": "2026-12-18T07:02:37.529447+00:00",
+      "content": "Also in this newsletter: Europe’s steel industry wants Brussels to ‘show backbone’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T06:04:24.394498+00:00",
+  "last_updated": "2026-12-18T07:02:53.756007+00:00",
   "metadata": {
-    "total_runs": 3842,
+    "total_runs": 3843,
     "sources": [
       "Financial Times"
     ],
