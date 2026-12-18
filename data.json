@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Chinese lab restricts AI model after unexpected strength in cryptography",
-      "link": "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 08:14:43 GMT",
-      "scrape_timestamp": "2026-12-11T09:03:18.278663+00:00",
-      "content": "MiniMax’s move follows warnings from Anthropic and OpenAI about weaknesses in widely used internet encryption",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
       "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 09:45:00 GMT",
@@ -4069,11 +4058,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Momentum vs volatility vs fundamentals",
+      "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 06:30:02 GMT",
+      "scrape_timestamp": "2026-12-18T09:02:46.558602+00:00",
+      "content": "Plus, the BoE’s real inflation target",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan approves sweeping defence overhaul to combat rising threats",
+      "link": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 08:25:55 GMT",
+      "scrape_timestamp": "2026-12-18T09:02:47.365330+00:00",
+      "content": "Prime Minister Sanae Takaichi has already sought large increase in security spending",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales",
+      "link": "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 07:49:42 GMT",
+      "scrape_timestamp": "2026-12-18T09:02:47.565632+00:00",
+      "content": "ONS says 0.3% increase in November driven in part by strong video game sales",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s Motel 6 owner Oyo goes public on third attempt",
+      "link": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 07:17:16 GMT",
+      "scrape_timestamp": "2026-12-18T09:02:47.765826+00:00",
+      "content": "Shares in parent company Prism surge in Mumbai after it raised $360mn in long-delayed listing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T08:03:08.849253+00:00",
+  "last_updated": "2026-12-18T09:03:03.567948+00:00",
   "metadata": {
-    "total_runs": 3844,
+    "total_runs": 3845,
     "sources": [
       "Financial Times"
     ],
