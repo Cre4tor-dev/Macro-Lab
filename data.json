@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Tata Power warns Chinese controls could disrupt India’s solar ambitions",
-      "link": "https://www.ft.com/content/bff76e92-00c7-475f-b9a0-81e00d390d21?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 02:20:10 GMT",
-      "scrape_timestamp": "2026-12-11T04:03:34.951089+00:00",
-      "content": "Beijing’s plan to limit technology exports could drive up costs of wafer production",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Air show marks ‘graduation party’ for China’s weapons technology",
       "link": "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 04:48:08 GMT",
@@ -4069,11 +4058,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will Narendra Modi’s luck hold in the new year?",
+      "link": "https://www.ft.com/content/f27e343b-5844-4954-b832-7fc3959af8b0?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 01:30:01 GMT",
+      "scrape_timestamp": "2026-12-18T03:02:48.018979+00:00",
+      "content": "Plus, troubles mount in the domestic aviation sector",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T02:03:17.286109+00:00",
+  "last_updated": "2026-12-18T03:03:04.700584+00:00",
   "metadata": {
-    "total_runs": 3838,
+    "total_runs": 3839,
     "sources": [
       "Financial Times"
     ],

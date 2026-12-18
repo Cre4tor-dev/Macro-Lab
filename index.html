@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-18 02:03 UTC</title>
+  <title>Macro Lab — 2026-12-18 03:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-18 02:03 UTC<br>Seuil alerte: 5.0 · 78 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-18 03:03 UTC<br>Seuil alerte: 5.0 · 77 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">370</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">78</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">77</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.7</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -779,20 +779,6 @@
   <p class="preview card-detail">UK prime minister says government is doing ‘everything we can do to prevent that happening’</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-16">Wed, 16 Dec 2026 06:03:27</time>
-    <span class="kw-hint">🔑 war</span>
-  </div>
-</article>
-<article class="card card-alert" data-score="9.16" data-date="2026-12-11" data-themes="war_conflict" data-text="tata power warns chinese controls could disrupt india’s solar ambitions beijing’s plan to limit technology exports could drive up costs of wafer production">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 9.16 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war">9.2 <sup>ℹ</sup></span>
-    <span class="theme-tag">⚔️ War/Conflict</span>
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/bff76e92-00c7-475f-b9a0-81e00d390d21?syn-25a6b1a6=1" target="_blank" rel="noopener">Tata Power warns Chinese controls could disrupt India’s solar ambitions</a></h3>
-  <p class="preview card-detail">Beijing’s plan to limit technology exports could drive up costs of wafer production</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-11">Fri, 11 Dec 2026 02:20:10</time>
     <span class="kw-hint">🔑 war</span>
   </div>
 </article>
@@ -5653,6 +5639,20 @@
     <time datetime="2026-12-17">Thu, 17 Dec 2026 18:23:02</time>
     
   </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-18" data-themes="" data-text="will narendra modi’s luck hold in the new year? plus, troubles mount in the domestic aviation sector">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/f27e343b-5844-4954-b832-7fc3959af8b0?syn-25a6b1a6=1" target="_blank" rel="noopener">Will Narendra Modi’s luck hold in the new year?</a></h3>
+  <p class="preview card-detail">Plus, troubles mount in the domestic aviation sector</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-18">Fri, 18 Dec 2026 01:30:01</time>
+    
+  </div>
 </article></div>
   </div>
 </main>
@@ -5767,7 +5767,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18"],
     datasets: [{
-      data: [25, 37, 60, 63, 67, 62, 1],
+      data: [25, 37, 60, 63, 67, 62, 2],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -5781,12 +5781,12 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [43, 1, 1, 10, 1, 3, 4, 1];
+const themeValues = [1, 1, 42, 10, 1, 3, 4, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
     data: {
-      labels: ["\u2694\ufe0f War/Conflict", "\ud83d\udca5 Market Crash", "\ud83d\udcc9 Recession", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udeab Sanctions", "\ud83c\udf10 Geo Shock", "\ud83d\udee2\ufe0f Oil/Energy", "\ud83d\udc80 Default"],
+      labels: ["\ud83d\udca5 Market Crash", "\ud83d\udcc9 Recession", "\u2694\ufe0f War/Conflict", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udeab Sanctions", "\ud83c\udf10 Geo Shock", "\ud83d\udee2\ufe0f Oil/Energy", "\ud83d\udc80 Default"],
       datasets: [{
         data: themeValues,
         backgroundColor: ['#f85149','#d29922','#3fb950','#58a6ff','#ff7b72','#79c0ff','#56d364','#e3b341','#ffa657','#d2a8ff','#7ee787','#a5d6ff'],
