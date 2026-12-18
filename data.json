@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Ukraine’s central bank governor resigns over tensions with Zelenskyy",
-      "link": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 10:38:56 GMT",
-      "scrape_timestamp": "2026-12-11T11:03:09.446495+00:00",
-      "content": "An analysis by the National Bank of Ukraine found evidence of increasing online attacks against Andriy Pyshnyi",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Businessman linked to coal baron becomes Indonesia’s vice-president",
-      "link": "https://www.ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 10:13:00 GMT",
-      "scrape_timestamp": "2026-12-11T11:03:09.846853+00:00",
-      "content": "Parliament appoints Andi Amran Sulaiman, a close ally of President Prabowo Subianto",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Oil sinks to four-month low on Iran peace hopes",
       "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 11:21:45 GMT",
@@ -4080,11 +4058,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham defends plan to scrap House of Lords",
+      "link": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 09:59:51 GMT",
+      "scrape_timestamp": "2026-12-18T11:02:27.482995+00:00",
+      "content": "Prime minister says new senate would be ‘halfway house’ before a fully elected upper chamber",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Germany is emerging from a multiyear slump, says Bundesbank",
+      "link": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 10:00:07 GMT",
+      "scrape_timestamp": "2026-12-18T11:02:28.202715+00:00",
+      "content": "Europe’s largest economy set to grow by 1% for four years in a row, says new forecast",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+      "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+      "published_date": "Fri, 18 Dec 2026 09:38:35 GMT",
+      "scrape_timestamp": "2026-12-18T11:02:28.603105+00:00",
+      "content": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham’s 10-year plan presumes the state knows best",
+      "link": "https://www.ft.com/content/c6983414-0644-4fad-87ef-e5644279a7f6?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 09:30:08 GMT",
+      "scrape_timestamp": "2026-12-18T11:02:28.803284+00:00",
+      "content": "PM’s proposals look more like they were designed to take Labour into the next general election than to be implemented in the next two years",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Apocalypse now — inside the hidden churches of Peru",
+      "link": "https://www.ft.com/content/af4d0802-860b-4def-9b1a-ef2b85e5b3eb",
+      "published_date": "Fri, 18 Dec 2026 09:30:08 GMT",
+      "scrape_timestamp": "2026-12-18T11:02:29.003478+00:00",
+      "content": "Matthieu Salvaing captures the baroque radiance of these Andean masterpieces",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T10:03:08.993011+00:00",
+  "last_updated": "2026-12-18T11:02:44.997955+00:00",
   "metadata": {
-    "total_runs": 3846,
+    "total_runs": 3847,
     "sources": [
       "Financial Times"
     ],
