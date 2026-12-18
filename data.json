@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Democrats are flirting with competence",
-      "link": "https://www.ft.com/content/27e40d1b-0dab-4426-a410-e7e925d4fa37?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 14:00:01 GMT",
-      "scrape_timestamp": "2026-12-11T14:03:29.022875+00:00",
-      "content": "Wiser heads recognise that the party’s midterms victory was the first act in a two-part play",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Swiss parliament delays crucial vote on UBS capital rules",
-      "link": "https://www.ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 13:11:34 GMT",
-      "scrape_timestamp": "2026-12-11T14:03:29.423201+00:00",
-      "content": "Postponement of decision until at least March will prolong uncertainty for bank",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Car bomb kills three senior military officers in Kyiv",
       "link": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 14:05:10 GMT",
@@ -4124,11 +4102,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FT People of the Year: Dario and Daniela Amodei",
+      "link": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 13:00:10 GMT",
+      "scrape_timestamp": "2026-12-18T14:02:15.912739+00:00",
+      "content": "Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Publishing boss Joanna Prior: books are ‘ridiculously resilient’",
+      "link": "https://www.ft.com/content/05b34173-652d-46b3-ae29-91f6720a696d?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 12:30:10 GMT",
+      "scrape_timestamp": "2026-12-18T14:02:16.112919+00:00",
+      "content": "The Pan Macmillan chief executive on how the industry can cope in the age of AI, the fallout from celebrity scandals — and her pick of the year’s bestsellers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What’s in Burnham’s 10-year plan?",
+      "link": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 13:05:17 GMT",
+      "scrape_timestamp": "2026-12-18T14:02:17.639763+00:00",
+      "content": "Is it really curtains for the House of Lords?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T13:02:45.294473+00:00",
+  "last_updated": "2026-12-18T14:02:33.915109+00:00",
   "metadata": {
-    "total_runs": 3849,
+    "total_runs": 3850,
     "sources": [
       "Financial Times"
     ],
