@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Car bomb kills three senior military officers in Kyiv",
-      "link": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 14:05:10 GMT",
-      "scrape_timestamp": "2026-12-11T15:03:04.851030+00:00",
-      "content": "Ukraine blames Russia for explosion that also killed former National Guardsman",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK accounting regulator probes BDO’s audit of Man City",
       "link": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 15:38:34 GMT",
@@ -4135,11 +4124,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "2026 was the most dangerous year for global shipping in decades",
+      "link": "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 14:03:57 GMT",
+      "scrape_timestamp": "2026-12-18T15:02:19.870526+00:00",
+      "content": "More than 500 ships struck amid conflicts from the Gulf to the Black Sea",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+      "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+      "published_date": "Fri, 18 Dec 2026 12:30:10 GMT",
+      "scrape_timestamp": "2026-12-18T15:02:20.671258+00:00",
+      "content": "And it’s already causing some funding market stresses",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Freshfields partners quit after leaked comments about Middle East",
+      "link": "https://www.ft.com/content/41436b6b-afee-41b8-9949-d3649164e2f7?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 13:59:18 GMT",
+      "scrape_timestamp": "2026-12-18T15:02:21.471959+00:00",
+      "content": "Partners in Abu Dhabi to leave after missing out on work following senior colleague’s unflattering remarks about region",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Power 105.1 gets Yassified",
+      "link": "https://www.ft.com/content/6267afdf-f98c-45cc-9e6f-adc6c2bf4bd6",
+      "published_date": "Fri, 18 Dec 2026 14:34:33 GMT",
+      "scrape_timestamp": "2026-12-18T15:02:22.140059+00:00",
+      "content": "Billionaire Breakfast Club",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "JD Vance calls time on the ‘era of globalism’",
+      "link": "https://www.ft.com/content/a878faf3-84d3-47aa-9819-83034144e807?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 14:00:10 GMT",
+      "scrape_timestamp": "2026-12-18T15:02:22.740596+00:00",
+      "content": "But the US vice-president left some important questions unanswered in his speech ahead of the G20",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T14:02:33.915109+00:00",
+  "last_updated": "2026-12-18T15:02:38.397618+00:00",
   "metadata": {
-    "total_runs": 3850,
+    "total_runs": 3851,
     "sources": [
       "Financial Times"
     ],
