@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "India’s whisky war with the UK",
-      "link": "https://www.ft.com/content/65aca122-38ad-4499-8fa8-fe165cb1b8c3?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 01:30:10 GMT",
-      "scrape_timestamp": "2026-12-11T02:03:50.060014+00:00",
-      "content": "Plus, encryption vulnerability in banks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Asian markets tumble on fears of further US rate rises",
       "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 03:19:09 GMT",
@@ -4047,11 +4036,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+      "link": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 01:30:36 GMT",
+      "scrape_timestamp": "2026-12-18T02:02:57.601765+00:00",
+      "content": "Howard Lutnick lashes out at Scott Bessent as Republicans join effort to overturn president’s veto of Epstein bill",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI’s next frontier is the factory floor",
+      "link": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 17:00:20 GMT",
+      "scrape_timestamp": "2026-12-18T02:02:58.602706+00:00",
+      "content": "Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly",
+      "link": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1",
+      "published_date": "Thu, 17 Dec 2026 23:19:44 GMT",
+      "scrape_timestamp": "2026-12-18T02:02:59.203267+00:00",
+      "content": "Danish drugmaker’s latest treatment delivered less weight loss than that of its rival in a head-to-head trial",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T01:02:49.611795+00:00",
+  "last_updated": "2026-12-18T02:03:17.286109+00:00",
   "metadata": {
-    "total_runs": 3837,
+    "total_runs": 3838,
     "sources": [
       "Financial Times"
     ],
