@@ -4080,11 +4080,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
+      "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 22:25:29 GMT",
+      "scrape_timestamp": "2026-12-18T23:02:18.214393+00:00",
+      "content": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+      "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 22:32:13 GMT",
+      "scrape_timestamp": "2026-12-18T23:02:18.414576+00:00",
+      "content": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T22:02:37.887987+00:00",
+  "last_updated": "2026-12-18T23:02:36.241469+00:00",
   "metadata": {
-    "total_runs": 3857,
+    "total_runs": 3858,
     "sources": [
       "Financial Times"
     ],
