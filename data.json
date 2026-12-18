@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Ryanair reveals data breach affecting 500,000 customers",
-      "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 19:55:42 GMT",
-      "scrape_timestamp": "2026-12-11T20:03:09.592270+00:00",
-      "content": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
-      "link": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 20:23:49 GMT",
-      "scrape_timestamp": "2026-12-11T21:02:56.580088+00:00",
-      "content": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
-      "link": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 21:00:06 GMT",
-      "scrape_timestamp": "2026-12-11T22:02:56.461680+00:00",
-      "content": "Labour MPs and officials are nervous the plan is a ‘rush job’ put out  before the Christmas break",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US Senate averts shutdown by passing short-term funding bill",
       "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
       "published_date": "Sat, 12 Dec 2026 02:26:58 GMT",
@@ -51,17 +18,6 @@
       "published_date": "Sat, 12 Dec 2026 02:16:51 GMT",
       "scrape_timestamp": "2026-12-12T05:03:15.619380+00:00",
       "content": "Prime minister’s visit to country is first since relations were scarred by murder of a Sikh separatist in British Columbia",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Cyber security stocks soar as AI fears mount",
-      "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 21:00:06 GMT",
-      "scrape_timestamp": "2026-12-12T06:05:17.731838+00:00",
-      "content": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4069,11 +4025,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+      "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 20:44:52 GMT",
+      "scrape_timestamp": "2026-12-18T21:02:02.696259+00:00",
+      "content": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+      "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 20:10:32 GMT",
+      "scrape_timestamp": "2026-12-18T21:02:04.097506+00:00",
+      "content": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ukraine’s ambassador to UK resigns from high-profile post",
+      "link": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 19:36:08 GMT",
+      "scrape_timestamp": "2026-12-18T21:02:04.297695+00:00",
+      "content": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T19:02:33.429379+00:00",
+  "last_updated": "2026-12-18T21:02:22.400345+00:00",
   "metadata": {
-    "total_runs": 3855,
+    "total_runs": 3856,
     "sources": [
       "Financial Times"
     ],
