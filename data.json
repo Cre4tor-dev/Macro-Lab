@@ -4091,11 +4091,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
+      "link": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 12:13:35 GMT",
+      "scrape_timestamp": "2026-12-18T13:02:28.256411+00:00",
+      "content": "Industry executives say speculative traders have distorted the global pricing benchmark for the metal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK government drops clean energy target",
+      "link": "https://www.ft.com/content/35337ffd-5194-454c-b5f1-bfc4f22f4538?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 12:17:01 GMT",
+      "scrape_timestamp": "2026-12-18T13:02:29.329550+00:00",
+      "content": "Pledge for 95% of electricity in Britain to come from low-carbon sources by 2030 was introduced by Ed Miliband",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can mavericks rescue the high street with housing?",
+      "link": "https://www.ft.com/content/4b8632cf-8d5b-412a-a044-8820b9600039?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 12:00:11 GMT",
+      "scrape_timestamp": "2026-12-18T13:02:29.729891+00:00",
+      "content": "Across the UK, entrepreneurs on a mission to save their thoroughfares are converting forlorn, boarded-up buildings into homes — aiming to restore not just town centres, but community pride",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T12:03:18.713713+00:00",
+  "last_updated": "2026-12-18T13:02:45.294473+00:00",
   "metadata": {
-    "total_runs": 3848,
+    "total_runs": 3849,
     "sources": [
       "Financial Times"
     ],
