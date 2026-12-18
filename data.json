@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK accounting regulator probes BDO’s audit of Man City",
-      "link": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 15:38:34 GMT",
-      "scrape_timestamp": "2026-12-11T16:03:27.555907+00:00",
-      "content": "Investigations launched into accounting firm and four individuals involved in football club’s funding arrangements",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Social media platforms should pay for polluting childhood",
-      "link": "https://www.ft.com/content/aedaf384-124c-4232-a5ea-b8a8fbe7f016",
-      "published_date": "Fri, 11 Dec 2026 15:31:44 GMT",
-      "scrape_timestamp": "2026-12-11T16:03:27.756093+00:00",
-      "content": "Britain can learn from Australia, one year on from the ban on accounts for the under-16s",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
-      "link": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 15:15:22 GMT",
-      "scrape_timestamp": "2026-12-11T16:03:27.956261+00:00",
-      "content": "More than a dozen tech titans including Meta and Google are likely to be hit with the levy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "HMRC email blunder reveals higher interest write-off policy",
-      "link": "https://www.ft.com/content/1b374d81-8985-4cdf-86d8-bd8e6a38ad20?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 15:12:20 GMT",
-      "scrape_timestamp": "2026-12-11T16:03:28.156440+00:00",
-      "content": "Tax authority says it writes off interest up to £150 on unpaid tax bills after copying FT journalist into email chain",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Dude, where’s my Santa rally?",
-      "link": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 15:52:09 GMT",
-      "scrape_timestamp": "2026-12-11T17:02:49.463259+00:00",
-      "content": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US officials optimistic about post-Netanyahu Israel",
       "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 16:23:09 GMT",
@@ -68,33 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
-      "link": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 16:01:42 GMT",
-      "scrape_timestamp": "2026-12-11T17:02:50.864602+00:00",
-      "content": "Funding provided by Arkansas-based lender to help begin work on a housing development in West Palm Beach",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Inflation and interest rates tracker: see how your country compares",
       "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 16:14:20 GMT",
       "scrape_timestamp": "2026-12-11T17:02:52.169062+00:00",
       "content": "Explore the latest data through interactive charts",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Home Office refuses to tell universities new visa criteria",
-      "link": "https://www.ft.com/content/97fd8449-b820-4f97-b431-10669b7ae74a?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 15:55:13 GMT",
-      "scrape_timestamp": "2026-12-11T17:02:52.569497+00:00",
-      "content": "Institutions will have to turn away more international students, industry body warns",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4181,9 +4104,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T15:02:38.397618+00:00",
+  "last_updated": "2026-12-18T16:02:50.098053+00:00",
   "metadata": {
-    "total_runs": 3851,
+    "total_runs": 3852,
     "sources": [
       "Financial Times"
     ],
