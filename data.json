@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
-      "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 09:45:00 GMT",
-      "scrape_timestamp": "2026-12-11T10:03:11.156208+00:00",
-      "content": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Government reviews must recognise that not every concern is equal",
-      "link": "https://www.ft.com/content/6c6dd604-43e7-4803-965d-10c0c914a67f?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 09:30:01 GMT",
-      "scrape_timestamp": "2026-12-11T10:03:11.797013+00:00",
-      "content": "‘Co-production’ approach to policy probes leads to recommendations that inevitably founder when they have to be implemented",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Ukraine’s central bank governor resigns over tensions with Zelenskyy",
       "link": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 10:38:56 GMT",
@@ -4104,9 +4082,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T09:03:03.567948+00:00",
+  "last_updated": "2026-12-18T10:03:08.993011+00:00",
   "metadata": {
-    "total_runs": 3845,
+    "total_runs": 3846,
     "sources": [
       "Financial Times"
     ],
