@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US officials optimistic about post-Netanyahu Israel",
-      "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 16:23:09 GMT",
-      "scrape_timestamp": "2026-12-11T17:02:50.264015+00:00",
-      "content": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Inflation and interest rates tracker: see how your country compares",
-      "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 16:14:20 GMT",
-      "scrape_timestamp": "2026-12-11T17:02:52.169062+00:00",
-      "content": "Explore the latest data through interactive charts",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
       "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
       "published_date": "Fri, 11 Dec 2026 17:19:01 GMT",
@@ -51,17 +29,6 @@
       "published_date": "Fri, 11 Dec 2026 17:10:32 GMT",
       "scrape_timestamp": "2026-12-11T18:03:22.880157+00:00",
       "content": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Takaichi to lift Japan’s defence spending to $411bn over five years",
-      "link": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
-      "published_date": "Fri, 11 Dec 2026 16:58:04 GMT",
-      "scrape_timestamp": "2026-12-11T18:03:23.080348+00:00",
-      "content": "Rise in military budget comes amid rising strains with China following prime minister’s remarks on Taiwan",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4102,11 +4069,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The twisted victory of globalisation",
+      "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+      "published_date": "Fri, 18 Dec 2026 16:00:09 GMT",
+      "scrape_timestamp": "2026-12-18T17:02:22.713885+00:00",
+      "content": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham has a plan — but can he pay for it?",
+      "link": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1?syn-25a6b1a6=1",
+      "published_date": "Fri, 18 Dec 2026 15:58:50 GMT",
+      "scrape_timestamp": "2026-12-18T17:02:22.914091+00:00",
+      "content": "The PM’s opponents are right to frame it as 10 years of tax rises",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-18T16:02:50.098053+00:00",
+  "last_updated": "2026-12-18T17:02:40.436691+00:00",
   "metadata": {
-    "total_runs": 3852,
+    "total_runs": 3853,
     "sources": [
       "Financial Times"
     ],
