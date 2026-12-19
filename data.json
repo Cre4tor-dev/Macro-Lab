@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Hundreds injured as Serbian arms factory rocked by explosions",
-      "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 12:09:52 GMT",
-      "scrape_timestamp": "2026-12-12T13:03:04.267494+00:00",
-      "content": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Iran expands attacks to throttle Gulf oil exports",
       "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
       "published_date": "Sat, 12 Dec 2026 14:00:06 GMT",
@@ -4115,9 +4104,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-19T12:03:00.762761+00:00",
+  "last_updated": "2026-12-19T13:02:28.001144+00:00",
   "metadata": {
-    "total_runs": 3871,
+    "total_runs": 3872,
     "sources": [
       "Financial Times"
     ],
