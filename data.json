@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Vance declares end of globalism as he hones populist pitch",
-      "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 20:41:44 GMT",
-      "scrape_timestamp": "2026-12-12T22:02:57.065142+00:00",
-      "content": "Vice-president’s address to business executives will mark a break from decades of Republican economic orthodoxy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Canada and India sign deal to cut or lower 95% of tariffs",
       "link": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
       "published_date": "Sat, 12 Dec 2026 23:21:34 GMT",
@@ -4082,9 +4071,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-19T20:02:35.351071+00:00",
+  "last_updated": "2026-12-19T21:02:21.908248+00:00",
   "metadata": {
-    "total_runs": 3879,
+    "total_runs": 3880,
     "sources": [
       "Financial Times"
     ],
