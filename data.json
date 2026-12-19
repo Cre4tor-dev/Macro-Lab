@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Belgian government collapses over budget crisis",
-      "link": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 14:19:49 GMT",
-      "scrape_timestamp": "2026-12-12T17:02:44.248524+00:00",
-      "content": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
       "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
       "published_date": "Sat, 12 Dec 2026 17:11:14 GMT",
@@ -4091,11 +4080,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+      "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+      "published_date": "Sat, 19 Dec 2026 14:00:00 GMT",
+      "scrape_timestamp": "2026-12-19T15:02:07.926230+00:00",
+      "content": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-19T14:02:24.227402+00:00",
+  "last_updated": "2026-12-19T15:02:26.314199+00:00",
   "metadata": {
-    "total_runs": 3873,
+    "total_runs": 3874,
     "sources": [
       "Financial Times"
     ],
