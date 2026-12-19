@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US Senate averts shutdown by passing short-term funding bill",
-      "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 02:26:58 GMT",
-      "scrape_timestamp": "2026-12-12T03:03:34.363436+00:00",
-      "content": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Modi hosts rally in Toronto as India and Canada seek trade deal",
-      "link": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 02:16:51 GMT",
-      "scrape_timestamp": "2026-12-12T05:03:15.619380+00:00",
-      "content": "Prime minister’s visit to country is first since relations were scarred by murder of a Sikh separatist in British Columbia",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The booming business of being alone",
       "link": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
       "published_date": "Sat, 12 Dec 2026 05:00:09 GMT",
@@ -4115,9 +4093,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-19T02:02:47.678937+00:00",
+  "last_updated": "2026-12-19T03:03:25.343152+00:00",
   "metadata": {
-    "total_runs": 3861,
+    "total_runs": 3862,
     "sources": [
       "Financial Times"
     ],
