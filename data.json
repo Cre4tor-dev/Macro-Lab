@@ -4135,11 +4135,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Germany’s Diehl family enters race for TK Elevator business",
+      "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+      "published_date": "Sat, 19 Dec 2026 09:35:09 GMT",
+      "scrape_timestamp": "2026-12-19T10:02:10.700129+00:00",
+      "content": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-19T09:02:42.984580+00:00",
+  "last_updated": "2026-12-19T10:02:29.163953+00:00",
   "metadata": {
-    "total_runs": 3868,
+    "total_runs": 3869,
     "sources": [
       "Financial Times"
     ],
