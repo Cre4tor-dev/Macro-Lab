@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-      "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 11:00:08 GMT",
-      "scrape_timestamp": "2026-12-12T12:03:51.398172+00:00",
-      "content": "Companies report panic-buying and travel cancellations following weeks of computer outages",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Meloni scuppers extension of EU carbon trading system",
       "link": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
       "published_date": "Sat, 12 Dec 2026 11:14:31 GMT",
@@ -29,39 +18,6 @@
       "published_date": "Sat, 12 Dec 2026 12:09:52 GMT",
       "scrape_timestamp": "2026-12-12T13:03:04.267494+00:00",
       "content": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "A Club Med for nationalists",
-      "link": "https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 11:00:08 GMT",
-      "scrape_timestamp": "2026-12-12T13:03:05.777162+00:00",
-      "content": "Beneath a veneer of nationalist fellow-feeling, Marine Le Pen and Giorgia Meloni would be diametrically opposed on key EU issues",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
-      "link": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 11:00:08 GMT",
-      "scrape_timestamp": "2026-12-12T13:03:06.177509+00:00",
-      "content": "Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
-      "link": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 10:30:06 GMT",
-      "scrape_timestamp": "2026-12-12T13:03:06.377714+00:00",
-      "content": "The high correlation overshadows other parts of the investment story",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -4146,11 +4102,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "published_date": "Sat, 19 Dec 2026 11:00:00 GMT",
+      "scrape_timestamp": "2026-12-19T11:02:03.873604+00:00",
+      "content": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-19T10:02:29.163953+00:00",
+  "last_updated": "2026-12-19T11:02:22.159159+00:00",
   "metadata": {
-    "total_runs": 3869,
+    "total_runs": 3870,
     "sources": [
       "Financial Times"
     ],
