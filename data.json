@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FirstFT: Glitz and low expectations at Trump’s Miami G20 summit",
-      "link": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 21:42:57 GMT",
-      "scrape_timestamp": "2026-12-13T23:02:49.242126+00:00",
-      "content": "Also in today’s newsletter: Kremlin-backed fintech laundered $10bn using Tether and Serbia steps up security after arms factory explosions",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Property asking prices fall as sellers offer Christmas bargains",
       "link": "https://www.ft.com/content/c9fdf2ae-1772-4ca2-b166-fc18db5d8981?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 00:01:08 GMT",
@@ -3961,9 +3950,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T21:03:05.860768+00:00",
+  "last_updated": "2026-12-20T22:05:54.511072+00:00",
   "metadata": {
-    "total_runs": 3904,
+    "total_runs": 3905,
     "sources": [
       "Financial Times"
     ],
