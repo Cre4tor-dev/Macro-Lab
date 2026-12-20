@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Canada and India sign deal to cut or lower 95% of tariffs",
-      "link": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
-      "published_date": "Sat, 12 Dec 2026 23:21:34 GMT",
-      "scrape_timestamp": "2026-12-13T00:08:47.804321+00:00",
-      "content": "Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "El Niño casts another cloud over south-east Asia’s data centre boom",
       "link": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1",
       "published_date": "Sun, 13 Dec 2026 01:00:07 GMT",
@@ -4071,9 +4060,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-19T23:02:38.185716+00:00",
+  "last_updated": "2026-12-20T00:06:16.442581+00:00",
   "metadata": {
-    "total_runs": 3882,
+    "total_runs": 3883,
     "sources": [
       "Financial Times"
     ],
