@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Cameron could be removed from Lords for low attendance",
-      "link": "https://www.ft.com/content/aec7f905-5ed1-45fa-baca-68ad46078c4f?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 10:01:42 GMT",
-      "scrape_timestamp": "2026-12-13T11:02:58.826592+00:00",
-      "content": "Former Tory prime minister among those peers at risk of being ejected from chamber under government plans",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Serbia seeks cause of arms factory explosions as death toll rises",
       "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
       "published_date": "Sun, 13 Dec 2026 11:07:46 GMT",
@@ -4025,11 +4014,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham seeks to calm rift with King over House of Lords abolition",
+      "link": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 08:57:31 GMT",
+      "scrape_timestamp": "2026-12-20T10:02:08.174689+00:00",
+      "content": "Prime minister says unauthorised briefings against monarch, who has aired concerns over proposal, must ‘stop immediately’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T09:02:39.655753+00:00",
+  "last_updated": "2026-12-20T10:02:24.892356+00:00",
   "metadata": {
-    "total_runs": 3892,
+    "total_runs": 3893,
     "sources": [
       "Financial Times"
     ],
