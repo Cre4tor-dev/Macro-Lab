@@ -3937,11 +3937,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "There are two affordability crises",
+      "link": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 16:00:01 GMT",
+      "scrape_timestamp": "2026-12-20T17:02:03.322008+00:00",
+      "content": "Households can’t afford daily life and governments cannot afford to protect them",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T16:02:42.687335+00:00",
+  "last_updated": "2026-12-20T17:02:19.616779+00:00",
   "metadata": {
-    "total_runs": 3899,
+    "total_runs": 3900,
     "sources": [
       "Financial Times"
     ],
