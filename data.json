@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "National leaders head to Miami",
-      "link": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 18:15:08 GMT",
-      "scrape_timestamp": "2026-12-13T20:02:58.711998+00:00",
-      "content": "G20 summit kicks off in Florida, Lutnick to be grilled on Nvidia, inflation stations",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Chip-backed AI debt deals surpass $200bn",
       "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
       "published_date": "Sun, 13 Dec 2026 21:00:07 GMT",
@@ -3937,11 +3926,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Serbians to get a new president for Christmas",
+      "link": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 18:15:01 GMT",
+      "scrape_timestamp": "2026-12-20T19:02:12.626414+00:00",
+      "content": "Balkan election, early market closures, US and UK GDP updates",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China’s AI industry is in a dark mood",
+      "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 18:00:01 GMT",
+      "scrape_timestamp": "2026-12-20T19:02:13.026771+00:00",
+      "content": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T18:02:49.672555+00:00",
+  "last_updated": "2026-12-20T19:02:28.491712+00:00",
   "metadata": {
-    "total_runs": 3901,
+    "total_runs": 3902,
     "sources": [
       "Financial Times"
     ],
