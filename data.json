@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "UK lobbies Nato to broaden definition of defence spending",
-      "link": "https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 18:00:07 GMT",
-      "scrape_timestamp": "2026-12-13T20:02:58.912202+00:00",
-      "content": "Treasury explores whether state-backed investments in military suppliers can count towards alliance’s 2035 target",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Chip-backed AI debt deals surpass $200bn",
       "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
       "published_date": "Sun, 13 Dec 2026 21:00:07 GMT",
@@ -3950,9 +3939,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T17:02:19.616779+00:00",
+  "last_updated": "2026-12-20T18:02:49.672555+00:00",
   "metadata": {
-    "total_runs": 3900,
+    "total_runs": 3901,
     "sources": [
       "Financial Times"
     ],
