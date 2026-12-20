@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham’s 10-year plan looks to squeeze empty shops and revive libraries",
-      "link": "https://www.ft.com/content/f45dfbb5-0dfa-45da-9e6b-827a11f80af2?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 10:52:34 GMT",
-      "scrape_timestamp": "2026-12-13T11:02:58.626429+00:00",
-      "content": "UK prime minister proposes charging landlords higher business rates if their properties remain unoccupied, alongside other reforms to create ‘thriving high streets’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Serbia seeks cause of arms factory explosions as death toll rises",
       "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
       "published_date": "Sun, 13 Dec 2026 11:07:46 GMT",
@@ -4027,9 +4016,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T10:02:24.892356+00:00",
+  "last_updated": "2026-12-20T11:02:32.349115+00:00",
   "metadata": {
-    "total_runs": 3893,
+    "total_runs": 3894,
     "sources": [
       "Financial Times"
     ],
