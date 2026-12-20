@@ -4014,11 +4014,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Dozens injured in Israel as anti-government protests turn violent",
+      "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 08:41:59 GMT",
+      "scrape_timestamp": "2026-12-20T09:02:21.734079+00:00",
+      "content": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T08:03:20.770400+00:00",
+  "last_updated": "2026-12-20T09:02:39.655753+00:00",
   "metadata": {
-    "total_runs": 3891,
+    "total_runs": 3892,
     "sources": [
       "Financial Times"
     ],
