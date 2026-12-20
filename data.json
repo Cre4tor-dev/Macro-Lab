@@ -3915,11 +3915,110 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+      "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:18.052275+00:00",
+      "content": "Major investors in real estate such as Norway’s Norges Investment Bank and Singapore’s GIC consider impact on future projects",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
+      "link": "https://www.ft.com/content/792291d3-82b2-4286-82ef-129d3ff0767f?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:11 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:18.745853+00:00",
+      "content": "An Asda café in Galashiels is a community ‘one-stop shop’ blurring often rigid divisions between different public services",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "National Theatre should try on Wall Street’s methods as well as its money",
+      "link": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:11 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:19.546567+00:00",
+      "content": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+      "link": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:11 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:19.746754+00:00",
+      "content": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+      "link": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:19.946946+00:00",
+      "content": "Labels win over Chinese consumers with local designs and lower prices",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s data centre backlash",
+      "link": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:20.147122+00:00",
+      "content": "Shortages of water underline anxiety about the build-out of AI infrastructure",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Who wants to be Ukraine’s ambassador to Washington?",
+      "link": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:20.347408+00:00",
+      "content": "Trump’s behaviour means Zelenskyy is struggling to fill one of his most important diplomatic posts",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe warned of threat to tax revenues from AI revolution",
+      "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:20.547615+00:00",
+      "content": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Only one-third of English schools have meaningful AI policies",
+      "link": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-20T07:02:20.747830+00:00",
+      "content": "Educators call for greater insights and guidance on use of the technology by students",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T06:04:11.884494+00:00",
+  "last_updated": "2026-12-20T07:02:36.696174+00:00",
   "metadata": {
-    "total_runs": 3889,
+    "total_runs": 3890,
     "sources": [
       "Financial Times"
     ],
