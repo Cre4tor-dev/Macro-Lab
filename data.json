@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Italy’s leftist opposition hits impasse in boost for Meloni",
-      "link": "https://www.ft.com/content/a822b99e-0ac7-4852-8926-714ac086b4e0?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 13:39:37 GMT",
-      "scrape_timestamp": "2026-12-13T14:02:59.580732+00:00",
-      "content": "Talks between the PD and Five Star over a common platform for next year’s election falter over military aid to Ukraine",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Judge blocks Trump’s attempt to redesign historic public golf course",
       "link": "https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1",
       "published_date": "Sun, 13 Dec 2026 14:53:51 GMT",
       "scrape_timestamp": "2026-12-13T15:02:59.982739+00:00",
       "content": "Ruling is latest blow to president’s attempt to refashion Washington landmarks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
-      "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 14:00:07 GMT",
-      "scrape_timestamp": "2026-12-13T15:03:00.897169+00:00",
-      "content": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3994,9 +3972,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T13:02:26.591140+00:00",
+  "last_updated": "2026-12-20T14:03:06.224126+00:00",
   "metadata": {
-    "total_runs": 3896,
+    "total_runs": 3897,
     "sources": [
       "Financial Times"
     ],
