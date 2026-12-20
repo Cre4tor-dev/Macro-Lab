@@ -3948,11 +3948,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: OpenAI faces harsher demands from lenders",
+      "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 21:59:56 GMT",
+      "scrape_timestamp": "2026-12-20T23:02:40.721943+00:00",
+      "content": "Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T22:05:54.511072+00:00",
+  "last_updated": "2026-12-20T23:02:58.182903+00:00",
   "metadata": {
-    "total_runs": 3905,
+    "total_runs": 3906,
     "sources": [
       "Financial Times"
     ],
