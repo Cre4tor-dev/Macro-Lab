@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham and Costa will not boycott Putin video call at G20 summit",
-      "link": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
-      "published_date": "Sun, 13 Dec 2026 20:00:07 GMT",
-      "scrape_timestamp": "2026-12-13T20:02:58.511804+00:00",
-      "content": "UK prime minister and European Council president intend to stay in the room and ‘call out’ Russia’s full-scale invasion of Ukraine",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Chip-backed AI debt deals surpass $200bn",
       "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
       "published_date": "Sun, 13 Dec 2026 21:00:07 GMT",
@@ -3948,11 +3937,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 19:36:20 GMT",
+      "scrape_timestamp": "2026-12-20T20:02:15.471627+00:00",
+      "content": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Spanish corporate chiefs face uncertain future under new PM",
+      "link": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689?syn-25a6b1a6=1",
+      "published_date": "Sun, 20 Dec 2026 19:00:01 GMT",
+      "scrape_timestamp": "2026-12-20T20:02:15.671833+00:00",
+      "content": "Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-20T19:02:28.491712+00:00",
+  "last_updated": "2026-12-20T20:02:33.726857+00:00",
   "metadata": {
-    "total_runs": 3902,
+    "total_runs": 3903,
     "sources": [
       "Financial Times"
     ],
