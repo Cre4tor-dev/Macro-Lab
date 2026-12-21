@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Indian court rejects Volkswagen’s challenge to $1.2bn tax bill",
-      "link": "https://www.ft.com/content/28f8f878-cea1-496b-8c9a-0efcfd03852f?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 08:08:43 GMT",
-      "scrape_timestamp": "2026-12-14T09:03:53.405242+00:00",
-      "content": "Case highlights what some business leaders call the capricious nature of India’s tax agencies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Japan’s Takaichi pushes through controversial food tax cut",
-      "link": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 08:59:00 GMT",
-      "scrape_timestamp": "2026-12-14T10:03:14.606381+00:00",
-      "content": "Bill aimed at easing inflationary burden on households draws concerns over how it will be funded",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Israel’s Eisenkot sets up inquiry into October 7 security failures",
       "link": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 10:44:53 GMT",
@@ -3904,11 +3882,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
+      "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+      "published_date": "Mon, 21 Dec 2026 08:12:46 GMT",
+      "scrape_timestamp": "2026-12-21T09:03:01.797412+00:00",
+      "content": "Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T08:04:16.799652+00:00",
+  "last_updated": "2026-12-21T09:03:19.809374+00:00",
   "metadata": {
-    "total_runs": 3915,
+    "total_runs": 3916,
     "sources": [
       "Financial Times"
     ],
