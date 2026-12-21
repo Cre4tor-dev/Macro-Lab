@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump to address world leaders at G20 in Miami",
-      "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 15:34:53 GMT",
-      "scrape_timestamp": "2026-12-14T16:03:28.698472+00:00",
-      "content": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nscale executive accused of stealing trade secrets from rival",
       "link": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 16:45:47 GMT",
@@ -3860,11 +3849,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU and UK approve plan to delay EV tariffs",
+      "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 15:29:39 GMT",
+      "scrape_timestamp": "2026-12-21T16:02:30.598437+00:00",
+      "content": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU sends officials to aid Serbia arms factory blast inquiry",
+      "link": "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 15:10:02 GMT",
+      "scrape_timestamp": "2026-12-21T16:02:30.798619+00:00",
+      "content": "Authorities investigate explosions that destroyed Barič site and killed 16 people",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T15:03:07.517315+00:00",
+  "last_updated": "2026-12-21T16:02:46.801332+00:00",
   "metadata": {
-    "total_runs": 3922,
+    "total_runs": 3923,
     "sources": [
       "Financial Times"
     ],
