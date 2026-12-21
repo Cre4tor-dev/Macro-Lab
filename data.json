@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Russian spies attacked UK energy sector this summer, says Burnham",
-      "link": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 07:00:08 GMT",
-      "scrape_timestamp": "2026-12-14T07:14:15.646215+00:00",
-      "content": "Cyber operation linked to Russia’s FSB security service marks a rise in Moscow’s hybrid warfare campaign against Britain",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Key Nvidia China partner cuts financial backing for chip purchases",
-      "link": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 06:28:40 GMT",
-      "scrape_timestamp": "2026-12-14T07:14:15.846389+00:00",
-      "content": "Server supplier H3C halves credit guarantee for subsidiaries’ orders as companies prepare for tighter US controls",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK watchdog blocks £2bn broadband merger",
       "link": "https://www.ft.com/content/f91f92bd-ec29-43ab-aeb1-a3c0bf9e701f",
       "published_date": "Mon, 14 Dec 2026 07:57:57 GMT",
@@ -73,17 +51,6 @@
       "published_date": "Mon, 14 Dec 2026 09:35:25 GMT",
       "scrape_timestamp": "2026-12-14T11:03:20.885661+00:00",
       "content": "Plan to end tax relief on vacant commercial properties will drive up the cost of doing business, not revitalise shopping thoroughfares",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Markets are not scared enough",
-      "link": "https://www.ft.com/content/3bac88d9-d504-4993-a8c6-8f86d4f58540?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 06:30:09 GMT",
-      "scrape_timestamp": "2026-12-14T12:04:25.798305+00:00",
-      "content": "Fear is spreading but capitulation is a ways off",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3917,9 +3884,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T06:06:24.076326+00:00",
+  "last_updated": "2026-12-21T07:02:59.437813+00:00",
   "metadata": {
-    "total_runs": 3913,
+    "total_runs": 3914,
     "sources": [
       "Financial Times"
     ],
