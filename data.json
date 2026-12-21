@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Israel’s Eisenkot sets up inquiry into October 7 security failures",
-      "link": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 10:44:53 GMT",
-      "scrape_timestamp": "2026-12-14T11:03:20.084649+00:00",
-      "content": "New government pushes ahead with probe into lapses that preceded Hamas attack following years of resistance by Netanyahu",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "EU calls for ‘terrorism’ probe into Serbia arms factory blast",
       "link": "https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 11:54:28 GMT",
@@ -3893,11 +3882,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kering chief Luca de Meo backtracks on criticism of Gucci staff",
+      "link": "https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 10:43:02 GMT",
+      "scrape_timestamp": "2026-12-21T11:02:28.374791+00:00",
+      "content": "De Meo tells staff he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kering writes down stake in Valentino",
+      "link": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 10:29:57 GMT",
+      "scrape_timestamp": "2026-12-21T11:02:28.574985+00:00",
+      "content": "Gucci owner will review valuation of its option to buy the rest of the Italian fashion label",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T10:02:50.247895+00:00",
+  "last_updated": "2026-12-21T11:02:45.809957+00:00",
   "metadata": {
-    "total_runs": 3917,
+    "total_runs": 3918,
     "sources": [
       "Financial Times"
     ],
