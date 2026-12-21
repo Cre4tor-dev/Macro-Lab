@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nscale executive accused of stealing trade secrets from rival",
-      "link": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 16:45:47 GMT",
-      "scrape_timestamp": "2026-12-14T17:03:03.759207+00:00",
-      "content": "Lawsuit filed by Applied Digital accused UK neocloud’s chief revenue officer of ‘ongoing corporate espionage’ after leaving competitor",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham targets linking of EU and UK electricity markets",
       "link": "https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 17:35:47 GMT",
@@ -3871,11 +3860,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The woeful role of AI in Britain’s 10-year plan",
+      "link": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
+      "published_date": "Mon, 21 Dec 2026 13:37:48 GMT",
+      "scrape_timestamp": "2026-12-21T17:02:16.918810+00:00",
+      "content": "Andy Burnham may have changed his mind about its importance, but he hasn’t gone far enough",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T16:02:46.801332+00:00",
+  "last_updated": "2026-12-21T17:02:35.140019+00:00",
   "metadata": {
-    "total_runs": 3923,
+    "total_runs": 3924,
     "sources": [
       "Financial Times"
     ],
