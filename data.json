@@ -2,72 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "AI-powered hacking tools behind recent surge in attacks",
-      "link": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 13:00:05 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:26.159754+00:00",
-      "content": "Senior executives warn wave of incidents beginning in November is ‘just the prelude’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
-      "link": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 13:00:05 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:26.359906+00:00",
-      "content": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How Eisenkot can turn the page on Israel’s Netanyahu era",
-      "link": "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 12:59:41 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:26.560081+00:00",
-      "content": "Progress on peace with the Palestinians cannot be put into the ‘too difficult’ basket",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "In praise of pointless diplomacy",
-      "link": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
-      "published_date": "Mon, 14 Dec 2026 12:52:15 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:26.760231+00:00",
-      "content": "‘Nothing burger’ summits can help to build trust — and four US-China leader-level meetings in a year is unprecedented",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The trade disasters of 2026 that just didn’t happen",
-      "link": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 12:31:06 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:26.960417+00:00",
-      "content": "The constitutional crises, global food calamities and US-Canada trade wars notable by their absence this year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "One Day — David Nicholls’ will-they-won’t-they duo get the musical treatment",
-      "link": "https://www.ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 12:23:23 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:27.160596+00:00",
-      "content": "The bestselling novel has already been adapted into a film and a Netflix series — now it’s a heartwarming production at London’s Garrick Theatre",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "North Sea oil is now in the hands of the B-team",
       "link": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 14:45:07 GMT",
@@ -3882,11 +3816,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Trump presidency could implode",
+      "link": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 12:13:20 GMT",
+      "scrape_timestamp": "2026-12-21T13:02:49.625788+00:00",
+      "content": "His control of the Republican Party is slipping away",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
+      "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 11:12:20 GMT",
+      "scrape_timestamp": "2026-12-21T13:02:50.426728+00:00",
+      "content": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How did my 2026 predictions do?",
+      "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 12:31:02 GMT",
+      "scrape_timestamp": "2026-12-21T13:02:51.346725+00:00",
+      "content": "Trump’s stalled tariff campaign, China’s lasting export dependence and the elusive middle-power alliance",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mother Russia — a post-Soviet caper of surveillance and small-time crime",
+      "link": "https://www.ft.com/content/c040ed99-9417-4ace-8f52-666ca5e7d127?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 12:30:02 GMT",
+      "scrape_timestamp": "2026-12-21T13:02:51.546890+00:00",
+      "content": "Lauren Yee’s comedy offers a light-hearted take on the chaos of early 1990s Russia in a smart, funny chamber piece at London’s Hampstead Theatre",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Year in a word: Cockroaches",
+      "link": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 11:23:48 GMT",
+      "scrape_timestamp": "2026-12-21T13:02:51.947280+00:00",
+      "content": "A snide comment spawned a protest movement in India",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
+      "link": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 11:20:25 GMT",
+      "scrape_timestamp": "2026-12-21T13:02:52.147523+00:00",
+      "content": "Member states unable to agree on local content and emissions rules",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T12:04:04.498166+00:00",
+  "last_updated": "2026-12-21T13:03:08.229696+00:00",
   "metadata": {
-    "total_runs": 3919,
+    "total_runs": 3920,
     "sources": [
       "Financial Times"
     ],
