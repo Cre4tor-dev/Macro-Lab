@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-21 00:06 UTC</title>
+  <title>Macro Lab — 2026-12-21 01:07 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,15 +130,15 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-21 00:06 UTC<br>Seuil alerte: 5.0 · 63 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-21 01:07 UTC<br>Seuil alerte: 5.0 · 64 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">358</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">359</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">63</div></div>
-    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.4</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">64</div></div>
+    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.5</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
 
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (358 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (359 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="23.28" data-date="2026-12-16" data-themes="war_conflict,geopolitical_shock" data-text="tackling the global energy affordability challenge war in the middle east and the ongoing russian invasion of ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-covid rebound">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1270,6 +1270,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-18">Fri, 18 Dec 2026 06:30:02</time>
     <span class="kw-hint">🔑 inflation, volatility</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="5.38" data-date="2026-12-21" data-themes="" data-text="has australia’s economic luck finally run out? inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 5.38 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: interest rate, inflation">5.4 <sup>ℹ</sup></span>
+    
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1" target="_blank" rel="noopener">Has Australia’s economic luck finally run out?</a></h3>
+  <p class="preview card-detail">Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-21">Mon, 21 Dec 2026 00:40:10</time>
+    <span class="kw-hint">🔑 interest rate, inflation</span>
   </div>
 </article>
 <article class="card card-alert" data-score="5.14" data-date="2026-12-15" data-themes="" data-text="burnham denies weakening british support for ukraine uk prime minister confirms commitment to kyiv after boris johnson’s claim of ‘catastrophic’ shift in policy">
@@ -5599,7 +5613,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-15", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21"],
     datasets: [{
-      data: [63, 67, 62, 60, 20, 28, 0],
+      data: [63, 67, 62, 60, 20, 28, 1],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,

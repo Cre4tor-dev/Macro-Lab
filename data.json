@@ -3937,11 +3937,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Has Australia’s economic luck finally run out?",
+      "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 00:40:10 GMT",
+      "scrape_timestamp": "2026-12-21T01:06:54.658590+00:00",
+      "content": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T00:06:35.871979+00:00",
+  "last_updated": "2026-12-21T01:07:13.350288+00:00",
   "metadata": {
-    "total_runs": 3907,
+    "total_runs": 3908,
     "sources": [
       "Financial Times"
     ],
