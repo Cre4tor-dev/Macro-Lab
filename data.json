@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Judge throws out second case against James Comey",
-      "link": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 21:50:11 GMT",
-      "scrape_timestamp": "2026-12-14T22:03:06.395986+00:00",
-      "content": "Former FBI director has been pursued by the Department of Justice after clashing with Trump",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Oracle announces early completion of OpenAI data centre",
-      "link": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 21:29:22 GMT",
-      "scrape_timestamp": "2026-12-14T22:03:06.596144+00:00",
-      "content": "Database group reports better than expected revenue in the latest quarter, pushing shares higher",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: European leaders and Vladimir Putin trade barbs at G20",
-      "link": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 21:43:07 GMT",
-      "scrape_timestamp": "2026-12-14T23:02:54.836977+00:00",
-      "content": "Also in today’s newsletter: Japan’s Sanae Takaichi pushes through food tax cut and key Nvidia China partner cuts financing for chip purchases",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
       "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 23:13:48 GMT",
@@ -3794,11 +3761,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 21:40:20 GMT",
+      "scrape_timestamp": "2026-12-21T22:02:18.199633+00:00",
+      "content": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T21:02:50.089142+00:00",
+  "last_updated": "2026-12-21T22:02:36.939769+00:00",
   "metadata": {
-    "total_runs": 3928,
+    "total_runs": 3929,
     "sources": [
       "Financial Times"
     ],
