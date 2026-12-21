@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
-      "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 20:11:51 GMT",
-      "scrape_timestamp": "2026-12-14T21:03:06.277393+00:00",
-      "content": "Russian president’s hardline comments condemned by European leaders",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Judge throws out second case against James Comey",
       "link": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 21:50:11 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Mon, 14 Dec 2026 21:29:22 GMT",
       "scrape_timestamp": "2026-12-14T22:03:06.596144+00:00",
       "content": "Database group reports better than expected revenue in the latest quarter, pushing shares higher",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "$11bn deal exposes battle to consolidate chip supply chain",
-      "link": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 21:00:07 GMT",
-      "scrape_timestamp": "2026-12-14T22:03:07.784477+00:00",
-      "content": "Critics say JSR’s acquisition by Mitsui Chemicals risks squandering Japan’s lead in next-generation semiconductor technology",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3818,9 +3796,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T20:02:40.009838+00:00",
+  "last_updated": "2026-12-21T21:02:50.089142+00:00",
   "metadata": {
-    "total_runs": 3927,
+    "total_runs": 3928,
     "sources": [
       "Financial Times"
     ],
