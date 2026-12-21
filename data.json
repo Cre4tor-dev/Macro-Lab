@@ -24,39 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Can the US and Europe make each other great again?",
-      "link": "https://www.ft.com/content/4818fbc8-e0ec-445f-92be-2c1d0670723a?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 14:00:05 GMT",
-      "scrape_timestamp": "2026-12-14T15:03:22.363053+00:00",
-      "content": "Both have struggled to reach a consensus about how to deal with Chinese mercantilism",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
-      "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 13:20:58 GMT",
-      "scrape_timestamp": "2026-12-14T15:03:22.563268+00:00",
-      "content": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Billionaires face a backlash in America. Will that influence judges?",
-      "link": "https://www.ft.com/content/117d5451-1586-4e11-8fb5-99f31d94989d?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 13:17:18 GMT",
-      "scrape_timestamp": "2026-12-14T15:03:22.763454+00:00",
-      "content": "Delaware lawsuit against founders of software group Cloudflare will provide test of whether legal views are changing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump to address world leaders at G20 in Miami",
       "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 15:34:53 GMT",
@@ -3884,9 +3851,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T13:03:08.229696+00:00",
+  "last_updated": "2026-12-21T14:02:54.834252+00:00",
   "metadata": {
-    "total_runs": 3920,
+    "total_runs": 3921,
     "sources": [
       "Financial Times"
     ],
