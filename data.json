@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Labour misunderstands the challenges facing the high street",
-      "link": "https://www.ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 09:35:25 GMT",
-      "scrape_timestamp": "2026-12-14T11:03:20.885661+00:00",
-      "content": "Plan to end tax relief on vacant commercial properties will drive up the cost of doing business, not revitalise shopping thoroughfares",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "EU calls for ‘terrorism’ probe into Serbia arms factory blast",
       "link": "https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 11:54:28 GMT",
@@ -3893,11 +3882,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+      "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 09:23:21 GMT",
+      "scrape_timestamp": "2026-12-21T10:02:33.531002+00:00",
+      "content": "Ten-day suspension at Los Bronces comes after intervention by environmental regulator",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T09:03:19.809374+00:00",
+  "last_updated": "2026-12-21T10:02:50.247895+00:00",
   "metadata": {
-    "total_runs": 3916,
+    "total_runs": 3917,
     "sources": [
       "Financial Times"
     ],
