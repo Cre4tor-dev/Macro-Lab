@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
-      "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 04:16:25 GMT",
-      "scrape_timestamp": "2026-12-14T05:03:27.016671+00:00",
-      "content": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The local lawmakers reining in AI",
-      "link": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:29.570727+00:00",
-      "content": "Trump opposes robust regulation. Statehouses are stepping it up",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "China keeps disappointing even the pessimists",
-      "link": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:19 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:29.770826+00:00",
-      "content": "The world’s worst-performing major stock market reveals a lot about the country’s problems",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "SoftBank bet the house on AI. Now its gamble is under threat",
-      "link": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:29.970923+00:00",
-      "content": "Collapsing share prices and credit market warning signs are forcing Masayoshi Son’s Japanese investment group on to the defensive",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
-      "link": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:30.771298+00:00",
-      "content": "Big lenders bet that tech sell-off has run its course with bullish forecasts",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Australia’s biggest retailer takes A$180mn sales hit from cyber attacks",
       "link": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 06:03:35 GMT",
@@ -95,72 +40,6 @@
       "published_date": "Mon, 14 Dec 2026 05:30:08 GMT",
       "scrape_timestamp": "2026-12-14T06:07:32.013112+00:00",
       "content": "The FT’s guide on what to look out for on December 17",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Pipeline politics weigh on Carney’s plans for Canada’s oil sands",
-      "link": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:19 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:32.413299+00:00",
-      "content": "Prime minister faces strong opposition to his push to turbocharge country’s fossil fuel industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Weaker oil prices and pay outlook reduce prospect of BoE rate rise",
-      "link": "https://www.ft.com/content/13aea75a-e02a-41df-8ecd-f671c65c34e2?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:19 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:32.813469+00:00",
-      "content": "Easing inflationary pressures leave policymakers divided over need for further tightening",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Raise a glass to London’s hyper-specialised wine bar scene",
-      "link": "https://www.ft.com/content/16e54732-77e1-460a-9d4b-53c529ec91ae",
-      "published_date": "Mon, 14 Dec 2026 05:00:11 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:33.013562+00:00",
-      "content": "Instead of overwhelming customers with choice, some of the city’s most interesting drinking spots are focusing on the best of a particular place or group of producers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Most UK utilities yet to start critical cyber defence work",
-      "link": "https://www.ft.com/content/46b416bf-d005-4b75-82b4-b4402f62abb1?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:33.413755+00:00",
-      "content": "New warnings about AI cracking encryption have put a spotlight on the sector’s vulnerabilities",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How a sex scandal emboldened Austria’s far right",
-      "link": "https://www.ft.com/content/35b5edb7-e2e0-435e-9ec5-649d782dbb26?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:34.014035+00:00",
-      "content": "The Freedom Party’s campaign against public broadcaster ORF showcases its ability to set the political agenda from opposition",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "What to expect from the Miami G20",
-      "link": "https://www.ft.com/content/d2528c29-74e6-449d-a241-98f4a6f61bb7?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 05:00:00 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:34.214134+00:00",
-      "content": "US President Donald Trump will hold court at his Doral golf course as his standing is at a low point",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3939,9 +3818,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T04:03:14.597390+00:00",
+  "last_updated": "2026-12-21T05:03:04.829077+00:00",
   "metadata": {
-    "total_runs": 3911,
+    "total_runs": 3912,
     "sources": [
       "Financial Times"
     ],
