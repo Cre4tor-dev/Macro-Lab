@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
-      "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 03:57:25 GMT",
-      "scrape_timestamp": "2026-12-14T04:03:21.142669+00:00",
-      "content": "Comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
       "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 04:16:25 GMT",
@@ -3937,11 +3926,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
+      "link": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 03:31:09 GMT",
+      "scrape_timestamp": "2026-12-21T04:02:55.765725+00:00",
+      "content": "More than 200 properties, dozens of cars and cash recovered from international gang that funnelled $2.3bn through city-state",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T03:03:12.749539+00:00",
+  "last_updated": "2026-12-21T04:03:14.597390+00:00",
   "metadata": {
-    "total_runs": 3910,
+    "total_runs": 3911,
     "sources": [
       "Financial Times"
     ],
