@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "North Sea oil is now in the hands of the B-team",
-      "link": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 14:45:07 GMT",
-      "scrape_timestamp": "2026-12-14T15:03:21.962656+00:00",
-      "content": "After BP’s deal with Serica, the second line-up has a chance to outperform the big guns",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham must avoid the consensus trap on social care",
-      "link": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 14:36:21 GMT",
-      "scrape_timestamp": "2026-12-14T15:03:22.162850+00:00",
-      "content": "The proposed new National Care Service must be set up this parliament",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump to address world leaders at G20 in Miami",
       "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 15:34:53 GMT",
@@ -3849,11 +3827,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+      "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 13:38:00 GMT",
+      "scrape_timestamp": "2026-12-21T15:02:50.160523+00:00",
+      "content": "Natural gas futures have fallen by a third since late October",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How should Democrats re-engage with the world?",
+      "link": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 14:00:02 GMT",
+      "scrape_timestamp": "2026-12-21T15:02:50.903834+00:00",
+      "content": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK protests to Saudi Arabia after rape allegations against diplomats",
+      "link": "https://www.ft.com/content/3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 12:46:19 GMT",
+      "scrape_timestamp": "2026-12-21T15:02:51.104105+00:00",
+      "content": "Pair reported to have left UK after two incidents reported on same day in October",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T14:02:54.834252+00:00",
+  "last_updated": "2026-12-21T15:03:07.517315+00:00",
   "metadata": {
-    "total_runs": 3921,
+    "total_runs": 3922,
     "sources": [
       "Financial Times"
     ],
