@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Australia’s biggest retailer takes A$180mn sales hit from cyber attacks",
-      "link": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 06:03:35 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:31.412834+00:00",
-      "content": "Multiple hacks come as PM Anthony Albanese says humans must remain in control of AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Putin’s virtual return to the G20 poses dilemmas for Europe",
-      "link": "https://www.ft.com/content/8b8464dc-6411-4d90-8bc0-f54f1ef87fb1?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 06:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:31.612927+00:00",
-      "content": "Also in this newsletter: Political bickering for Spain’s incoming prime minister",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How rating agencies raised grades",
-      "link": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 06:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:31.813019+00:00",
-      "content": "Plus, Hong Kong lures hedge funds, that vital number and Mozart at Covent Garden",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "MPR preview: Bank of England’s December meeting",
-      "link": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
-      "published_date": "Mon, 14 Dec 2026 05:30:08 GMT",
-      "scrape_timestamp": "2026-12-14T06:07:32.013112+00:00",
-      "content": "The FT’s guide on what to look out for on December 17",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
-      "link": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 06:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T07:14:15.198090+00:00",
-      "content": "Financial Stability Board presents plan to collect data on leveraged trades seen as key risk to financial system",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Russian spies attacked UK energy sector this summer, says Burnham",
       "link": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 07:00:08 GMT",
@@ -73,17 +18,6 @@
       "published_date": "Mon, 14 Dec 2026 06:28:40 GMT",
       "scrape_timestamp": "2026-12-14T07:14:15.846389+00:00",
       "content": "Server supplier H3C halves credit guarantee for subsidiaries’ orders as companies prepare for tighter US controls",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Hyperscaler valuations are not OK",
-      "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
-      "published_date": "Mon, 14 Dec 2026 06:00:10 GMT",
-      "scrape_timestamp": "2026-12-14T08:03:48.794974+00:00",
-      "content": "The depreciation illusion that suppresses big-tech’s PE ratios",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3816,11 +3750,176 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+      "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:04.949832+00:00",
+      "content": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The new age of every nation for itself",
+      "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:05.150025+00:00",
+      "content": "Force, not argument, counts in today’s opaque G2 world",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Act now to avoid an AI sudden stop to the economy",
+      "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:05.550414+00:00",
+      "content": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+      "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:05.750655+00:00",
+      "content": "Development for Anthropic in West Virginia has been held up amid financing and environmental troubles",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "EU to review free trade agreements to root out hidden barriers",
+      "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:06.151138+00:00",
+      "content": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Will the New South continue to surge?",
+      "link": "https://www.ft.com/content/69229088-763a-4028-9b07-c438525f9126?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:07.310053+00:00",
+      "content": "An economic boom helped Democrats win midterm races across the region — now they have to figure out how to keep their states growing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Being good at being prime minister is not enough",
+      "link": "https://www.ft.com/content/ea62d074-a81f-4818-9b81-02062a988a57",
+      "published_date": "Mon, 21 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:07.910656+00:00",
+      "content": "Comparing Burnham to Cameron offers interesting lessons on the limits of easy performance in the role",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What’s going on at Number 10 North?",
+      "link": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:08.110897+00:00",
+      "content": "UK government’s operation in Manchester has focused on devolution and brought familiarity to Burnham, but staffing and conceptual challenges remain",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "One-share-one-vote is a luxury EU airlines can’t easily afford",
+      "link": "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:08.311183+00:00",
+      "content": "Limiting who can provide capital raises the industry’s costs at a time when business is already tough",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
+      "link": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:08.511401+00:00",
+      "content": "Much-vaunted efforts to deepen ties with US in digital sector have run into sand, says BritishAmerican Business",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
+      "link": "https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:08.711597+00:00",
+      "content": "Move to support Coventry hub comes as government aims to shift production of homegrown battery cells away from use in EVs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Obsessed with . . . chips: where to find London’s finest",
+      "link": "https://www.ft.com/content/62a43ab3-b16c-4129-8f17-be3b5dc11a2f?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:09.312318+00:00",
+      "content": "In praise of the humble potato, sliced and fried — and the restaurants across the capital that more than do it justice",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Influencers under pressure to attract older fans ahead of UK social media ban",
+      "link": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+      "published_date": "Mon, 21 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:09.512662+00:00",
+      "content": "Content creators’ incomes are likely to be hit when new rules blocking under-16s come into force",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cristina Kirchner’s living ‘ghost’ haunts Argentina’s left",
+      "link": "https://www.ft.com/content/eae8a882-13b4-4cac-b6c2-022131b9f544?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:09.712888+00:00",
+      "content": "Influential Peronist’s political ban creates leadership crisis for Javier Milei’s opponents",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Christmas style under the sun",
+      "link": "https://www.ft.com/content/7ceb57e0-041a-4e8f-88df-3a20eda22eec",
+      "published_date": "Mon, 21 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-21T06:06:09.913112+00:00",
+      "content": "Luxury markets in warmer climates are challenging fashion to rethink its approach to festive dressing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T05:03:04.829077+00:00",
+  "last_updated": "2026-12-21T06:06:24.076326+00:00",
   "metadata": {
-    "total_runs": 3912,
+    "total_runs": 3913,
     "sources": [
       "Financial Times"
     ],
