@@ -2,55 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham targets linking of EU and UK electricity markets",
-      "link": "https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 17:35:47 GMT",
-      "scrape_timestamp": "2026-12-14T18:03:28.000769+00:00",
-      "content": "Prime minister signals next priorities for closer co-operation, but Brussels says progress is conditional on tuition fee deal",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Jeep-owner Stellantis to idle North American production in early 2027",
-      "link": "https://www.ft.com/content/f050aa90-db6b-46ee-8e19-a9e53116d6d9?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 17:30:28 GMT",
-      "scrape_timestamp": "2026-12-14T18:03:28.200932+00:00",
-      "content": "Carmaker struggles with unsold vehicles piling up at dealerships as more Americans are priced out of the market",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham refuses to back down in opposing UAE’s UN candidate",
-      "link": "https://www.ft.com/content/74a28695-9352-4999-96d9-6e66970143a9?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 17:27:25 GMT",
-      "scrape_timestamp": "2026-12-14T18:03:28.401121+00:00",
-      "content": "Race to succeed António Guterres as secretary-general has become embroiled in power politics",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Wall Street banks bullish on Anthropic as quiet period ends",
       "link": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 18:30:36 GMT",
       "scrape_timestamp": "2026-12-14T19:02:53.600875+00:00",
       "content": "A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump Media group’s merger with nuclear fusion company approved",
-      "link": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 17:52:19 GMT",
-      "scrape_timestamp": "2026-12-14T19:02:55.402579+00:00",
-      "content": "Lossmaking companies to merge in bid to commercialise reaction that powers the Sun in latest pivot for the entity behind Truth Social",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3873,9 +3829,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T17:02:35.140019+00:00",
+  "last_updated": "2026-12-21T18:02:55.154551+00:00",
   "metadata": {
-    "total_runs": 3924,
+    "total_runs": 3925,
     "sources": [
       "Financial Times"
     ],
