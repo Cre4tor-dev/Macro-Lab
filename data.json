@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK watchdog blocks £2bn broadband merger",
-      "link": "https://www.ft.com/content/f91f92bd-ec29-43ab-aeb1-a3c0bf9e701f",
-      "published_date": "Mon, 14 Dec 2026 07:57:57 GMT",
-      "scrape_timestamp": "2026-12-14T08:03:51.594969+00:00",
-      "content": "CMA says proposed combination of Netomnia and Nexfibre would substantially weaken competition",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Indian court rejects Volkswagen’s challenge to $1.2bn tax bill",
       "link": "https://www.ft.com/content/28f8f878-cea1-496b-8c9a-0efcfd03852f?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 08:08:43 GMT",
@@ -3882,11 +3871,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Imperial Brands receives fourth takeover offer",
+      "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 07:49:29 GMT",
+      "scrape_timestamp": "2026-12-21T08:03:59.559054+00:00",
+      "content": "Altria and Japan Tobacco submit bid of £38.50 a share in cash, up from £38 last week",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Dealing with the stronger dollar",
+      "link": "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 06:30:02 GMT",
+      "scrape_timestamp": "2026-12-21T08:04:00.195599+00:00",
+      "content": "You can’t beat it, so you’d better hedge it",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FT journalists pick their favourite non-FT articles of 2026",
+      "link": "https://www.ft.com/content/3ea0ff6a-23e1-415e-9b4b-a48f07b3dfbf",
+      "published_date": "Mon, 21 Dec 2026 06:00:03 GMT",
+      "scrape_timestamp": "2026-12-21T08:04:00.395767+00:00",
+      "content": "Stories from beyond the pale pink",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T07:02:59.437813+00:00",
+  "last_updated": "2026-12-21T08:04:16.799652+00:00",
   "metadata": {
-    "total_runs": 3914,
+    "total_runs": 3915,
     "sources": [
       "Financial Times"
     ],
