@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "EU calls for ‘terrorism’ probe into Serbia arms factory blast",
-      "link": "https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 11:54:28 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:25.247821+00:00",
-      "content": "Destruction of Prva Iskra explosives facility south-west of Belgrade leaves Europe with diminished supplies for defence industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "AI-powered hacking tools behind recent surge in attacks",
       "link": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
       "published_date": "Mon, 14 Dec 2026 13:00:05 GMT",
@@ -73,17 +62,6 @@
       "published_date": "Mon, 14 Dec 2026 12:23:23 GMT",
       "scrape_timestamp": "2026-12-14T13:03:27.160596+00:00",
       "content": "The bestselling novel has already been adapted into a film and a Netflix series — now it’s a heartwarming production at London’s Garrick Theatre",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The world’s best bar is now in Hong Kong",
-      "link": "https://www.ft.com/content/ad6944ab-31c7-444e-8236-b2ae1d65eddc?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 11:58:22 GMT",
-      "scrape_timestamp": "2026-12-14T13:03:27.360752+00:00",
-      "content": "According to voters of the international ‘50 Best’ list, there is nowhere as good as Bar Leone",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3906,9 +3884,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T11:02:45.809957+00:00",
+  "last_updated": "2026-12-21T12:04:04.498166+00:00",
   "metadata": {
-    "total_runs": 3918,
+    "total_runs": 3919,
     "sources": [
       "Financial Times"
     ],
