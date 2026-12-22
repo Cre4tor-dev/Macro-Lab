@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Whoever masters AI phobia will succeed Trump",
-      "link": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 12:03:27 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:20.036443+00:00",
-      "content": "No one in US politics has yet found a vocabulary to channel the public’s anxieties about the technology",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "IMF to approve fresh funding for Ukraine",
-      "link": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 11:49:03 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:20.437085+00:00",
-      "content": "Fund secures enough pledges from Kyiv’s international partners to proceed with new $1.6bn of loans",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
       "link": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 12:34:00 GMT",
@@ -40,17 +18,6 @@
       "published_date": "Tue, 15 Dec 2026 12:30:08 GMT",
       "scrape_timestamp": "2026-12-15T13:03:21.954647+00:00",
       "content": "US president’s aggressive moves amounted to nothing and he is out of ammunition",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India’s top court asks government for Air India crash report",
-      "link": "https://www.ft.com/content/87b6050f-ad26-45c4-859d-98ab80e9c55d?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 11:13:01 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:22.555225+00:00",
-      "content": "Lawyers representing pilot’s father ask Supreme Court to review findings to prevent leaks",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3739,11 +3706,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "European bank stocks set for worst year since 2022",
+      "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 11:00:03 GMT",
+      "scrape_timestamp": "2026-12-22T12:03:09.866049+00:00",
+      "content": "Concerns over rising public debt and AI cyber risk weigh on sector",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s ‘most consequential accomplishment’: a new US judicial order",
+      "link": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 11:00:03 GMT",
+      "scrape_timestamp": "2026-12-22T12:03:10.402588+00:00",
+      "content": "The president has installed more than 300 federal judges, many of whom will be on the bench for decades",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T11:02:46.143766+00:00",
+  "last_updated": "2026-12-22T12:03:29.537925+00:00",
   "metadata": {
-    "total_runs": 3942,
+    "total_runs": 3943,
     "sources": [
       "Financial Times"
     ],
