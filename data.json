@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Nvidia’s weak governance should act as a warning",
-      "link": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
-      "published_date": "Tue, 15 Dec 2026 16:00:03 GMT",
-      "scrape_timestamp": "2026-12-15T18:03:42.422083+00:00",
-      "content": "If tech founders were sensible, they would give up controlling shares and urge regulators to protect companies from themselves",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
       "link": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 17:11:47 GMT",
@@ -3739,11 +3728,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Spanish court upholds Andrea Orcel’s Santander payout claim",
+      "link": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 15:08:52 GMT",
+      "scrape_timestamp": "2026-12-22T16:02:38.357076+00:00",
+      "content": "Lender ordered to pay Italian banker €41mn in ruling that concludes seven-year legal battle",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chile files criminal complaint against Anglo staff over water pollution crisis",
+      "link": "https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 15:31:44 GMT",
+      "scrape_timestamp": "2026-12-22T16:02:39.250142+00:00",
+      "content": "Spills from Los Bronces mine have stirred public anger in capital city of the world’s largest copper producer",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T15:02:53.057238+00:00",
+  "last_updated": "2026-12-22T16:02:58.433890+00:00",
   "metadata": {
-    "total_runs": 3946,
+    "total_runs": 3947,
     "sources": [
       "Financial Times"
     ],
