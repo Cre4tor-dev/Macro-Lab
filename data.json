@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Winning streak for US banks fades as threats to lenders’ profits mount",
-      "link": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 11:00:07 GMT",
-      "scrape_timestamp": "2026-12-15T12:03:54.730952+00:00",
-      "content": "KBW Bank Index slides 22% since August peak as fears rise over higher interest rates and cyber risks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Whoever masters AI phobia will succeed Trump",
       "link": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 12:03:27 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Tue, 15 Dec 2026 11:49:03 GMT",
       "scrape_timestamp": "2026-12-15T13:03:20.437085+00:00",
       "content": "Fund secures enough pledges from Kyiv’s international partners to proceed with new $1.6bn of loans",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham denies weakening British support for Ukraine",
-      "link": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 10:37:24 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:20.637300+00:00",
-      "content": "UK prime minister confirms commitment to Kyiv after Boris Johnson’s claim of ‘catastrophic’ shift in policy",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -73,28 +51,6 @@
       "published_date": "Tue, 15 Dec 2026 11:13:01 GMT",
       "scrape_timestamp": "2026-12-15T13:03:22.555225+00:00",
       "content": "Lawyers representing pilot’s father ask Supreme Court to review findings to prevent leaks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "BlackRock-backed US utility seeks 18% rate rise after price freeze expires",
-      "link": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 11:00:07 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:22.755482+00:00",
-      "content": "Minnesota Power filed request day after expiry of moratorium imposed as a condition of its $6.2bn takeover",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US probes food and agricultural producers over surging prices",
-      "link": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 11:00:07 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:22.955652+00:00",
-      "content": "Republicans are under pressure to make groceries cheaper, but few believe the actions will have an impact",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3739,11 +3695,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Italy’s left agrees platform to challenge Meloni",
+      "link": "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 10:21:27 GMT",
+      "scrape_timestamp": "2026-12-22T11:02:26.435789+00:00",
+      "content": "Agreement to present united front against PM in next year’s election marks breakthrough for fragmented opposition",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chip stocks fall on US export curbs",
+      "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 10:43:10 GMT",
+      "scrape_timestamp": "2026-12-22T11:02:27.689081+00:00",
+      "content": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Reckitt shares slide on China social media advertising warning",
+      "link": "https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 10:05:59 GMT",
+      "scrape_timestamp": "2026-12-22T11:02:28.489817+00:00",
+      "content": "London-listed maker of Durex and Strepsils says tighter restrictions dented revenues in the country",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "HMRC reprimanded for data breach affecting 8.5mn people",
+      "link": "https://www.ft.com/content/4e1eb392-f647-40f2-bf91-380910eba245?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 09:37:08 GMT",
+      "scrape_timestamp": "2026-12-22T11:02:28.690011+00:00",
+      "content": "Reform UK accuses tax authority of a cover-up, despite data regulator concluding there was no duty to inform individuals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T10:02:53.215963+00:00",
+  "last_updated": "2026-12-22T11:02:46.143766+00:00",
   "metadata": {
-    "total_runs": 3941,
+    "total_runs": 3942,
     "sources": [
       "Financial Times"
     ],
