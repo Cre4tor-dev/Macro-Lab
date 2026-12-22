@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "South Korea takes on ChatGPT with its own free AI service",
-      "link": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 07:06:43 GMT",
-      "scrape_timestamp": "2026-12-15T08:03:48.556763+00:00",
-      "content": "Ministers want Modu AI to be ‘a friend . . . and a helper’ in everyday life amid battle to compete with US and China",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK wage growth slows over autumn",
-      "link": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 07:39:36 GMT",
-      "scrape_timestamp": "2026-12-15T09:03:38.936819+00:00",
-      "content": "Labour market snapshot comes ahead of Bank of England interest rate decision this week",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK regulator ditches £9.1bn car finance compensation scheme",
       "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 09:30:12 GMT",
@@ -3818,9 +3796,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T07:02:40.989629+00:00",
+  "last_updated": "2026-12-22T08:03:08.960780+00:00",
   "metadata": {
-    "total_runs": 3938,
+    "total_runs": 3939,
     "sources": [
       "Financial Times"
     ],
