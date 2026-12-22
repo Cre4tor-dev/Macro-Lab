@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The rise of the chip-dollar",
-      "link": "https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 06:30:07 GMT",
-      "scrape_timestamp": "2026-12-15T07:05:05.172854+00:00",
-      "content": "De-dollarisation, postponed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "South Korea takes on ChatGPT with its own free AI service",
       "link": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 07:06:43 GMT",
@@ -3794,11 +3783,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The sell-off in bank stocks",
+      "link": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 06:30:03 GMT",
+      "scrape_timestamp": "2026-12-22T07:02:22.510978+00:00",
+      "content": "Plus, more on the chip-dollar",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Best of FT Alphaville’s 2026",
+      "link": "https://www.ft.com/content/b4288dd8-068e-4fd8-81e8-8454514d7d6f",
+      "published_date": "Tue, 22 Dec 2026 06:00:03 GMT",
+      "scrape_timestamp": "2026-12-22T07:02:22.711071+00:00",
+      "content": "Come all ye faithful",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "ECB likely to raise rates again at start of the de Cos era",
+      "link": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+      "published_date": "Tue, 22 Dec 2026 05:30:03 GMT",
+      "scrape_timestamp": "2026-12-22T07:02:23.111255+00:00",
+      "content": "Read the December scenario by the FT’s Monetary Policy Radar team",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T06:04:32.056511+00:00",
+  "last_updated": "2026-12-22T07:02:40.989629+00:00",
   "metadata": {
-    "total_runs": 3937,
+    "total_runs": 3938,
     "sources": [
       "Financial Times"
     ],
