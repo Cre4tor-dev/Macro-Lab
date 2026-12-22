@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
-      "link": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 12:34:00 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:21.754434+00:00",
-      "content": "Carmaker will roll out assisted driving software after countries representing two-thirds of EU population vote in favour",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Fed independence triumphs over Trump",
-      "link": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 12:30:08 GMT",
-      "scrape_timestamp": "2026-12-15T13:03:21.954647+00:00",
-      "content": "US president’s aggressive moves amounted to nothing and he is out of ammunition",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump to meet Xi at G20 in Miami",
       "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 13:19:15 GMT",
@@ -3728,11 +3706,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The genius of being human",
+      "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 12:13:57 GMT",
+      "scrape_timestamp": "2026-12-22T13:02:29.875649+00:00",
+      "content": "AI can outcompute us, but it cannot match our moral wisdom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gucci staff vent anger over Demna’s Los Angeles move",
+      "link": "https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 11:44:16 GMT",
+      "scrape_timestamp": "2026-12-22T13:02:30.075809+00:00",
+      "content": "Employees hit out at creative director’s expensive relocation as struggling Italian fashion house slashes costs at home",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "When markets complicate life for policymakers",
+      "link": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 12:30:02 GMT",
+      "scrape_timestamp": "2026-12-22T13:02:30.989622+00:00",
+      "content": "Three lessons from three central bank meetings as the year draws to a close",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Northern Ireland nears budget deal after stand-off with London",
+      "link": "https://www.ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 12:04:58 GMT",
+      "scrape_timestamp": "2026-12-22T13:02:31.189801+00:00",
+      "content": "Finance minister urges executive parties to back offer of £1.5bn over three years, plus commitment to renegotiation on long-term funding",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T12:03:29.537925+00:00",
+  "last_updated": "2026-12-22T13:02:49.410414+00:00",
   "metadata": {
-    "total_runs": 3943,
+    "total_runs": 3944,
     "sources": [
       "Financial Times"
     ],
