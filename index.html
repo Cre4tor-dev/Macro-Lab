@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-22 03:03 UTC</title>
+  <title>Macro Lab — 2026-12-22 04:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-22 03:03 UTC<br>Seuil alerte: 5.0 · 60 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-22 04:03 UTC<br>Seuil alerte: 5.0 · 61 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">346</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">60</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">61</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.3</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -947,6 +947,20 @@
   <p class="preview card-detail">Furniture retailer’s expansion plans are its latest move to diversify away from large out-of-town warehouses</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-17">Thu, 17 Dec 2026 12:07:53</time>
+    <span class="kw-hint">🔑 war</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="7.65" data-date="2026-12-22" data-themes="war_conflict" data-text="bank of korea fights plan to move it out of seoul governor warns of threat to independence as lee jae myung’s government eyes ways to boost economic activity outside seoul">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 7.65 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war">7.7 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744" target="_blank" rel="noopener">Bank of Korea fights plan to move it out of Seoul</a></h3>
+  <p class="preview card-detail">Governor warns of threat to independence as Lee Jae Myung’s government eyes ways to boost economic activity outside Seoul</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-22">Tue, 22 Dec 2026 01:52:42</time>
     <span class="kw-hint">🔑 war</span>
   </div>
 </article>
@@ -2012,20 +2026,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-20">Sun, 20 Dec 2026 21:59:56</time>
     <span class="kw-hint">🔑 russia</span>
-  </div>
-</article>
-<article class="card" data-score="2.53" data-date="2026-12-15" data-themes="" data-text="the defence show open to the us, north korea and iran event in vietnam underscores ruling communist party’s deft balancing act as global geopolitical rivalries intensify">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 2.53 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: geopolitical">2.5 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1" target="_blank" rel="noopener">The defence show open to the US, North Korea and Iran</a></h3>
-  <p class="preview card-detail">Event in Vietnam underscores ruling Communist Party’s deft balancing act as global geopolitical rivalries intensify</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-15">Tue, 15 Dec 2026 03:06:19</time>
-    <span class="kw-hint">🔑 geopolitical</span>
   </div>
 </article>
 <article class="card" data-score="2.52" data-date="2026-12-15" data-themes="" data-text="trump’s triumphal arch is a matter of life or death, administration says justice department argues that 250ft-high project is a ‘military and national security emergency’">
@@ -5431,7 +5431,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22"],
     datasets: [{
-      data: [67, 62, 60, 20, 28, 43, 5],
+      data: [67, 62, 60, 20, 28, 43, 6],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -5445,7 +5445,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [32, 8, 1, 1, 1, 1, 1];
+const themeValues = [33, 8, 1, 1, 1, 1, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',

@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The defence show open to the US, North Korea and Iran",
-      "link": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 03:06:19 GMT",
-      "scrape_timestamp": "2026-12-15T04:03:33.739084+00:00",
-      "content": "Event in Vietnam underscores ruling Communist Party’s deft balancing act as global geopolitical rivalries intensify",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China’s economic activity falters in November",
       "link": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 04:15:18 GMT",
@@ -3805,11 +3794,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of Korea fights plan to move it out of Seoul",
+      "link": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744",
+      "published_date": "Tue, 22 Dec 2026 01:52:42 GMT",
+      "scrape_timestamp": "2026-12-22T04:02:52.890445+00:00",
+      "content": "Governor warns of threat to independence as Lee Jae Myung’s government eyes ways to boost economic activity outside Seoul",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T03:03:00.222392+00:00",
+  "last_updated": "2026-12-22T04:03:10.752667+00:00",
   "metadata": {
-    "total_runs": 3934,
+    "total_runs": 3935,
     "sources": [
       "Financial Times"
     ],
