@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
-      "link": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 19:45:11 GMT",
-      "scrape_timestamp": "2026-12-15T20:03:33.145035+00:00",
-      "content": "Justice department argues that 250ft-high project is a ‘military and national security emergency’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
       "link": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 20:18:51 GMT",
       "scrape_timestamp": "2026-12-15T21:03:21.948504+00:00",
       "content": "SNP administration says it would oppose the proposal to finance the broadcaster through a levy on council tax bills",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
-      "link": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 19:47:49 GMT",
-      "scrape_timestamp": "2026-12-15T21:03:22.148718+00:00",
-      "content": "Barrister for former official says Abuja ultimately wants to charge him over an alleged coup attempt in 2025",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK proposal to reduce EV target risks clash with Scotland, Wales and N Ireland",
-      "link": "https://www.ft.com/content/e55a7887-0280-4ea6-bdd3-0df68a28480b?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 19:17:02 GMT",
-      "scrape_timestamp": "2026-12-15T21:03:22.549206+00:00",
-      "content": "British government is expected to cut the mandate for electric car sales from 80% to 53% by 2030",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3739,11 +3706,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 19:00:15 GMT",
+      "scrape_timestamp": "2026-12-22T20:02:26.609351+00:00",
+      "content": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Diego Maradona medical team sentenced to prison for role in footballer’s death",
+      "link": "https://www.ft.com/content/e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 19:11:55 GMT",
+      "scrape_timestamp": "2026-12-22T20:02:29.240061+00:00",
+      "content": "Court convicts six people over crimes related to Argentine legend’s demise",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T19:02:39.621353+00:00",
+  "last_updated": "2026-12-22T20:02:46.470848+00:00",
   "metadata": {
-    "total_runs": 3950,
+    "total_runs": 3951,
     "sources": [
       "Financial Times"
     ],
