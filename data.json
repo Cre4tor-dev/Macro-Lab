@@ -2,83 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump to meet Xi at G20 in Miami",
-      "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 13:19:15 GMT",
-      "scrape_timestamp": "2026-12-15T14:03:03.291006+00:00",
-      "content": "Dinner will be the fourth meeting between the two presidents this year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "BP pledges to cut costs and borrowing in strategy overhaul",
-      "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 13:38:04 GMT",
-      "scrape_timestamp": "2026-12-15T14:03:03.691415+00:00",
-      "content": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK government scraps low-emissions hydrogen target",
-      "link": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 14:01:14 GMT",
-      "scrape_timestamp": "2026-12-15T15:03:10.966299+00:00",
-      "content": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was ‘misaligned’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Putin steals Trump’s thunder in Miami",
-      "link": "https://www.ft.com/content/b72c579c-a827-40da-ba04-028646159bb4?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 14:00:03 GMT",
-      "scrape_timestamp": "2026-12-15T15:03:11.166612+00:00",
-      "content": "Also in today’s newsletter: a Trump merger success and the winning streak for US banks fades",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Thames Water falls behind on critical infrastructure upgrades",
-      "link": "https://www.ft.com/content/b3f71542-b225-49a4-9b1a-b551458f5f6e?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 13:41:02 GMT",
-      "scrape_timestamp": "2026-12-15T15:03:11.366928+00:00",
-      "content": "Water regulator Ofwat says embattled utility is tackling a significant backlog of work",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Punting on a Santa rally?",
-      "link": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
-      "published_date": "Tue, 15 Dec 2026 13:39:08 GMT",
-      "scrape_timestamp": "2026-12-15T15:03:11.567158+00:00",
-      "content": "All I want for Christmas is equities",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK state pension may be too low due to pay data errors",
-      "link": "https://www.ft.com/content/b6ecc1ef-71db-4ef8-8a90-401f9779d58a?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 13:20:24 GMT",
-      "scrape_timestamp": "2026-12-15T15:03:11.767345+00:00",
-      "content": "ONS discloses possible ‘small understatement of recent earnings growth’, which means next April’s increase could be £26 a year lower than it should have been",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump-Xi bonhomie conceals deep US-China tensions",
       "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 16:04:23 GMT",
@@ -3752,9 +3675,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T13:02:49.410414+00:00",
+  "last_updated": "2026-12-22T14:02:51.695034+00:00",
   "metadata": {
-    "total_runs": 3944,
+    "total_runs": 3945,
     "sources": [
       "Financial Times"
     ],
