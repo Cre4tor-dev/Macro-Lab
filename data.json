@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
-      "link": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 17:11:47 GMT",
-      "scrape_timestamp": "2026-12-15T18:03:42.622299+00:00",
-      "content": "US maker of Marlboro cigarettes and Japanese partner prepare to sweeten offer before December 24 deadline",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
       "link": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 18:39:10 GMT",
@@ -3750,11 +3739,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fed to deliver more tightening in first half of 2027",
+      "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
+      "published_date": "Tue, 22 Dec 2026 16:30:01 GMT",
+      "scrape_timestamp": "2026-12-22T18:02:56.039286+00:00",
+      "content": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T17:02:33.109036+00:00",
+  "last_updated": "2026-12-22T18:03:13.904110+00:00",
   "metadata": {
-    "total_runs": 3948,
+    "total_runs": 3949,
     "sources": [
       "Financial Times"
     ],

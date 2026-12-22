@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-22 17:02 UTC</title>
+  <title>Macro Lab — 2026-12-22 18:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-22 17:02 UTC<br>Seuil alerte: 5.0 · 55 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-22 18:03 UTC<br>Seuil alerte: 5.0 · 56 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">341</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">55</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">56</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.2</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -1032,6 +1032,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-16">Wed, 16 Dec 2026 09:51:35</time>
     <span class="kw-hint">🔑 interest rate</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="6.99" data-date="2026-12-22" data-themes="" data-text="fed to deliver more tightening in first half of 2027 read the monetary policy radar team’s december scenario for the federal reserve">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 6.99 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: federal reserve, fed">7.0 <sup>ℹ</sup></span>
+    
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47" target="_blank" rel="noopener">Fed to deliver more tightening in first half of 2027</a></h3>
+  <p class="preview card-detail">Read the Monetary Policy Radar team’s December scenario for the Federal Reserve</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-22">Tue, 22 Dec 2026 16:30:01</time>
+    <span class="kw-hint">🔑 federal reserve, fed</span>
   </div>
 </article>
 <article class="card card-alert" data-score="6.74" data-date="2026-12-21" data-themes="" data-text="nscale’s $45bn data centre suffered partial collapse days before work halt development for anthropic in west virginia has been held up amid financing and environmental troubles">
@@ -3316,20 +3330,6 @@
     
   </div>
 </article>
-<article class="card" data-score="0.00" data-date="2026-12-15" data-themes="" data-text="imperial brands rejects takeover bid from altria and japan tobacco us maker of marlboro cigarettes and japanese partner prepare to sweeten offer before december 24 deadline">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1" target="_blank" rel="noopener">Imperial Brands rejects takeover bid from Altria and Japan Tobacco</a></h3>
-  <p class="preview card-detail">US maker of Marlboro cigarettes and Japanese partner prepare to sweeten offer before December 24 deadline</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-15">Tue, 15 Dec 2026 17:11:47</time>
-    
-  </div>
-</article>
 <article class="card" data-score="0.00" data-date="2026-12-15" data-themes="" data-text="scottish government rejects burnham’s draft plan to fund bbc snp administration says it would oppose the proposal to finance the broadcaster through a levy on council tax bills">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -5361,7 +5361,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22"],
     datasets: [{
-      data: [67, 62, 60, 20, 28, 43, 48],
+      data: [67, 62, 60, 20, 28, 43, 49],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
