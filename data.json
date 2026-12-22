@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Sajjan Jindal’s big bet on cars",
-      "link": "https://www.ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 01:30:07 GMT",
-      "scrape_timestamp": "2026-12-15T02:03:48.933707+00:00",
-      "content": "Also, are retail investors quitting equities?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The defence show open to the US, North Korea and Iran",
       "link": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 03:06:19 GMT",
@@ -3794,11 +3783,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+      "link": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 01:40:53 GMT",
+      "scrape_timestamp": "2026-12-22T02:03:15.627757+00:00",
+      "content": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India looks to increase foreign ownership in public sector banks",
+      "link": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 01:30:03 GMT",
+      "scrape_timestamp": "2026-12-22T02:03:15.827964+00:00",
+      "content": "Also, your top stories of 2026",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T01:03:20.978209+00:00",
+  "last_updated": "2026-12-22T02:03:34.123093+00:00",
   "metadata": {
-    "total_runs": 3932,
+    "total_runs": 3933,
     "sources": [
       "Financial Times"
     ],
