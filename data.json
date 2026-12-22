@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Australian central bank sells almost half its gold reserves",
-      "link": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 05:39:48 GMT",
-      "scrape_timestamp": "2026-12-15T06:05:34.802286+00:00",
-      "content": "First divestment in nearly 30 years comes as weak currency prompts redistribution of forex reserves",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The rise of the chip-dollar",
       "link": "https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 06:30:07 GMT",
       "scrape_timestamp": "2026-12-15T07:05:05.172854+00:00",
       "content": "De-dollarisation, postponed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How Europe turned the tables on Putin’s scene-stealing G20 return",
-      "link": "https://www.ft.com/content/592e170a-c2da-4a43-b930-d650252471ad?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 06:00:08 GMT",
-      "scrape_timestamp": "2026-12-15T07:05:05.373020+00:00",
-      "content": "Also in this newsletter: The return of Greece’s ‘Predator’ spyware scandal",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3618,11 +3596,209 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What US chip export controls will mean for Nvidia and the world",
+      "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 04:49:27 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:11.719601+00:00",
+      "content": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China summons its chipmakers over threat from new US export controls",
+      "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:12:13 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:11.919782+00:00",
+      "content": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The age of the luxury super-fake",
+      "link": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:05 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:12.119959+00:00",
+      "content": "As prices soar and counterfeits grow more convincing, more shoppers are willing to buy them — while brands are fighting a trade they cannot eradicate",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Carl Icahn’s empire brought low by billions in bad market bets",
+      "link": "https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:12.320141+00:00",
+      "content": "Famous corporate raider faces a financial reckoning after a series of hedges unravelled",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why we need more negative space in our lives",
+      "link": "https://www.ft.com/content/e2937bb8-d420-4d01-9fd6-b000006926cc?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:12.520317+00:00",
+      "content": "Choosing intentional emptiness over multitasking can give shape to otherwise overly busy days",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Euro set for biggest yearly drop in more than a decade",
+      "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:12.720711+00:00",
+      "content": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic expects self-improving AI to arrive by next summer",
+      "link": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:12.920952+00:00",
+      "content": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: US lawmakers back curbs on AI chip exports to China",
+      "link": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:30:58 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:13.961824+00:00",
+      "content": "Also in today’s newsletter: euro depreciation and self-improving AI",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Winter Wonderland is lost in translation",
+      "link": "https://www.ft.com/content/f014305f-e293-4045-ba1f-5061503c42b1?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:14.562348+00:00",
+      "content": "The Christmas funfair in London’s Hyde Park faces growing pains as its new operators try to export the concept",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK looks to allies to help build sovereign AI models",
+      "link": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:14.762527+00:00",
+      "content": "The scale of capital required to create ‘BritGPT’ would be beyond Britain’s means alone, a UK official said",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lion Finance proves London’s deal traffic runs both ways",
+      "link": "https://www.ft.com/content/4f6bc00e-c238-471b-95a0-911a632e1363?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:14.962692+00:00",
+      "content": "Amid all the departures from the city, there are still bright spots",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Meloni seeks to woo voters with pre-election tax cuts",
+      "link": "https://www.ft.com/content/64d149a4-9903-4c2e-8a02-4d039f3d6792?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:15.363157+00:00",
+      "content": "Italian parliament set to approve 2027 budget that offers relief to struggling households as prime minister bids for re-election",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gadi Eisenkot heads to US seeking reset with key western ally",
+      "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:15.563348+00:00",
+      "content": "Israel’s new prime minister hopes meeting with Donald Trump will repair frayed ties with Washington",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hundreds of court cases throw Nigerian election into disarray",
+      "link": "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:15.763518+00:00",
+      "content": "Critics accuse Bola Tinubu and his APC party of turning to the judiciary to try and neuter rivals ahead of next month’s polls",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
+      "link": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:14 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:15.963689+00:00",
+      "content": "Material incidents post record high in November at more than five times the monthly average",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wealth taxes ‘discussed everywhere’ despite setbacks, says Zucman",
+      "link": "https://www.ft.com/content/3470e09e-59a1-49ad-8bb6-88a3a46ad0d6?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:16.163800+00:00",
+      "content": "Leading proponent insists global push to make the rich pay more tax remains in its early stages",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The factories building China’s new world order",
+      "link": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 05:00:05 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:16.564241+00:00",
+      "content": "Investment is helping Beijing to win the battle for influence in developing countries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tokyo’s mini-cinemas: the joy of the big screen on a smaller scale",
+      "link": "https://www.ft.com/content/10aa5d3c-8732-4168-be05-6a6bd1184d44",
+      "published_date": "Tue, 22 Dec 2026 05:00:05 GMT",
+      "scrape_timestamp": "2026-12-22T06:04:16.764448+00:00",
+      "content": "Housed in charming buildings with left-field programming and insider film chat, the capital’s tiny theatres are a brilliant introduction to Japanese culture",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T05:03:16.945309+00:00",
+  "last_updated": "2026-12-22T06:04:32.056511+00:00",
   "metadata": {
-    "total_runs": 3936,
+    "total_runs": 3937,
     "sources": [
       "Financial Times"
     ],
