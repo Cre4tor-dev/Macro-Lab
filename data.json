@@ -3750,11 +3750,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Your doomscrolling is Big Tech’s profit-maxing secret weapon",
+      "link": "https://www.ft.com/content/13ca773c-6dc6-4209-ae0e-5a0e0204af36?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 00:01:02 GMT",
+      "scrape_timestamp": "2026-12-22T01:03:04.814325+00:00",
+      "content": "The European Commission wants TikTok to disable ‘infinite scroll’. But this would reduce the number of adverts users see",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI could blow £110bn hole in UK public finances, think-tank warns",
+      "link": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 00:01:02 GMT",
+      "scrape_timestamp": "2026-12-22T01:03:05.014502+00:00",
+      "content": "IPPR says the government needs to overhaul the tax system, particularly if the technology changes how income is generated",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China is strengthening the plumbing for global use of the renminbi",
+      "link": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
+      "published_date": "Tue, 22 Dec 2026 00:01:02 GMT",
+      "scrape_timestamp": "2026-12-22T01:03:05.214678+00:00",
+      "content": "London is playing a key role in the development of offshore hubs for the currency",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cambridge chancellor asked to step back after misconduct claims",
+      "link": "https://www.ft.com/content/24f7a13d-55b8-4702-830c-5ef0d595534b?syn-25a6b1a6=1",
+      "published_date": "Mon, 21 Dec 2026 23:19:14 GMT",
+      "scrape_timestamp": "2026-12-22T01:03:05.414858+00:00",
+      "content": "Lord Chris Smith has been investigated following complaints of inappropriate behaviour involving students",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T00:06:46.045366+00:00",
+  "last_updated": "2026-12-22T01:03:20.978209+00:00",
   "metadata": {
-    "total_runs": 3931,
+    "total_runs": 3932,
     "sources": [
       "Financial Times"
     ],
