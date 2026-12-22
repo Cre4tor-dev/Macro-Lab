@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump-Xi bonhomie conceals deep US-China tensions",
-      "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 16:04:23 GMT",
-      "scrape_timestamp": "2026-12-15T17:01:50.832635+00:00",
-      "content": "Historic four meetings in 12 months produce plenty of pomp but little substance",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
       "link": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 17:11:47 GMT",
       "scrape_timestamp": "2026-12-15T18:03:42.622299+00:00",
       "content": "US maker of Marlboro cigarettes and Japanese partner prepare to sweeten offer before December 24 deadline",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
-      "link": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 17:00:25 GMT",
-      "scrape_timestamp": "2026-12-15T18:03:43.342275+00:00",
-      "content": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3750,11 +3728,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant",
+      "link": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 16:07:23 GMT",
+      "scrape_timestamp": "2026-12-22T17:02:14.411571+00:00",
+      "content": "Billionaire to acquire shares with a third of the voting power in $5bn cable business spun out of Comcast",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The crumbling of Iran’s axis of resistance",
+      "link": "https://www.ft.com/content/868b08c3-c8e7-4cce-98c1-7c36fdc42555",
+      "published_date": "Tue, 22 Dec 2026 16:00:02 GMT",
+      "scrape_timestamp": "2026-12-22T17:02:14.611750+00:00",
+      "content": "Tehran’s regional project is beginning to exhaust itself — but its dying gasps will be violent",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T16:02:58.433890+00:00",
+  "last_updated": "2026-12-22T17:02:33.109036+00:00",
   "metadata": {
-    "total_runs": 3947,
+    "total_runs": 3948,
     "sources": [
       "Financial Times"
     ],
