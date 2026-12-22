@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
-      "link": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 20:18:51 GMT",
-      "scrape_timestamp": "2026-12-15T21:03:21.948504+00:00",
-      "content": "SNP administration says it would oppose the proposal to finance the broadcaster through a levy on council tax bills",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UN readies caretaker secretary-general after election deadlock",
-      "link": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 21:00:50 GMT",
-      "scrape_timestamp": "2026-12-15T22:03:17.922473+00:00",
-      "content": "Global organisation could have a stopgap leader for the first time since the 1960s",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
       "link": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 21:50:14 GMT",
@@ -3728,11 +3706,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hong Kong’s Jimmy Lai hospitalised",
+      "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 20:27:21 GMT",
+      "scrape_timestamp": "2026-12-22T21:02:12.645690+00:00",
+      "content": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T20:02:46.470848+00:00",
+  "last_updated": "2026-12-22T21:02:31.795237+00:00",
   "metadata": {
-    "total_runs": 3951,
+    "total_runs": 3952,
     "sources": [
       "Financial Times"
     ],
