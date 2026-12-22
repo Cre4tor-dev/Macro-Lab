@@ -3673,11 +3673,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The twilight of a secretary-general — and the UN?",
+      "link": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 14:05:05 GMT",
+      "scrape_timestamp": "2026-12-22T15:02:32.900780+00:00",
+      "content": "A dire failure of the succession process to lead the world body has highlighted its weakness",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "University Challenge and the merits of a mental MOT",
+      "link": "https://www.ft.com/content/4ec9477b-6c39-4d4f-8a26-0b01c77c9ff7",
+      "published_date": "Tue, 22 Dec 2026 14:46:16 GMT",
+      "scrape_timestamp": "2026-12-22T15:02:34.645721+00:00",
+      "content": "My revision for the TV quiz was a refreshingly analogue experiment in finding out how much it is possible to remember without a digital aid",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Zelenskyy names Ukraine’s new ambassadors to US and UK",
+      "link": "https://www.ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 14:24:22 GMT",
+      "scrape_timestamp": "2026-12-22T15:02:34.845966+00:00",
+      "content": "Oleksii Havrysh and Andrii Yanevskyi set to take over in Washington and London respectively in diplomatic shake-up",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
+      "link": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 14:00:02 GMT",
+      "scrape_timestamp": "2026-12-22T15:02:35.246303+00:00",
+      "content": "Also in today’s newsletter, Congress cracks down on AI chip exports to China",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+      "link": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 13:18:48 GMT",
+      "scrape_timestamp": "2026-12-22T15:02:35.446501+00:00",
+      "content": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Three Iranians killed in drone strike in Iraq",
+      "link": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+      "published_date": "Tue, 22 Dec 2026 13:18:02 GMT",
+      "scrape_timestamp": "2026-12-22T15:02:35.646692+00:00",
+      "content": "Tehran blames US for attack as tensions escalate in the Middle East",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-22T14:02:51.695034+00:00",
+  "last_updated": "2026-12-22T15:02:53.057238+00:00",
   "metadata": {
-    "total_runs": 3945,
+    "total_runs": 3946,
     "sources": [
       "Financial Times"
     ],
