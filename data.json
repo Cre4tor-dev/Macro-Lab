@@ -2,50 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
-      "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 23:13:48 GMT",
-      "scrape_timestamp": "2026-12-15T00:08:08.817808+00:00",
-      "content": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Buffett’s final payout: $180mn in parting gifts for friends and family",
-      "link": "https://www.ft.com/content/89fc72f9-fd48-4224-a400-2d68bbae7ee2?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 23:36:42 GMT",
-      "scrape_timestamp": "2026-12-15T00:08:10.018852+00:00",
-      "content": "Former Berkshire Hathaway chief’s will offers a window into his inner circle as the bulk of $160bn fortune goes to charity",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Head of Met Police’s anti-corruption unit arrested",
-      "link": "https://www.ft.com/content/7d8d21be-53cf-4816-83b7-0b0cfe25342a?syn-25a6b1a6=1",
-      "published_date": "Mon, 14 Dec 2026 23:31:08 GMT",
-      "scrape_timestamp": "2026-12-15T00:08:11.425692+00:00",
-      "content": "Officer who runs force’s Directorate of Professional Standards is one of two individuals arrested from the unit",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK government must start ‘afresh’ on social care, says Louise Casey",
-      "link": "https://www.ft.com/content/d579b8ed-77db-4843-a1ef-f46a816d35c5?syn-25a6b1a6=1",
-      "published_date": "Tue, 15 Dec 2026 00:01:07 GMT",
-      "scrape_timestamp": "2026-12-15T01:07:06.565818+00:00",
-      "content": "Interim report prepares the case for potentially costly recommendations on reform due next year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Sajjan Jindal’s big bet on cars",
       "link": "https://www.ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
       "published_date": "Tue, 15 Dec 2026 01:30:07 GMT",
@@ -3796,9 +3752,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-21T23:02:47.279930+00:00",
+  "last_updated": "2026-12-22T00:06:46.045366+00:00",
   "metadata": {
-    "total_runs": 3930,
+    "total_runs": 3931,
     "sources": [
       "Financial Times"
     ],
