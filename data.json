@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
-      "link": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 18:57:29 GMT",
-      "scrape_timestamp": "2026-12-16T19:01:55.631464+00:00",
-      "content": "Early users praise voice-activated tool to control computers, but also raise questions about privacy and token requirements",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Altnet M&A tests the UK’s willingness to move with the times",
-      "link": "https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 18:48:16 GMT",
-      "scrape_timestamp": "2026-12-16T19:01:55.831652+00:00",
-      "content": "In trying to protect competition, CMA risks leaving the UK with a weaker broadband market and consumers worse off in the long run",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "MPs slam UK regulator over botched car finance compensation scheme",
-      "link": "https://www.ft.com/content/ee5c6850-960d-42cf-b707-841f8193a38d?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 18:46:22 GMT",
-      "scrape_timestamp": "2026-12-16T19:01:56.031837+00:00",
-      "content": "Financial Conduct Authority officials grilled about data errors that preceded its decision to ditch redress plan",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US ‘debanking’ probe alleges political bias but finds no legal violations",
-      "link": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 18:33:42 GMT",
-      "scrape_timestamp": "2026-12-16T19:01:56.232031+00:00",
-      "content": "Trump’s justice department accuses Wall Street lenders of closing accounts over customers’ political and religious beliefs",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "MPR preview: Bank of Japan’s December meeting",
-      "link": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
-      "published_date": "Wed, 16 Dec 2026 18:10:07 GMT",
-      "scrape_timestamp": "2026-12-16T19:01:56.432231+00:00",
-      "content": "The FT’s guide on what to look out for on December 18",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
       "link": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 19:06:40 GMT",
@@ -73,17 +18,6 @@
       "published_date": "Wed, 16 Dec 2026 19:38:02 GMT",
       "scrape_timestamp": "2026-12-16T21:02:16.935393+00:00",
       "content": "Fervo has struggled on Wall Street since listing in May despite early backing from Chris Wright’s former company",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Prosecutors charge two former WHSmith executives with fraud",
-      "link": "https://www.ft.com/content/c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 18:55:49 GMT",
-      "scrape_timestamp": "2026-12-16T21:02:17.135618+00:00",
-      "content": "Justice department declines to charge UK retailer itself after it self-disclosed accounting irregularities",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3497,11 +3431,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US new home sales fall to four-year low",
+      "link": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 17:53:36 GMT",
+      "scrape_timestamp": "2026-12-23T19:02:12.082064+00:00",
+      "content": "Declining purchases are the latest sign that high mortgage rates are hitting the housing market",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
+      "link": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 17:17:07 GMT",
+      "scrape_timestamp": "2026-12-23T19:02:13.191087+00:00",
+      "content": "Carmaker explores technology alliance with Toyota while reviving merger talks with Honda, as it faces large debt repayments next year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T18:03:00.443038+00:00",
+  "last_updated": "2026-12-23T19:02:29.736263+00:00",
   "metadata": {
-    "total_runs": 3973,
+    "total_runs": 3974,
     "sources": [
       "Financial Times"
     ],
