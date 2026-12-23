@@ -57,17 +57,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
-      "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 11:02:44 GMT",
-      "scrape_timestamp": "2026-12-16T12:03:26.674524+00:00",
-      "content": "Commerce secretary to face lawmakers over how he allowed advanced AI chips to reach Chinese buyers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Corporate America to boost prices sharply again in 2027",
       "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 12:30:09 GMT",
@@ -3607,11 +3596,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "MoD admits review of fake C4 purchases excluded most contracts",
+      "link": "https://www.ft.com/content/e48c07b2-cc9e-49f2-8351-312f2fe1ba2f?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 10:18:39 GMT",
+      "scrape_timestamp": "2026-12-23T11:02:30.304936+00:00",
+      "content": "Top official says he never intended to give MPs ‘an incomplete picture’ after dismissing FT findings as inaccurate",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T10:02:44.468530+00:00",
+  "last_updated": "2026-12-23T11:02:45.954304+00:00",
   "metadata": {
-    "total_runs": 3965,
+    "total_runs": 3966,
     "sources": [
       "Financial Times"
     ],
