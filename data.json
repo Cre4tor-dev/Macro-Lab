@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
-      "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 07:12:40 GMT",
-      "scrape_timestamp": "2026-12-16T08:02:45.363530+00:00",
-      "content": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Inflation unexpectedly held steady at 3.6% in November",
-      "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 07:33:25 GMT",
-      "scrape_timestamp": "2026-12-16T08:02:47.376682+00:00",
-      "content": "Figure comes ahead of Bank of England interest rate decision this week",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "November inflation data adds to case for a BoE December hold",
-      "link": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
-      "published_date": "Wed, 16 Dec 2026 07:59:50 GMT",
-      "scrape_timestamp": "2026-12-16T09:02:40.392415+00:00",
-      "content": "Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Indonesia raises interest rates for fifth time this year",
       "link": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 09:51:35 GMT",
@@ -3664,9 +3631,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T07:02:54.216996+00:00",
+  "last_updated": "2026-12-23T08:03:21.667214+00:00",
   "metadata": {
-    "total_runs": 3962,
+    "total_runs": 3963,
     "sources": [
       "Financial Times"
     ],
