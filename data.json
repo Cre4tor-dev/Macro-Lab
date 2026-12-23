@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
-      "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 03:31:32 GMT",
-      "scrape_timestamp": "2026-12-16T04:02:28.945443+00:00",
-      "content": "Washington’s allies left fuming as president attacks Volodymyr Zelenskyy and American officials embrace Russia’s foreign minister",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Xi and Takaichi dialogue raises hopes for China-Japan thaw",
       "link": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 04:21:44 GMT",
@@ -3717,11 +3706,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
+      "link": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 03:42:30 GMT",
+      "scrape_timestamp": "2026-12-23T04:02:51.978726+00:00",
+      "content": "Central bank argues it needs to be close to financial institutions in Seoul, while government is pushing for regional development",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T03:03:02.032506+00:00",
+  "last_updated": "2026-12-23T04:03:09.480396+00:00",
   "metadata": {
-    "total_runs": 3958,
+    "total_runs": 3959,
     "sources": [
       "Financial Times"
     ],
