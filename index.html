@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-23 08:03 UTC</title>
+  <title>Macro Lab — 2026-12-23 09:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-23 08:03 UTC<br>Seuil alerte: 5.0 · 53 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-23 09:03 UTC<br>Seuil alerte: 5.0 · 54 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">330</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">53</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">54</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.2</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -1160,6 +1160,20 @@
     <span class="kw-hint">🔑 interest rate, inflation</span>
   </div>
 </article>
+<article class="card card-alert" data-score="5.23" data-date="2026-12-23" data-themes="" data-text="toyota makes more hybrids than petrol cars for first time hybrids help profits hold up at world’s biggest automaker despite us tariffs and plunging sales in china">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 5.23 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: china, tariff">5.2 <sup>ℹ</sup></span>
+    
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1" target="_blank" rel="noopener">Toyota makes more hybrids than petrol cars for first time</a></h3>
+  <p class="preview card-detail">Hybrids help profits hold up at world’s biggest automaker despite US tariffs and plunging sales in China</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-23">Wed, 23 Dec 2026 07:31:55</time>
+    <span class="kw-hint">🔑 china, tariff</span>
+  </div>
+</article>
 <article class="card card-alert" data-score="5.11" data-date="2026-12-21" data-themes="" data-text="how did my 2026 predictions do? trump’s stalled tariff campaign, china’s lasting export dependence and the elusive middle-power alliance">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1172,20 +1186,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-21">Mon, 21 Dec 2026 12:31:02</time>
     <span class="kw-hint">🔑 china, tariff</span>
-  </div>
-</article>
-<article class="card" data-score="4.94" data-date="2026-12-16" data-themes="" data-text="turmoil at japan’s nidec deepens after pwc refuses to sign off accounts again audit firm declines to give opinion for fourth time since accounting scandal erupted">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 4.94 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: oil">4.9 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/29b1a4a5-e0ce-4978-ac46-d9e2cce3b45c?syn-25a6b1a6=1" target="_blank" rel="noopener">Turmoil at Japan’s Nidec deepens after PwC refuses to sign off accounts again</a></h3>
-  <p class="preview card-detail">Audit firm declines to give opinion for fourth time since accounting scandal erupted</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-16">Wed, 16 Dec 2026 08:59:21</time>
-    <span class="kw-hint">🔑 oil</span>
   </div>
 </article>
 <article class="card" data-score="4.91" data-date="2026-12-19" data-themes="" data-text="could christmas toys of yesteryear beat the stock market? nostalgia powers returns from collectible toys, but they struggle to beat global stocks">
@@ -5207,7 +5207,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23"],
     datasets: [{
-      data: [62, 60, 20, 28, 43, 57, 20],
+      data: [62, 60, 20, 28, 43, 57, 21],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
