@@ -46,28 +46,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
-      "link": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 15:47:54 GMT",
-      "scrape_timestamp": "2026-12-16T17:02:16.260299+00:00",
-      "content": "‘National media licence’ is likely to increase the corporation’s overall income by hundreds of millions of pounds and secure its financial future",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Where is France’s ‘Lisnardmania’ going to lead?",
-      "link": "https://www.ft.com/content/b853c508-895f-48eb-9dff-b79d9cacdfc4",
-      "published_date": "Wed, 16 Dec 2026 15:27:22 GMT",
-      "scrape_timestamp": "2026-12-16T17:02:16.460477+00:00",
-      "content": "The free-market candidate in the presidential election could yet save the country from a far-right vs far-left run-off",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nvidia executive takes on duties of employee Huang had affair with",
       "link": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 17:23:10 GMT",
@@ -3541,11 +3519,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+      "link": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 14:37:33 GMT",
+      "scrape_timestamp": "2026-12-23T16:02:47.916478+00:00",
+      "content": "Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "In tomorrow’s markets, what will abide?",
+      "link": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 14:34:42 GMT",
+      "scrape_timestamp": "2026-12-23T16:02:48.993270+00:00",
+      "content": "The leaders of digital monopolies see their golden age slipping away",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of Japan to stick with quarterly rate rises for now",
+      "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+      "published_date": "Wed, 23 Dec 2026 14:30:06 GMT",
+      "scrape_timestamp": "2026-12-23T16:02:49.193372+00:00",
+      "content": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK appoints diplomat Alex Ellis to lead EU reset",
+      "link": "https://www.ft.com/content/8618f5c0-cad6-4e88-bdfb-077e59f300ad?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 14:00:06 GMT",
+      "scrape_timestamp": "2026-12-23T16:02:49.393470+00:00",
+      "content": "Britain’s current ambassador to Spain to oversee a year of ‘brainstorming’ with Brussels",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T15:02:49.791590+00:00",
+  "last_updated": "2026-12-23T16:03:05.213809+00:00",
   "metadata": {
-    "total_runs": 3970,
+    "total_runs": 3971,
     "sources": [
       "Financial Times"
     ],
