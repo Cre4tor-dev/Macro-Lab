@@ -2,44 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Allies must provide long-term funding for Ukraine, urges Nato’s former chief",
-      "link": "https://www.ft.com/content/908e3802-6835-48dd-b1d9-5bdcd4a0db0e?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 06:00:04 GMT",
-      "scrape_timestamp": "2026-12-16T06:03:50.721427+00:00",
-      "content": "Also in this newsletter: Germany’s far-right starts to wield power in Saxony-Anhalt",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "A little Christmas cheer for stocks",
       "link": "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 06:30:04 GMT",
       "scrape_timestamp": "2026-12-16T07:02:49.383565+00:00",
       "content": "Plus, betting on sports in prediction markets",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI-assisted cyber attack could block cash withdrawals, Burnham warns",
-      "link": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 06:03:27 GMT",
-      "scrape_timestamp": "2026-12-16T07:02:49.583767+00:00",
-      "content": "UK prime minister says government is doing ‘everything we can do to prevent that happening’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham ‘can’t say for certain’ that he still wants to rejoin EU",
-      "link": "https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 06:01:03 GMT",
-      "scrape_timestamp": "2026-12-16T07:02:49.783989+00:00",
-      "content": "Prime minister points to impending French election and other points of unpredictability in ‘changing’ Europe",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3563,11 +3530,143 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The stock market winners and losers of 2026",
+      "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:04.986559+00:00",
+      "content": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+      "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:05.586972+00:00",
+      "content": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Rheinmetall boss loses €4mn betting on his own company",
+      "link": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:05.787081+00:00",
+      "content": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+      "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:22 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:05.987223+00:00",
+      "content": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "It’s December, and coats stay on the racks as warmer temperatures leave retailers cold",
+      "link": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:06.869332+00:00",
+      "content": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tell AI to keep it brief when suing bosses, judge tells litigants",
+      "link": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:22 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:07.269623+00:00",
+      "content": "Guidance reflects growing concerns over strains in employment tribunal system in England and Wales",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The growing prospect of a united Ireland",
+      "link": "https://www.ft.com/content/832413b2-a53e-473d-9bb4-7c2a3516e61a?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:07.469761+00:00",
+      "content": "Polls show there is increasing support for reunification, but unionists fear a future outside the UK",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Britain’s most powerful woman: Louise Haigh",
+      "link": "https://www.ft.com/content/78481c11-e29e-4105-9258-9808deeb6d15?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:07.669891+00:00",
+      "content": "The prime minister’s de facto deputy is set to take a central role in next year’s spending review",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+      "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:07.870037+00:00",
+      "content": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI transcription tool fails to ease police workload, watchdog finds",
+      "link": "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:08.070188+00:00",
+      "content": "Officers in England and Wales spend more time verifying automated documents than they save by using technology",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Year in a word: Blue wave",
+      "link": "https://www.ft.com/content/5b6a28fb-0b40-496f-937d-fbf9ced1f1d8?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:08.270369+00:00",
+      "content": "Inflation is a ‘country buster’ as Donald Trump observed in 2024",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Fashion designer Cecilie Bahnsen’s perfect Copenhagen winter",
+      "link": "https://www.ft.com/content/b3e850c6-d96e-4f9f-bb9b-fa7a5820a6ae",
+      "published_date": "Wed, 23 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-23T06:04:08.470481+00:00",
+      "content": "Denmark’s oldest confectionery, beachside saunas, a cosy trattoria: the founder of the eponymous womenswear brand shares her top hometown haunts during the colder months",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T05:02:58.785188+00:00",
+  "last_updated": "2026-12-23T06:04:23.106529+00:00",
   "metadata": {
-    "total_runs": 3960,
+    "total_runs": 3961,
     "sources": [
       "Financial Times"
     ],
