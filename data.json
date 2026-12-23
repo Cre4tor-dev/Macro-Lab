@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "A little Christmas cheer for stocks",
-      "link": "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 06:30:04 GMT",
-      "scrape_timestamp": "2026-12-16T07:02:49.383565+00:00",
-      "content": "Plus, betting on sports in prediction markets",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
       "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 07:12:40 GMT",
@@ -73,17 +62,6 @@
       "published_date": "Wed, 16 Dec 2026 08:59:21 GMT",
       "scrape_timestamp": "2026-12-16T10:02:52.453122+00:00",
       "content": "Audit firm declines to give opinion for fourth time since accounting scandal erupted",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Re-examining Nvidia’s history-smashing Jexit dip",
-      "link": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e",
-      "published_date": "Wed, 16 Dec 2026 06:55:38 GMT",
-      "scrape_timestamp": "2026-12-16T11:02:38.252185+00:00",
-      "content": "Exit, pursued by a bear",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3662,11 +3640,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Looking back at our 2026 predictions",
+      "link": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 06:30:02 GMT",
+      "scrape_timestamp": "2026-12-23T07:02:37.037364+00:00",
+      "content": "And a few for 2027",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bank of England to raise rates in February and then pause in a central scenario",
+      "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+      "published_date": "Wed, 23 Dec 2026 05:30:02 GMT",
+      "scrape_timestamp": "2026-12-23T07:02:37.437733+00:00",
+      "content": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T06:04:23.106529+00:00",
+  "last_updated": "2026-12-23T07:02:54.216996+00:00",
   "metadata": {
-    "total_runs": 3961,
+    "total_runs": 3962,
     "sources": [
       "Financial Times"
     ],
