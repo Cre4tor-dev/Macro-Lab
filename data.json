@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nvidia executive takes on duties of employee Huang had affair with",
-      "link": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 17:23:10 GMT",
-      "scrape_timestamp": "2026-12-16T18:03:11.448778+00:00",
-      "content": "Chip group temporarily shifts responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Donald Trump’s tawdry G20 summit",
-      "link": "https://www.ft.com/content/cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 17:44:12 GMT",
-      "scrape_timestamp": "2026-12-16T18:03:12.478910+00:00",
-      "content": "The UK inherits the task of revitalising the weakened global forum",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "No bonuses this year for British grid operator bosses after damning report",
-      "link": "https://www.ft.com/content/c0639f38-e7fa-4623-a050-b76868d1b03c?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 17:41:14 GMT",
-      "scrape_timestamp": "2026-12-16T18:03:12.679088+00:00",
-      "content": "Interim CEO also confirms suggestions that Deloitte is investigating inappropriate behaviour by senior manager over procurement",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
       "link": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 18:57:29 GMT",
@@ -3532,9 +3499,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T17:02:38.467993+00:00",
+  "last_updated": "2026-12-23T18:03:00.443038+00:00",
   "metadata": {
-    "total_runs": 3972,
+    "total_runs": 3973,
     "sources": [
       "Financial Times"
     ],
