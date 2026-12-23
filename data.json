@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Crunch time for Europe’s carbon market",
-      "link": "https://www.ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 12:00:10 GMT",
-      "scrape_timestamp": "2026-12-16T12:03:25.673283+00:00",
-      "content": "EU is struggling to agree on the details of its green industry agenda",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The world should tell China to strengthen its currency",
-      "link": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
-      "published_date": "Wed, 16 Dec 2026 11:44:07 GMT",
-      "scrape_timestamp": "2026-12-16T12:03:25.873481+00:00",
-      "content": "The G20 summit was a missed opportunity to address the rising distortions caused by the country’s economic model",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "France challenges Italy over EU plans for green vehicle industry",
-      "link": "https://www.ft.com/content/2c10b243-8a6e-48ac-978a-173e7d61d0ee?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 11:40:57 GMT",
-      "scrape_timestamp": "2026-12-16T12:03:26.073775+00:00",
-      "content": "Spat breaks out after Giorgia Meloni and allies scuppered deal on carbon market reforms",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Wardrobe.NYC — now in Paris",
-      "link": "https://www.ft.com/content/ae388933-c1f2-4c10-97ff-824d19e65112",
-      "published_date": "Wed, 16 Dec 2026 11:25:28 GMT",
-      "scrape_timestamp": "2026-12-16T12:03:26.273981+00:00",
-      "content": "A first look inside Christine Centenera and Josh Goot’s new retail space",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Ten-year plan will propose spending cuts, says Burnham",
-      "link": "https://www.ft.com/content/8f7c6853-e74d-4477-9e65-6ca472567bea?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 11:03:43 GMT",
-      "scrape_timestamp": "2026-12-16T12:03:26.474230+00:00",
-      "content": "Prime minister promises blueprint due out on Thursday will not be ‘fluffy’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Corporate America to boost prices sharply again in 2027",
       "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 12:30:09 GMT",
@@ -3607,11 +3552,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+      "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 11:00:02 GMT",
+      "scrape_timestamp": "2026-12-23T12:03:13.342014+00:00",
+      "content": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T11:02:45.954304+00:00",
+  "last_updated": "2026-12-23T12:03:30.466059+00:00",
   "metadata": {
-    "total_runs": 3966,
+    "total_runs": 3967,
     "sources": [
       "Financial Times"
     ],
