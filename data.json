@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UN Security Council deadlocked over choice of next secretary-general",
-      "link": "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 22:27:17 GMT",
-      "scrape_timestamp": "2026-12-16T23:02:13.173539+00:00",
-      "content": "World body scrambles to prepare for caretaker leader amid divisions over who should succeed António Guterres",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham to put welfare reform at heart of his 10-year plan for Britain",
-      "link": "https://www.ft.com/content/37cfb266-5e55-4d70-aed8-5aa3b8fd40fa?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 22:30:05 GMT",
-      "scrape_timestamp": "2026-12-16T23:02:14.006591+00:00",
-      "content": "PM’s document is also expected to include policies on greater public control over privatised utilities, re-industrialisation and social housing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
       "link": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 00:14:01 GMT",
@@ -3433,9 +3411,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T22:02:41.698874+00:00",
+  "last_updated": "2026-12-23T23:02:33.916174+00:00",
   "metadata": {
-    "total_runs": 3977,
+    "total_runs": 3978,
     "sources": [
       "Financial Times"
     ],
