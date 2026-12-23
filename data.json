@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Indonesia raises interest rates for fifth time this year",
-      "link": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 09:51:35 GMT",
-      "scrape_timestamp": "2026-12-16T10:02:51.652399+00:00",
-      "content": "Central bank has been among the most aggressive in raising rates as rupiah remains Asia’s worst-performing currency",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The challenge for the political centre",
-      "link": "https://www.ft.com/content/cda8b251-f888-48fc-b445-189fae851d06?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 09:30:04 GMT",
-      "scrape_timestamp": "2026-12-16T10:02:51.852577+00:00",
-      "content": "Voters tend to have a realistic sense of where the middle ground is, but recognise that the UK electoral system often squeezes it out of contention",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Crunch time for Europe’s carbon market",
       "link": "https://www.ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 12:00:10 GMT",
@@ -3631,9 +3609,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T09:03:10.534761+00:00",
+  "last_updated": "2026-12-23T10:02:44.468530+00:00",
   "metadata": {
-    "total_runs": 3964,
+    "total_runs": 3965,
     "sources": [
       "Financial Times"
     ],
