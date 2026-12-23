@@ -13,33 +13,11 @@
     },
     {
       "source": "Financial Times",
-      "title": "Argentina cancels 2027 primary elections in boost to Milei",
-      "link": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 21:55:51 GMT",
-      "scrape_timestamp": "2026-12-16T23:02:13.573958+00:00",
-      "content": "Congress suspends contest as free-market leader seeks to avoid market turmoil ahead of October’s presidential vote",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham to put welfare reform at heart of his 10-year plan for Britain",
       "link": "https://www.ft.com/content/37cfb266-5e55-4d70-aed8-5aa3b8fd40fa?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 22:30:05 GMT",
       "scrape_timestamp": "2026-12-16T23:02:14.006591+00:00",
       "content": "PM’s document is also expected to include policies on greater public control over privatised utilities, re-industrialisation and social housing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: Alleged conman positioned himself as broker between US and Iran",
-      "link": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 21:21:37 GMT",
-      "scrape_timestamp": "2026-12-16T23:02:14.607209+00:00",
-      "content": "Also in today’s newsletter: Nvidia nears $17bn chip sale to Anthropic and US rebuffs Ukraine in fractious G20 summit",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3420,11 +3398,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why it takes 36 months to build a Patriot interceptor",
+      "link": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-23T22:02:23.622396+00:00",
+      "content": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US and China agree 6-month extension to trade truce",
+      "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 21:28:25 GMT",
+      "scrape_timestamp": "2026-12-23T22:02:24.223012+00:00",
+      "content": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "India’s Christians complain of rising threats",
+      "link": "https://www.ft.com/content/792123f1-faab-4387-8656-5401698651f7?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 21:00:07 GMT",
+      "scrape_timestamp": "2026-12-23T22:02:25.481741+00:00",
+      "content": "Number of reported attacks on the increase despite constitutional guarantees of religious freedom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T21:02:35.461994+00:00",
+  "last_updated": "2026-12-23T22:02:41.698874+00:00",
   "metadata": {
-    "total_runs": 3976,
+    "total_runs": 3977,
     "sources": [
       "Financial Times"
     ],
