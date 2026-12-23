@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Every UK household to pay £150 levy to fund the BBC",
-      "link": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 00:18:37 GMT",
-      "scrape_timestamp": "2026-12-16T02:03:20.036301+00:00",
-      "content": "Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
       "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 03:31:32 GMT",
@@ -3695,11 +3684,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan is exposed by its cyber-risk vulnerability",
+      "link": "https://www.ft.com/content/4f4224d9-14bb-47fb-9ea6-54d90b4f921f?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 00:01:01 GMT",
+      "scrape_timestamp": "2026-12-23T01:02:30.866135+00:00",
+      "content": "The country’s companies have emerged as a prime target for hackers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T00:06:27.525307+00:00",
+  "last_updated": "2026-12-23T01:02:47.580791+00:00",
   "metadata": {
-    "total_runs": 3955,
+    "total_runs": 3956,
     "sources": [
       "Financial Times"
     ],
