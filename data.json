@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-      "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 01:34:12 GMT",
-      "scrape_timestamp": "2026-12-16T02:03:18.816473+00:00",
-      "content": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
       "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 03:31:32 GMT",
@@ -3695,11 +3684,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "PwC international executives rush to limit damage from Japan accounting fraud",
+      "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 01:07:43 GMT",
+      "scrape_timestamp": "2026-12-23T02:03:03.013746+00:00",
+      "content": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T01:02:47.580791+00:00",
+  "last_updated": "2026-12-23T02:03:20.327660+00:00",
   "metadata": {
-    "total_runs": 3956,
+    "total_runs": 3957,
     "sources": [
       "Financial Times"
     ],
