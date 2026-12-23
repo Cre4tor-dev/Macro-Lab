@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Alleged conman inserted himself into US-Iran talks",
-      "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 14:58:55 GMT",
-      "scrape_timestamp": "2026-12-16T15:02:13.997774+00:00",
-      "content": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI build-out ‘more than twice as expensive as the telecoms bubble’",
-      "link": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
-      "published_date": "Wed, 16 Dec 2026 14:38:50 GMT",
-      "scrape_timestamp": "2026-12-16T15:02:14.398190+00:00",
-      "content": "Intense!",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "BBC told to move HQ out of London as part of new funding deal",
-      "link": "https://www.ft.com/content/bf291329-7b4b-4006-a3e6-db7f63e80e5e?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 14:29:13 GMT",
-      "scrape_timestamp": "2026-12-16T15:02:14.598379+00:00",
-      "content": "Universal £150 licence fee unveiled as part of big shake-up for UK’s national broadcaster",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Top Fed official warns of threat to financial stability from AI boom",
       "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 16:29:09 GMT",
@@ -3576,9 +3543,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T14:02:52.398617+00:00",
+  "last_updated": "2026-12-23T15:02:49.791590+00:00",
   "metadata": {
-    "total_runs": 3969,
+    "total_runs": 3970,
     "sources": [
       "Financial Times"
     ],
