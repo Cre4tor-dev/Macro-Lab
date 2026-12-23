@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Corporate America to boost prices sharply again in 2027",
-      "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 12:30:09 GMT",
-      "scrape_timestamp": "2026-12-16T13:02:37.441112+00:00",
-      "content": "US finance chiefs expect strong inflation pressures to persist despite Federal Reserve rate rises",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
-      "link": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 12:55:09 GMT",
-      "scrape_timestamp": "2026-12-16T13:02:38.367556+00:00",
-      "content": "Erdoğan raises concerns with Merz and Macron over fears that EU plans will inflict severe damage on his country’s industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The mystic meaning of the JPMorgan Pyramid",
-      "link": "https://www.ft.com/content/d658d5f6-7f75-413c-9df8-98aeb9f67186?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 12:26:28 GMT",
-      "scrape_timestamp": "2026-12-16T13:02:38.768085+00:00",
-      "content": "Foster + Partners’ plans for a vast Canary Wharf skyscraper draw on an architectural form laden with esoteric and occult symbolism — and a centuries-old sense of mystery",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Why strongmen are so weak abroad",
       "link": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 13:24:24 GMT",
@@ -3563,11 +3530,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+      "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 12:00:07 GMT",
+      "scrape_timestamp": "2026-12-23T13:02:32.738587+00:00",
+      "content": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hizbollah blocks roads in Beirut as protests intensify",
+      "link": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 12:06:04 GMT",
+      "scrape_timestamp": "2026-12-23T13:02:34.847659+00:00",
+      "content": "Militant group distances itself from torching of Christmas tree after Lebanon’s prime minister accuses Iran-backed movement of sowing ‘discord’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Academics seek Zohran Mamdani’s help to rescue historic New York university",
+      "link": "https://www.ft.com/content/0a4dc592-f459-4bd8-b119-aceeee2603a9?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 12:00:07 GMT",
+      "scrape_timestamp": "2026-12-23T13:02:35.047810+00:00",
+      "content": "The progressive New School faces sharp cuts to its programmes as students reject liberal arts courses",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The battle that could decide Yemen’s future",
+      "link": "https://www.ft.com/content/25dc66ad-2f89-4e09-b119-9bf270186318?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 11:00:02 GMT",
+      "scrape_timestamp": "2026-12-23T13:02:35.248013+00:00",
+      "content": "Houthi forces have all but encircled the government’s de facto capital Aden",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T12:03:30.466059+00:00",
+  "last_updated": "2026-12-23T13:02:51.775777+00:00",
   "metadata": {
-    "total_runs": 3967,
+    "total_runs": 3968,
     "sources": [
       "Financial Times"
     ],
