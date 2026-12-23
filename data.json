@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Why strongmen are so weak abroad",
-      "link": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
-      "published_date": "Wed, 16 Dec 2026 13:24:24 GMT",
-      "scrape_timestamp": "2026-12-16T14:02:55.515983+00:00",
-      "content": "Domestic power has not translated into the external kind for Donald Trump and others",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Alleged conman inserted himself into US-Iran talks",
       "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
       "published_date": "Wed, 16 Dec 2026 14:58:55 GMT",
@@ -40,17 +29,6 @@
       "published_date": "Wed, 16 Dec 2026 14:29:13 GMT",
       "scrape_timestamp": "2026-12-16T15:02:14.598379+00:00",
       "content": "Universal £150 licence fee unveiled as part of big shake-up for UK’s national broadcaster",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Tackling the global energy affordability challenge",
-      "link": "https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342",
-      "published_date": "Wed, 16 Dec 2026 13:16:44 GMT",
-      "scrape_timestamp": "2026-12-16T15:02:14.998837+00:00",
-      "content": "War in the Middle East and the ongoing Russian invasion of Ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-Covid rebound",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3574,11 +3552,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Altria makes final offer to buy Imperial Brands",
+      "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+      "published_date": "Wed, 23 Dec 2026 13:37:25 GMT",
+      "scrape_timestamp": "2026-12-23T14:02:34.486070+00:00",
+      "content": "Takeover bid of £40 a share for London-listed company comes after four previous proposals were rebuffed",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Brussels moves to ‘reset’ ties with Israel",
+      "link": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 13:18:56 GMT",
+      "scrape_timestamp": "2026-12-23T14:02:34.886425+00:00",
+      "content": "European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T13:02:51.775777+00:00",
+  "last_updated": "2026-12-23T14:02:52.398617+00:00",
   "metadata": {
-    "total_runs": 3968,
+    "total_runs": 3969,
     "sources": [
       "Financial Times"
     ],
