@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "New York passes bill targeting Amazon delivery model",
-      "link": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 21:25:11 GMT",
-      "scrape_timestamp": "2026-12-17T22:02:12.613855+00:00",
-      "content": "Legislation backed by mayor Zohran Mamdani will make it mandatory for delivery operators to be licensed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: Nasdaq soars as AI optimism returns",
-      "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 21:43:48 GMT",
-      "scrape_timestamp": "2026-12-17T23:02:10.593223+00:00",
-      "content": "Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
       "link": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 01:30:36 GMT",
@@ -3112,11 +3090,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 16:27:17 GMT",
+      "scrape_timestamp": "2026-12-24T22:02:18.549131+00:00",
+      "content": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T21:02:26.305430+00:00",
+  "last_updated": "2026-12-24T22:02:38.060982+00:00",
   "metadata": {
-    "total_runs": 4000,
+    "total_runs": 4001,
     "sources": [
       "Financial Times"
     ],
