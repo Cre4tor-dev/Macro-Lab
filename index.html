@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-24 02:03 UTC</title>
+  <title>Macro Lab — 2026-12-24 03:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-24 02:03 UTC<br>Seuil alerte: 5.0 · 52 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-24 03:02 UTC<br>Seuil alerte: 5.0 · 53 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">313</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">314</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">52</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">53</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.2</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (313 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (314 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="15.89" data-date="2026-12-17" data-themes="war_conflict" data-text="china signals extension of us trade war truce donald trump had said détente would be extended past january 10 deadline ahead of g20 summit">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1074,6 +1074,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-21">Mon, 21 Dec 2026 17:23:49</time>
     <span class="kw-hint">🔑 china, bond</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="5.60" data-date="2026-12-24" data-themes="sanctions_major" data-text="is this the end for nvidia in china? new us export controls on ai chips make the outlook for jensen huang’s company even dimmer">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 5.60 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: china">5.6 <sup>ℹ</sup></span>
+    <span class="theme-tag">🚫 Sanctions</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1" target="_blank" rel="noopener">Is this the end for Nvidia in China?</a></h3>
+  <p class="preview card-detail">New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-24">Thu, 24 Dec 2026 01:04:15</time>
+    <span class="kw-hint">🔑 china</span>
   </div>
 </article>
 <article class="card card-alert" data-score="5.58" data-date="2026-12-22" data-themes="sanctions_major" data-text="china summons its chipmakers over threat from new us export controls cxmt and ymtc called in to report on stocks of key chipmaking equipment targeted by legislation">
@@ -4969,7 +4983,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"],
     datasets: [{
-      data: [60, 20, 28, 43, 57, 43, 3],
+      data: [60, 20, 28, 43, 57, 43, 4],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -4983,7 +4997,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [26, 1, 5, 2, 3, 1];
+const themeValues = [26, 1, 5, 2, 4, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',

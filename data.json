@@ -3442,11 +3442,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Is this the end for Nvidia in China?",
+      "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 01:04:15 GMT",
+      "scrape_timestamp": "2026-12-24T03:02:38.001552+00:00",
+      "content": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T02:03:40.628894+00:00",
+  "last_updated": "2026-12-24T03:02:55.087749+00:00",
   "metadata": {
-    "total_runs": 3981,
+    "total_runs": 3982,
     "sources": [
       "Financial Times"
     ],
