@@ -2,154 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
-      "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:54.834050+00:00",
-      "content": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Sergey Brin’s remaking of Google",
-      "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:09 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:55.034243+00:00",
-      "content": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The ghosts of corrections past",
-      "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:55.234437+00:00",
-      "content": "If things get worse for stocks, the Fed won’t be able to save us",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Think the unthinkable and nationalise AI",
-      "link": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
-      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:55.434737+00:00",
-      "content": "Market forces can’t resolve the financial, ethical and existential risks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Gulf states seek their own paths out of Iran crosshairs",
-      "link": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:55.634960+00:00",
-      "content": "US allies in the region fear any action by Washington could result in attacks on their territory",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Drahi gives up control of Optimum in $25bn debt restructuring",
       "link": "https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 05:19:35 GMT",
       "scrape_timestamp": "2026-12-17T06:03:56.435772+00:00",
       "content": "French billionaire faces heavy losses as former Altice USA files for bankruptcy",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump steps up pressure campaign on Cuba",
-      "link": "https://www.ft.com/content/33eb6ca4-d230-4c15-bc47-e25d391b43e2?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:56.635985+00:00",
-      "content": "The US president has suggested there could be military action in Cuba, but there are no signs of a military build-up",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The biggest London takeover in a decade?",
-      "link": "https://www.ft.com/content/b0c4b9a6-fd5a-45d7-9542-1eed9b113e85?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:26 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:57.541239+00:00",
-      "content": "Altria and Japan Tobacco have submitted a third bid for Imperial Brands as part of a takeover dance",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Setback for new data centres and power plants as UK grid connections delayed",
-      "link": "https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:26 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:57.741439+00:00",
-      "content": "Britain’s electricity system has been overwhelmed by growing demand from new infrastructure projects",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Merz’s reforms stall in Germany after far-right regional victory",
-      "link": "https://www.ft.com/content/be832267-3437-45e5-989a-a3804206a05c?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:17 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:57.941750+00:00",
-      "content": "Rising coalition tensions plague landmark pension and job market reforms",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Can Nvidia remain the central bank of AI?",
-      "link": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
-      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:58.742727+00:00",
-      "content": "Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Europe’s electricity problem",
-      "link": "https://www.ft.com/content/708be6a3-58b1-4b3c-b916-686a50d47f50?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:16 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:59.343268+00:00",
-      "content": "The cost of energy is hurting the industrial competitiveness of the region",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
-      "link": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:09 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:59.543445+00:00",
-      "content": "Investors led by the private capital giant say they were forced to sell their shares in Keter at a knockdown price",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
-      "link": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 05:00:09 GMT",
-      "scrape_timestamp": "2026-12-17T06:03:59.943809+00:00",
-      "content": "Past deals involving the private equity group offer clues for easyJet’s executives on what to expect",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3442,11 +3299,176 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The SpaceX moonshot | FT Film",
+      "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+      "published_date": "Thu, 24 Dec 2026 05:01:35 GMT",
+      "scrape_timestamp": "2026-12-24T05:02:59.498596+00:00",
+      "content": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Pimco weighs $300mn football transfer rights deal with Apollo",
+      "link": "https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-24T05:02:59.698779+00:00",
+      "content": "Package includes rights to payments owed to Premier League clubs for player purchases",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+      "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-24T05:02:59.898971+00:00",
+      "content": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK imports of prefabricated Chinese steel surge to £950mn",
+      "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:00.099157+00:00",
+      "content": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "National Lottery under pressure to meet giving pledges as ticket sales fall",
+      "link": "https://www.ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10",
+      "published_date": "Thu, 24 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:00.299327+00:00",
+      "content": "Contributions by UK prize draw operator to ‘good causes’ hit lowest quarterly figure on record this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Scottish salmon farms paid too little rent for the seabed, say experts",
+      "link": "https://www.ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:00.499541+00:00",
+      "content": "Crown Estate Scotland collected just £12.5mn in rents from the aquaculture industry in the year to March 2025",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What 48 cathedrals tell us about the state of our faith",
+      "link": "https://www.ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf",
+      "published_date": "Thu, 24 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:00.699794+00:00",
+      "content": "We found extravagant beauty but also many places that seem lost and confused",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "published_date": "Thu, 24 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:00.900034+00:00",
+      "content": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump family crypto ventures hard hit in digital assets slump",
+      "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:01.100266+00:00",
+      "content": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The row over military service that threatens Israel’s new government",
+      "link": "https://www.ft.com/content/bdc1bfa0-a6a6-4b36-85f9-d816184e75cb?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:17 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:01.300552+00:00",
+      "content": "Exemption for ultra-Orthodox religious students threatens to divide Gadi Eisenkot’s coalition ahead of budget",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Global trade: a nativity story",
+      "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:17 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:01.500771+00:00",
+      "content": "The Markangel Carney, the three wise men and a Starlink in the east",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Inside Moderna’s cancer vaccine factory",
+      "link": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:01.701062+00:00",
+      "content": "The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+      "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:01.901274+00:00",
+      "content": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
+      "link": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:02.101578+00:00",
+      "content": "Party’s popularity with Christians comes after decades of ceding the faith’s voters to Republicans",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Climate change cost London’s economy £2.5bn this summer",
+      "link": "https://www.ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-24T05:03:02.301783+00:00",
+      "content": "Flash flooding one of the biggest threats with 320,000 homes and businesses at high risk, says mayor Sadiq Khan",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T04:03:09.298268+00:00",
+  "last_updated": "2026-12-24T05:03:16.590219+00:00",
   "metadata": {
-    "total_runs": 3983,
+    "total_runs": 3984,
     "sources": [
       "Financial Times"
     ],
