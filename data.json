@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Imperial Brands rejects £28.8bn bid from rivals",
-      "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0",
-      "published_date": "Thu, 17 Dec 2026 07:22:09 GMT",
-      "scrape_timestamp": "2026-12-17T08:02:45.685642+00:00",
-      "content": "London-listed cigarette maker says approach from Altria and Japan Tobacco undervalues the company",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
       "link": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 09:45:06 GMT",
@@ -172,17 +161,6 @@
       "published_date": "Thu, 17 Dec 2026 13:42:07 GMT",
       "scrape_timestamp": "2026-12-17T14:02:19.761065+00:00",
       "content": "Trump administration official to be questioned by Senate banking committee over how sophisticated AI chips fell into hands of Chinese companies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham vows to replace House of Lords",
-      "link": "https://www.ft.com/content/467c1566-d883-44da-8f99-6ee99033cba4",
-      "published_date": "Thu, 17 Dec 2026 07:06:41 GMT",
-      "scrape_timestamp": "2026-12-17T14:02:20.962210+00:00",
-      "content": "UK prime minister announces measure as part of 10-year plan for the country",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3398,11 +3376,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 07:17:24 GMT",
+      "scrape_timestamp": "2026-12-24T08:02:59.518492+00:00",
+      "content": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+      "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 06:07:06 GMT",
+      "scrape_timestamp": "2026-12-24T08:03:00.038808+00:00",
+      "content": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T07:02:56.802499+00:00",
+  "last_updated": "2026-12-24T08:03:17.409146+00:00",
   "metadata": {
-    "total_runs": 3986,
+    "total_runs": 3987,
     "sources": [
       "Financial Times"
     ],
