@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Burnham’s plea for time and tax rises",
-      "link": "https://www.ft.com/content/32254b5b-fd87-4578-a5ed-f9bc2f54007a?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 16:45:28 GMT",
-      "scrape_timestamp": "2026-12-17T17:02:13.865777+00:00",
-      "content": "His 10-year plan uses the language of Brexit populists to make an argument for a larger state",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts",
-      "link": "https://www.ft.com/content/a60a1c7e-c2a6-42b6-a387-1f593c899748?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 16:36:15 GMT",
-      "scrape_timestamp": "2026-12-17T17:02:14.065971+00:00",
-      "content": "Capping the cost of long-distance journeys could diminish financial incentive for commuters to travel off-peak",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US passes bill to ban Chinese cars",
-      "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 16:34:39 GMT",
-      "scrape_timestamp": "2026-12-17T17:02:14.266167+00:00",
-      "content": "Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Why Trump’s Board of Peace will fail in Gaza",
       "link": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
       "published_date": "Thu, 17 Dec 2026 17:54:50 GMT",
@@ -139,17 +106,6 @@
       "published_date": "Fri, 18 Dec 2026 01:30:36 GMT",
       "scrape_timestamp": "2026-12-18T02:02:57.601765+00:00",
       "content": "Howard Lutnick lashes out at Scott Bessent as Republicans join effort to overturn president’s veto of Epstein bill",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI’s next frontier is the factory floor",
-      "link": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 17:00:20 GMT",
-      "scrape_timestamp": "2026-12-18T02:02:58.602706+00:00",
-      "content": "Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3213,9 +3169,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T16:03:01.532257+00:00",
+  "last_updated": "2026-12-24T17:02:38.992020+00:00",
   "metadata": {
-    "total_runs": 3995,
+    "total_runs": 3996,
     "sources": [
       "Financial Times"
     ],
