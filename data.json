@@ -3321,11 +3321,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russia and Ukraine begin holiday ceasefire",
+      "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 11:40:08 GMT",
+      "scrape_timestamp": "2026-12-24T12:03:06.009058+00:00",
+      "content": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Buying a castle — the ultimate ‘Irish dream’",
+      "link": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 10:59:47 GMT",
+      "scrape_timestamp": "2026-12-24T12:03:07.086396+00:00",
+      "content": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ben Wallace charged with terrorism by Russian military court",
+      "link": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 10:30:23 GMT",
+      "scrape_timestamp": "2026-12-24T12:03:07.286580+00:00",
+      "content": "Former UK defence secretary is accused in absentia of ‘assisting terrorist activity’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T11:02:39.909651+00:00",
+  "last_updated": "2026-12-24T12:03:24.473346+00:00",
   "metadata": {
-    "total_runs": 3990,
+    "total_runs": 3991,
     "sources": [
       "Financial Times"
     ],
