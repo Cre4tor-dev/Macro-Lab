@@ -3420,11 +3420,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China’s year of the robot",
+      "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 01:00:07 GMT",
+      "scrape_timestamp": "2026-12-24T02:03:21.766168+00:00",
+      "content": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tokyo’s dying nightlife",
+      "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 01:00:07 GMT",
+      "scrape_timestamp": "2026-12-24T02:03:21.966392+00:00",
+      "content": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T01:03:01.955055+00:00",
+  "last_updated": "2026-12-24T02:03:40.628894+00:00",
   "metadata": {
-    "total_runs": 3980,
+    "total_runs": 3981,
     "sources": [
       "Financial Times"
     ],

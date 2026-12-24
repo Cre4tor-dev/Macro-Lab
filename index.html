@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-24 01:03 UTC</title>
+  <title>Macro Lab — 2026-12-24 02:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,12 +130,12 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-24 01:03 UTC<br>Seuil alerte: 5.0 · 52 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-24 02:03 UTC<br>Seuil alerte: 5.0 · 52 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">311</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">313</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
     <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">52</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.2</div></div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (311 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (313 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="15.89" data-date="2026-12-17" data-themes="war_conflict" data-text="china signals extension of us trade war truce donald trump had said détente would be extended past january 10 deadline ahead of g20 summit">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1524,6 +1524,20 @@
     <span class="kw-hint">🔑 oil</span>
   </div>
 </article>
+<article class="card" data-score="3.18" data-date="2026-12-24" data-themes="" data-text="china’s year of the robot beijing is betting heavily on the technology but concerns of a bubble are emerging">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 3.18 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: china">3.2 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1" target="_blank" rel="noopener">China’s year of the robot</a></h3>
+  <p class="preview card-detail">Beijing is betting heavily on the technology but concerns of a bubble are emerging</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-24">Thu, 24 Dec 2026 01:00:07</time>
+    <span class="kw-hint">🔑 china</span>
+  </div>
+</article>
 <article class="card" data-score="3.13" data-date="2026-12-20" data-themes="" data-text="made in china: homegrown luxury brands challenge europe’s old guard labels win over chinese consumers with local designs and lower prices">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1620,6 +1634,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-21">Mon, 21 Dec 2026 21:40:20</time>
     <span class="kw-hint">🔑 china</span>
+  </div>
+</article>
+<article class="card" data-score="2.86" data-date="2026-12-24" data-themes="" data-text="tokyo’s dying nightlife inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 2.86 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: inflation">2.9 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1" target="_blank" rel="noopener">Tokyo’s dying nightlife</a></h3>
+  <p class="preview card-detail">Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-24">Thu, 24 Dec 2026 01:00:07</time>
+    <span class="kw-hint">🔑 inflation</span>
   </div>
 </article>
 <article class="card" data-score="2.83" data-date="2026-12-23" data-themes="" data-text="year in a word: blue wave inflation is a ‘country buster’ as donald trump observed in 2024">
@@ -4941,7 +4969,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"],
     datasets: [{
-      data: [60, 20, 28, 43, 57, 43, 1],
+      data: [60, 20, 28, 43, 57, 43, 3],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
