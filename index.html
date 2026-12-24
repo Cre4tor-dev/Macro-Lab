@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-24 22:02 UTC</title>
+  <title>Macro Lab — 2026-12-24 23:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-24 22:02 UTC<br>Seuil alerte: 5.0 · 47 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-24 23:02 UTC<br>Seuil alerte: 5.0 · 48 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">282</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">283</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">47</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">48</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.2</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (282 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (283 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="18.74" data-date="2026-12-24" data-themes="war_conflict" data-text="china’s export curbs on mini jet engines punish ukraine’s war effort kyiv officials and defence manufacturers say chinese trade regime is harder on ukraine than on russian companies">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -948,6 +948,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-24">Thu, 24 Dec 2026 10:30:23</time>
     <span class="kw-hint">🔑 military, russia</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="6.18" data-date="2026-12-24" data-themes="sanctions_major" data-text="trump set to impose export controls on ai chips to china president says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 6.18 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: china">6.2 <sup>ℹ</sup></span>
+    <span class="theme-tag">🚫 Sanctions</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1" target="_blank" rel="noopener">Trump set to impose export controls on AI chips to China</a></h3>
+  <p class="preview card-detail">President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-24">Thu, 24 Dec 2026 22:09:34</time>
+    <span class="kw-hint">🔑 china</span>
   </div>
 </article>
 <article class="card card-alert" data-score="5.98" data-date="2026-12-22" data-themes="" data-text="chile files criminal complaint against anglo staff over water pollution crisis spills from los bronces mine have stirred public anger in capital city of the world’s largest copper producer">
@@ -4535,7 +4549,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"],
     datasets: [{
-      data: [60, 20, 28, 43, 57, 43, 30],
+      data: [60, 20, 28, 43, 57, 43, 31],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -4549,7 +4563,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [23, 4, 1, 2, 1];
+const themeValues = [23, 5, 1, 2, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
