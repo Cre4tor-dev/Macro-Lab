@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Blair fumed after being told bombing Taliban would not be legal, papers show",
-      "link": "https://www.ft.com/content/afd50009-4667-4838-a794-ed05ac4176c0?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 00:01:06 GMT",
-      "scrape_timestamp": "2026-12-17T01:02:32.793455+00:00",
-      "content": "Reaction of former UK prime minister after 9/11 terror attacks revealed in latest National Archives release",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Japan interest rates could climb above 2% next year, economists say",
       "link": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 03:51:22 GMT",
@@ -3409,11 +3398,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
+      "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 23:40:38 GMT",
+      "scrape_timestamp": "2026-12-24T00:06:30.589452+00:00",
+      "content": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
+      "link": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 22:28:46 GMT",
+      "scrape_timestamp": "2026-12-24T00:06:32.078802+00:00",
+      "content": "Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nigerian judges uphold ruling that voids opposition leader’s presidential bid",
+      "link": "https://www.ft.com/content/fe807a48-1524-4a34-ac26-5714e8651567?syn-25a6b1a6=1",
+      "published_date": "Wed, 23 Dec 2026 22:00:56 GMT",
+      "scrape_timestamp": "2026-12-24T00:06:32.278965+00:00",
+      "content": "Appeal court backs decision that Atiku Abubakar’s party had been improperly constituted, throwing election campaign into further disarray",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-23T23:02:33.916174+00:00",
+  "last_updated": "2026-12-24T00:06:49.121204+00:00",
   "metadata": {
-    "total_runs": 3978,
+    "total_runs": 3979,
     "sources": [
       "Financial Times"
     ],
