@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Block to pay nearly $1bn to settle US money laundering probe",
-      "link": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 20:47:51 GMT",
-      "scrape_timestamp": "2026-12-17T21:02:25.705123+00:00",
-      "content": "Cash App owner admits criminal conduct over failures to prevent transactions financing offences including child exploitation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Two top Perella Weinberg rainmakers set to depart for rival Evercore",
-      "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 20:39:24 GMT",
-      "scrape_timestamp": "2026-12-17T21:02:25.905298+00:00",
-      "content": "Wall Street boutique is struggling to retain talent after the collapse of merger talks with Piper Sandler earlier this year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "New York passes bill targeting Amazon delivery model",
       "link": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 21:25:11 GMT",
@@ -3136,9 +3114,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T20:02:55.605334+00:00",
+  "last_updated": "2026-12-24T21:02:26.305430+00:00",
   "metadata": {
-    "total_runs": 3999,
+    "total_runs": 4000,
     "sources": [
       "Financial Times"
     ],
