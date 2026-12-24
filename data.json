@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
-      "link": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 00:14:01 GMT",
-      "scrape_timestamp": "2026-12-17T01:02:30.891169+00:00",
-      "content": "AI lab to cover higher interest costs through extra payments over the life of TeraWulf’s bonds that carry a 10.25% coupon",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Engineering nature China-style",
-      "link": "https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 00:30:06 GMT",
-      "scrape_timestamp": "2026-12-17T01:02:32.393115+00:00",
-      "content": "Researchers are finding hidden costs of Beijing’s project to plant billions of trees over the decades",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Japan interest rates could climb above 2% next year, economists say",
       "link": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 03:51:22 GMT",
@@ -3431,11 +3409,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anime goes from local hit to global licensing machine",
+      "link": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 00:01:06 GMT",
+      "scrape_timestamp": "2026-12-24T01:02:45.090507+00:00",
+      "content": "A successful franchise can become a commercial asset monetised across games, toys, merchandise, music and film",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T00:06:49.121204+00:00",
+  "last_updated": "2026-12-24T01:03:01.955055+00:00",
   "metadata": {
-    "total_runs": 3979,
+    "total_runs": 3980,
     "sources": [
       "Financial Times"
     ],
