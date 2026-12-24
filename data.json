@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-      "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 15:51:34 GMT",
-      "scrape_timestamp": "2026-12-17T17:02:11.118862+00:00",
-      "content": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "House votes to override Trump’s veto of Epstein bill",
-      "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 16:02:54 GMT",
-      "scrape_timestamp": "2026-12-17T17:02:12.119797+00:00",
-      "content": "Republican-controlled chamber repudiates the US president over release of files about the late sex offender",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
-      "link": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 15:36:40 GMT",
-      "scrape_timestamp": "2026-12-17T17:02:12.319960+00:00",
-      "content": "Proposal to overhaul upper chamber has sparked major constitutional row",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham’s plea for time and tax rises",
       "link": "https://www.ft.com/content/32254b5b-fd87-4578-a5ed-f9bc2f54007a?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 16:45:28 GMT",
@@ -62,17 +29,6 @@
       "published_date": "Thu, 17 Dec 2026 16:34:39 GMT",
       "scrape_timestamp": "2026-12-17T17:02:14.266167+00:00",
       "content": "Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "New Israeli government presses ahead with air strikes and settlements",
-      "link": "https://www.ft.com/content/d24b3dab-4e81-4000-acb9-06745fdebfae?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 15:22:51 GMT",
-      "scrape_timestamp": "2026-12-17T17:02:15.066951+00:00",
-      "content": "Country has repeatedly bombed Gaza and neighbouring countries despite change in rhetoric under Gadi Eisenkot",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -3257,9 +3213,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T15:02:38.874929+00:00",
+  "last_updated": "2026-12-24T16:03:01.532257+00:00",
   "metadata": {
-    "total_runs": 3994,
+    "total_runs": 3995,
     "sources": [
       "Financial Times"
     ],
