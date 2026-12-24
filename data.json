@@ -2,83 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Bank of England holds rates steady at 4%",
-      "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 12:40:36 GMT",
-      "scrape_timestamp": "2026-12-17T13:02:18.953115+00:00",
-      "content": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
-      "link": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 13:00:00 GMT",
-      "scrape_timestamp": "2026-12-17T13:02:20.398698+00:00",
-      "content": "Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
-      "link": "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 12:57:30 GMT",
-      "scrape_timestamp": "2026-12-17T13:02:20.598932+00:00",
-      "content": "EPPO searches anti-immigrant party’s offices on day of key coalition talks",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Wall Street builds an assembly line for injury lawsuits",
-      "link": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 12:37:30 GMT",
-      "scrape_timestamp": "2026-12-17T13:02:20.799161+00:00",
-      "content": "Legal firms have no public-market listings to provide new capital, but AI start-up Atticor has found an intriguing workaround",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Bank of England holds rates at 4%",
-      "link": "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21",
-      "published_date": "Thu, 17 Dec 2026 12:25:25 GMT",
-      "scrape_timestamp": "2026-12-17T13:02:20.999382+00:00",
-      "content": "A narrow majority of rate-setters thought there was not sufficient evidence for a back-to-back increase",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "What is in Andy Burnham’s 10-year plan?",
-      "link": "https://www.ft.com/content/40303be3-8633-4a75-a386-139af4f9093d?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 12:12:19 GMT",
-      "scrape_timestamp": "2026-12-17T13:02:21.199578+00:00",
-      "content": "Prime minister sets out his long-term agenda, including promises to abolish House of Lords and boost council housebuilding",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Ikea to open up to 300 smaller stores across Europe",
-      "link": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 12:07:53 GMT",
-      "scrape_timestamp": "2026-12-17T13:02:21.399761+00:00",
-      "content": "Furniture retailer’s expansion plans are its latest move to diversify away from large out-of-town warehouses",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Lutnick to be grilled by US lawmakers about Nvidia chip scandal",
       "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 13:42:07 GMT",
@@ -3354,11 +3277,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’",
+      "link": "https://www.ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86",
+      "published_date": "Thu, 24 Dec 2026 12:30:07 GMT",
+      "scrape_timestamp": "2026-12-24T13:02:26.329377+00:00",
+      "content": "The vineyard owner on making Sussex fizz to rival the best champagne — and what he thinks about ‘newbies’ piling into the industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T12:03:24.473346+00:00",
+  "last_updated": "2026-12-24T13:02:43.805285+00:00",
   "metadata": {
-    "total_runs": 3991,
+    "total_runs": 3992,
     "sources": [
       "Financial Times"
     ],
