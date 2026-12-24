@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Why Trump’s Board of Peace will fail in Gaza",
-      "link": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
-      "published_date": "Thu, 17 Dec 2026 17:54:50 GMT",
-      "scrape_timestamp": "2026-12-17T18:02:50.996972+00:00",
-      "content": "Until Israel is held accountable, reconstruction efforts in the strip cannot succeed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Don’t expect the Lords to go quietly",
-      "link": "https://www.ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
-      "published_date": "Thu, 17 Dec 2026 17:44:43 GMT",
-      "scrape_timestamp": "2026-12-17T18:02:51.197120+00:00",
-      "content": "Burnham’s plan for a new UK ‘senate of the nations and regions’ will prove easier said than done",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
       "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 18:19:59 GMT",
@@ -3167,11 +3145,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Democrats say they will oppose any US military action in Cuba",
+      "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 16:33:57 GMT",
+      "scrape_timestamp": "2026-12-24T18:02:47.715891+00:00",
+      "content": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T17:02:38.992020+00:00",
+  "last_updated": "2026-12-24T18:03:09.596716+00:00",
   "metadata": {
-    "total_runs": 3996,
+    "total_runs": 3997,
     "sources": [
       "Financial Times"
     ],
