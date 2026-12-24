@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Lutnick to be grilled by US lawmakers about Nvidia chip scandal",
-      "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 13:42:07 GMT",
-      "scrape_timestamp": "2026-12-17T14:02:19.761065+00:00",
-      "content": "Trump administration official to be questioned by Senate banking committee over how sophisticated AI chips fell into hands of Chinese companies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "ECB raises interest rates a quarter point to 2.75%",
-      "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 13:49:57 GMT",
-      "scrape_timestamp": "2026-12-17T14:02:21.362615+00:00",
-      "content": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The ECB raises rates again and forecasts higher inflation next year",
-      "link": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
-      "published_date": "Thu, 17 Dec 2026 13:32:30 GMT",
-      "scrape_timestamp": "2026-12-17T14:02:22.905866+00:00",
-      "content": "The expected move puts the central bank into slightly restrictive territory",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "AI’s new model: Breaking windows and then getting paid to fix them",
-      "link": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 13:49:19 GMT",
-      "scrape_timestamp": "2026-12-17T15:02:20.933676+00:00",
-      "content": "The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Alleged conman inserts himself into US-Iran talks",
-      "link": "https://www.ft.com/content/e44f611b-d37f-4a7d-be80-e13a223b8f09?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 14:00:01 GMT",
-      "scrape_timestamp": "2026-12-17T15:02:23.349500+00:00",
-      "content": "Also in today’s newsletter: Donald Trump vetoes bill to release more Epstein files",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
       "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 15:51:34 GMT",
@@ -3288,11 +3233,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Embattled asset managers notch up record dealmaking streak",
+      "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 13:00:08 GMT",
+      "scrape_timestamp": "2026-12-24T14:02:30.038220+00:00",
+      "content": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "London’s legal poaching slows in sign of market peak",
+      "link": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 13:00:07 GMT",
+      "scrape_timestamp": "2026-12-24T14:02:31.341616+00:00",
+      "content": "Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T13:02:43.805285+00:00",
+  "last_updated": "2026-12-24T14:02:48.841656+00:00",
   "metadata": {
-    "total_runs": 3992,
+    "total_runs": 3993,
     "sources": [
       "Financial Times"
     ],
