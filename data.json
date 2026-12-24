@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-      "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 18:19:59 GMT",
-      "scrape_timestamp": "2026-12-17T19:02:01.420450+00:00",
-      "content": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Peers lash out at Burnham’s plans to abolish House of Lords",
-      "link": "https://www.ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 18:31:47 GMT",
-      "scrape_timestamp": "2026-12-17T19:02:03.481272+00:00",
-      "content": "King Charles publicly signals concerns about proposal for new ‘senate of the nations and regions’ in PM’s 10-year plan",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham’s ambitions for UK state face test of fiscal reality",
-      "link": "https://www.ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea?syn-25a6b1a6=1",
-      "published_date": "Thu, 17 Dec 2026 18:23:02 GMT",
-      "scrape_timestamp": "2026-12-17T19:02:03.681478+00:00",
-      "content": "Blueprint promises ‘public control’ in a range of areas but economists point to squeezed public finances",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Block to pay nearly $1bn to settle US money laundering probe",
       "link": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
       "published_date": "Thu, 17 Dec 2026 20:47:51 GMT",
@@ -3156,11 +3123,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "published_date": "Thu, 24 Dec 2026 18:13:50 GMT",
+      "scrape_timestamp": "2026-12-24T19:02:10.955360+00:00",
+      "content": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-24T18:03:09.596716+00:00",
+  "last_updated": "2026-12-24T19:02:31.097923+00:00",
   "metadata": {
-    "total_runs": 3997,
+    "total_runs": 3998,
     "sources": [
       "Financial Times"
     ],
