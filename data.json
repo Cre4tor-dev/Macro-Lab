@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-      "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 22:25:29 GMT",
-      "scrape_timestamp": "2026-12-18T23:02:18.214393+00:00",
-      "content": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-      "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 22:32:13 GMT",
-      "scrape_timestamp": "2026-12-18T23:02:18.414576+00:00",
-      "content": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
       "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 23:46:30 GMT",
@@ -2630,9 +2608,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T22:02:35.106845+00:00",
+  "last_updated": "2026-12-25T23:02:31.998086+00:00",
   "metadata": {
-    "total_runs": 4025,
+    "total_runs": 4026,
     "sources": [
       "Financial Times"
     ],
