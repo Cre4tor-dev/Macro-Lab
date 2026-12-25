@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The twisted victory of globalisation",
-      "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
-      "published_date": "Fri, 18 Dec 2026 16:00:09 GMT",
-      "scrape_timestamp": "2026-12-18T17:02:22.713885+00:00",
-      "content": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham has a plan — but can he pay for it?",
-      "link": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 15:58:50 GMT",
-      "scrape_timestamp": "2026-12-18T17:02:22.914091+00:00",
-      "content": "The PM’s opponents are right to frame it as 10 years of tax rises",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Santa pause",
       "link": "https://www.ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3",
       "published_date": "Fri, 18 Dec 2026 16:30:09 GMT",
@@ -2740,9 +2718,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T15:02:33.755464+00:00",
+  "last_updated": "2026-12-25T16:02:38.479014+00:00",
   "metadata": {
-    "total_runs": 4018,
+    "total_runs": 4019,
     "sources": [
       "Financial Times"
     ],
