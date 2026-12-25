@@ -13,28 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales",
-      "link": "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 07:49:42 GMT",
-      "scrape_timestamp": "2026-12-18T09:02:47.565632+00:00",
-      "content": "ONS says 0.3% increase in November driven in part by strong video game sales",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India’s Motel 6 owner Oyo goes public on third attempt",
-      "link": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 07:17:16 GMT",
-      "scrape_timestamp": "2026-12-18T09:02:47.765826+00:00",
-      "content": "Shares in parent company Prism surge in Mumbai after it raised $360mn in long-delayed listing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham defends plan to scrap House of Lords",
       "link": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 09:59:51 GMT",
@@ -2960,9 +2938,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T07:02:59.481516+00:00",
+  "last_updated": "2026-12-25T08:03:03.743375+00:00",
   "metadata": {
-    "total_runs": 4010,
+    "total_runs": 4011,
     "sources": [
       "Financial Times"
     ],
