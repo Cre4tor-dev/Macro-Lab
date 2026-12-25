@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
-      "link": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 11:33:11 GMT",
-      "scrape_timestamp": "2026-12-18T12:03:00.084571+00:00",
-      "content": "De Meo blamed Gucci’s woes on the brand’s ‘depressed’ employees failing to take a constructive approach to its turnaround",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Why does Burnham want to scrap the House of Lords?",
-      "link": "https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 11:05:49 GMT",
-      "scrape_timestamp": "2026-12-18T12:03:01.567039+00:00",
-      "content": "And what does the UK prime minister want to replace it with?",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
       "link": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 12:13:35 GMT",
@@ -40,17 +18,6 @@
       "published_date": "Fri, 18 Dec 2026 12:17:01 GMT",
       "scrape_timestamp": "2026-12-18T13:02:29.329550+00:00",
       "content": "Pledge for 95% of electricity in Britain to come from low-carbon sources by 2030 was introduced by Ed Miliband",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Can mavericks rescue the high street with housing?",
-      "link": "https://www.ft.com/content/4b8632cf-8d5b-412a-a044-8820b9600039?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 12:00:11 GMT",
-      "scrape_timestamp": "2026-12-18T13:02:29.729891+00:00",
-      "content": "Across the UK, entrepreneurs on a mission to save their thoroughfares are converting forlorn, boarded-up buildings into homes — aiming to restore not just town centres, but community pride",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2859,11 +2826,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+      "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 11:00:08 GMT",
+      "scrape_timestamp": "2026-12-25T12:03:10.795387+00:00",
+      "content": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T11:02:39.791952+00:00",
+  "last_updated": "2026-12-25T12:03:27.603494+00:00",
   "metadata": {
-    "total_runs": 4014,
+    "total_runs": 4015,
     "sources": [
       "Financial Times"
     ],
