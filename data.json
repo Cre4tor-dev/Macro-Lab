@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "It is back to basics for investors",
-      "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 18:00:10 GMT",
-      "scrape_timestamp": "2026-12-18T19:02:16.206179+00:00",
-      "content": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
       "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 20:44:52 GMT",
@@ -2707,9 +2696,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T17:02:44.240672+00:00",
+  "last_updated": "2026-12-25T18:03:03.824909+00:00",
   "metadata": {
-    "total_runs": 4020,
+    "total_runs": 4021,
     "sources": [
       "Financial Times"
     ],
