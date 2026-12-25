@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Santa pause",
-      "link": "https://www.ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3",
-      "published_date": "Fri, 18 Dec 2026 16:30:09 GMT",
-      "scrape_timestamp": "2026-12-18T18:02:40.310902+00:00",
-      "content": "The final rate meetings of 2026 are over and delivered a Christmas gift for UK borrowers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Robinhood users trading with Grok AI can opt out of human controls",
       "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 18:34:38 GMT",
@@ -2718,9 +2707,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T16:02:38.479014+00:00",
+  "last_updated": "2026-12-25T17:02:44.240672+00:00",
   "metadata": {
-    "total_runs": 4019,
+    "total_runs": 4020,
     "sources": [
       "Financial Times"
     ],
