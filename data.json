@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Bank of Japan raises rates to 31-year high",
-      "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 03:00:05 GMT",
-      "scrape_timestamp": "2026-12-18T04:02:36.863326+00:00",
-      "content": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Chinese IPO applications plummet 94% in second half",
       "link": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 04:02:42 GMT",
@@ -3081,9 +3070,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T02:03:35.197301+00:00",
+  "last_updated": "2026-12-25T03:02:56.856387+00:00",
   "metadata": {
-    "total_runs": 4005,
+    "total_runs": 4006,
     "sources": [
       "Financial Times"
     ],
