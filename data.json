@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
-      "link": "https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 06:00:02 GMT",
-      "scrape_timestamp": "2026-12-18T07:02:37.529447+00:00",
-      "content": "Also in this newsletter: Europe’s steel industry wants Brussels to ‘show backbone’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Momentum vs volatility vs fundamentals",
       "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 06:30:02 GMT",
@@ -2870,11 +2859,132 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wine investors toast gains after three years in the red",
+      "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:05.761609+00:00",
+      "content": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Can Oxford’s great library adapt to the AI era?",
+      "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:05.961793+00:00",
+      "content": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "There’s a reason we return to old films at Christmas",
+      "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+      "published_date": "Fri, 25 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:06.161983+00:00",
+      "content": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How the Gulf conflict reshaped the global airline map",
+      "link": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:06.362164+00:00",
+      "content": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+      "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:06.762536+00:00",
+      "content": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
+      "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:07.162961+00:00",
+      "content": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+      "link": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:07.597419+00:00",
+      "content": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
+      "link": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:07.997746+00:00",
+      "content": "England’s tax judges have had to grapple with difficult questions in 2026, from BBQ sauce to teeth aligners",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Spectacular Northern Lights draw tourists during dark Nordic winter",
+      "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:08.398136+00:00",
+      "content": "Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+      "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:08.598322+00:00",
+      "content": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "In Turkey, insults are no laughing matter",
+      "link": "https://www.ft.com/content/e5a8e822-bb6e-4d04-86f9-109d4770797e?syn-25a6b1a6=1",
+      "published_date": "Fri, 25 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-25T06:04:08.798497+00:00",
+      "content": "Verbal abuse has become a thriving legal industry — and a tool of political suppression",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T05:02:47.836890+00:00",
+  "last_updated": "2026-12-25T06:04:23.809750+00:00",
   "metadata": {
-    "total_runs": 4008,
+    "total_runs": 4009,
     "sources": [
       "Financial Times"
     ],
