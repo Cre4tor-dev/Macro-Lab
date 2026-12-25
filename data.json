@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The twin trials dragging down a political dynasty",
-      "link": "https://www.ft.com/content/65975ddb-d1e3-4793-b190-9b1b9c5dfd93?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 06:30:55 GMT",
-      "scrape_timestamp": "2026-12-18T07:02:37.329266+00:00",
-      "content": "Philippine vice-president Sara Duterte has been barred from office while her father faces charges of crimes against humanity",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Momentum vs volatility vs fundamentals",
-      "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 06:30:02 GMT",
-      "scrape_timestamp": "2026-12-18T09:02:46.558602+00:00",
-      "content": "Plus, the BoE’s real inflation target",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Japan approves sweeping defence overhaul to combat rising threats",
       "link": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 08:25:55 GMT",
@@ -2982,9 +2960,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T06:04:23.809750+00:00",
+  "last_updated": "2026-12-25T07:02:59.481516+00:00",
   "metadata": {
-    "total_runs": 4009,
+    "total_runs": 4010,
     "sources": [
       "Financial Times"
     ],
