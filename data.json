@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
-      "link": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 01:30:36 GMT",
-      "scrape_timestamp": "2026-12-18T02:02:57.601765+00:00",
-      "content": "Howard Lutnick lashes out at Scott Bessent as Republicans join effort to overturn president’s veto of Epstein bill",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Will Narendra Modi’s luck hold in the new year?",
-      "link": "https://www.ft.com/content/f27e343b-5844-4954-b832-7fc3959af8b0?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 01:30:01 GMT",
-      "scrape_timestamp": "2026-12-18T03:02:48.018979+00:00",
-      "content": "Plus, troubles mount in the domestic aviation sector",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bank of Japan raises rates to 31-year high",
       "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 03:00:05 GMT",
@@ -3103,9 +3081,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T01:02:45.094372+00:00",
+  "last_updated": "2026-12-25T02:03:35.197301+00:00",
   "metadata": {
-    "total_runs": 4004,
+    "total_runs": 4005,
     "sources": [
       "Financial Times"
     ],
