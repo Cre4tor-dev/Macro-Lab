@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-      "link": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 21:29:35 GMT",
-      "scrape_timestamp": "2026-12-18T22:02:21.478131+00:00",
-      "content": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
       "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 22:25:29 GMT",
@@ -2641,9 +2630,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T21:02:42.777270+00:00",
+  "last_updated": "2026-12-25T22:02:35.106845+00:00",
   "metadata": {
-    "total_runs": 4024,
+    "total_runs": 4025,
     "sources": [
       "Financial Times"
     ],
