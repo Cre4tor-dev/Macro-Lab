@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Japan approves sweeping defence overhaul to combat rising threats",
-      "link": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 08:25:55 GMT",
-      "scrape_timestamp": "2026-12-18T09:02:47.365330+00:00",
-      "content": "Prime Minister Sanae Takaichi has already sought large increase in security spending",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Burnham defends plan to scrap House of Lords",
       "link": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
       "published_date": "Fri, 18 Dec 2026 09:59:51 GMT",
@@ -2938,9 +2927,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T08:03:03.743375+00:00",
+  "last_updated": "2026-12-25T09:02:42.301178+00:00",
   "metadata": {
-    "total_runs": 4011,
+    "total_runs": 4012,
     "sources": [
       "Financial Times"
     ],
