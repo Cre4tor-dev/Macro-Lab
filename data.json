@@ -2584,11 +2584,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Global real house prices suffer longest losing streak since 2008",
+      "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 14:00:09 GMT",
+      "scrape_timestamp": "2026-12-26T15:02:29.790023+00:00",
+      "content": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-26T14:02:31.975917+00:00",
+  "last_updated": "2026-12-26T15:02:48.984887+00:00",
   "metadata": {
-    "total_runs": 4041,
+    "total_runs": 4042,
     "sources": [
       "Financial Times"
     ],
