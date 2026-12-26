@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China pulls first screenings of ‘Dune: Part Three’",
-      "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-      "published_date": "Sat, 19 Dec 2026 11:39:02 GMT",
-      "scrape_timestamp": "2026-12-19T12:02:43.886801+00:00",
-      "content": "Cancellations linked to interview with costume designer who said outfits worn by the film’s protagonist were inspired by the Dalai Lama’s robes",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
       "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
       "published_date": "Sat, 19 Dec 2026 14:00:00 GMT",
@@ -2597,9 +2586,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-26T11:02:23.647010+00:00",
+  "last_updated": "2026-12-26T12:03:14.141854+00:00",
   "metadata": {
-    "total_runs": 4038,
+    "total_runs": 4039,
     "sources": [
       "Financial Times"
     ],
