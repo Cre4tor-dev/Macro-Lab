@@ -2441,11 +2441,176 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China on course for $300bn tax record after crackdown on wealthy",
+      "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:54.697637+00:00",
+      "content": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Stop checking your phone and embrace Twixtmas",
+      "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+      "published_date": "Sat, 26 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:55.098036+00:00",
+      "content": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+      "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:55.298313+00:00",
+      "content": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Amazon falls further behind Starlink in satellite internet race",
+      "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:10 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:55.698695+00:00",
+      "content": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+      "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:56.099117+00:00",
+      "content": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Luxury yachts prove no safe harbour from cyber attack",
+      "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:10 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:56.299352+00:00",
+      "content": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Iranian women defying singing ban",
+      "link": "https://www.ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c",
+      "published_date": "Sat, 26 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:56.795979+00:00",
+      "content": "A new generation of female singers is challenging restrictions on artistic freedom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Long queue times for UK travellers at German airports spark claims of treaty breach",
+      "link": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:56.996202+00:00",
+      "content": "Maximum time spent waiting in line in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anti-fox hunting MP attacked by fox",
+      "link": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:29 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:57.196410+00:00",
+      "content": "Lib Dem Andrew George was prominent in successful campaign to ban hunting with dogs in 2004",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+      "link": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:20 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:57.797025+00:00",
+      "content": "Fintechs have been battling to combat financial crime after winning millions of customers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Foreign universities step up India campus openings",
+      "link": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:19 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:58.397641+00:00",
+      "content": "Push comes as institutions in the UK and US experience sharp falls in student recruitment from abroad",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China dominates DR Congo mining despite US drive for share of spoils",
+      "link": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:19 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:58.597837+00:00",
+      "content": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The noisiest London Underground journeys, measured",
+      "link": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:10 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:58.798033+00:00",
+      "content": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Mexico’s drive to build a chip sector on back of AI boom",
+      "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:10 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:58.998230+00:00",
+      "content": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Year in a word: Super El Niño",
+      "link": "https://www.ft.com/content/65a3f8f4-7419-40f4-bf35-0cf1483f64c3?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 05:00:10 GMT",
+      "scrape_timestamp": "2026-12-26T06:03:59.398645+00:00",
+      "content": "It has been an exceptional climate event and it hasn’t peaked yet",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-26T05:03:11.599740+00:00",
+  "last_updated": "2026-12-26T06:04:14.643141+00:00",
   "metadata": {
-    "total_runs": 4032,
+    "total_runs": 4033,
     "sources": [
       "Financial Times"
     ],
