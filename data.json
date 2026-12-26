@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Germany’s Diehl family enters race for TK Elevator business",
-      "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
-      "published_date": "Sat, 19 Dec 2026 09:35:09 GMT",
-      "scrape_timestamp": "2026-12-19T10:02:10.700129+00:00",
-      "content": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
       "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
       "published_date": "Sat, 19 Dec 2026 11:00:00 GMT",
@@ -2595,11 +2584,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+      "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+      "published_date": "Sat, 26 Dec 2026 09:33:47 GMT",
+      "scrape_timestamp": "2026-12-26T10:02:23.112302+00:00",
+      "content": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-26T09:02:41.894789+00:00",
+  "last_updated": "2026-12-26T10:02:42.242600+00:00",
   "metadata": {
-    "total_runs": 4036,
+    "total_runs": 4037,
     "sources": [
       "Financial Times"
     ],
