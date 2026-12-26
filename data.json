@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-      "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-      "published_date": "Sat, 19 Dec 2026 11:00:00 GMT",
-      "scrape_timestamp": "2026-12-19T11:02:03.873604+00:00",
-      "content": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China pulls first screenings of ‘Dune: Part Three’",
       "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
       "published_date": "Sat, 19 Dec 2026 11:39:02 GMT",
@@ -2595,11 +2584,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Exclusive: The secret lives of MI6’s top female spies",
+      "link": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 10:42:27 GMT",
+      "scrape_timestamp": "2026-12-26T11:02:06.783436+00:00",
+      "content": "SIS officers reveal why women often make the best spies for our times. First published in 2022",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-26T10:02:42.242600+00:00",
+  "last_updated": "2026-12-26T11:02:23.647010+00:00",
   "metadata": {
-    "total_runs": 4037,
+    "total_runs": 4038,
     "sources": [
       "Financial Times"
     ],
