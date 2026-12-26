@@ -2595,11 +2595,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The wild year in the world’s hottest stock market",
+      "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+      "published_date": "Sat, 26 Dec 2026 02:00:09 GMT",
+      "scrape_timestamp": "2026-12-26T03:02:31.278194+00:00",
+      "content": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-26T02:03:10.056183+00:00",
+  "last_updated": "2026-12-26T03:02:50.231979+00:00",
   "metadata": {
-    "total_runs": 4029,
+    "total_runs": 4030,
     "sources": [
       "Financial Times"
     ],
