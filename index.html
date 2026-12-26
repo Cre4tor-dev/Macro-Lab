@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-25 23:02 UTC</title>
+  <title>Macro Lab — 2026-12-26 00:06 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,12 +130,12 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-25 23:02 UTC<br>Seuil alerte: 5.0 · 44 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-26 00:06 UTC<br>Seuil alerte: 5.0 · 44 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">237</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">236</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
     <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">44</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.3</div></div>
@@ -160,13 +160,13 @@
       <span class="toolbar-label" style="min-width:36px">📅 Jour</span>
       <select class="date-select" id="dateSelect" onchange="applyFilters()">
         <option value="">Tous</option>
-        <option value="2026-12-25">Fri 25 Dec</option>
+        <option value="2026-12-26">Sat 26 Dec</option>
+<option value="2026-12-25">Fri 25 Dec</option>
 <option value="2026-12-24">Thu 24 Dec</option>
 <option value="2026-12-23">Wed 23 Dec</option>
 <option value="2026-12-22">Tue 22 Dec</option>
 <option value="2026-12-21">Mon 21 Dec</option>
 <option value="2026-12-20">Sun 20 Dec</option>
-<option value="2026-12-19">Sat 19 Dec</option>
       </select>
       <span class="result-count" id="resultCount"></span>
     </div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (237 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (236 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="18.74" data-date="2026-12-24" data-themes="war_conflict" data-text="china’s export curbs on mini jet engines punish ukraine’s war effort kyiv officials and defence manufacturers say chinese trade regime is harder on ukraine than on russian companies">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1410,20 +1410,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-23">Wed, 23 Dec 2026 14:30:06</time>
     <span class="kw-hint">🔑 boj</span>
-  </div>
-</article>
-<article class="card" data-score="3.10" data-date="2026-12-18" data-themes="" data-text="trump holds meeting with feuding cabinet members lutnick and bessent tensions between the commerce and treasury secretaries have spilled into the open over the nvidia scandal">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 3.10 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: treasury">3.1 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1" target="_blank" rel="noopener">Trump holds meeting with feuding cabinet members Lutnick and Bessent</a></h3>
-  <p class="preview card-detail">Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-18">Fri, 18 Dec 2026 23:46:30</time>
-    <span class="kw-hint">🔑 treasury</span>
   </div>
 </article>
 <article class="card card-alert" data-score="3.00" data-date="2026-12-22" data-themes="sanctions_major" data-text="what us chip export controls will mean for nvidia and the world powerful package of legislation could unsettle american allies, including the netherlands, japan and south korea">
@@ -3903,9 +3889,9 @@ const axisOpts  = { grid: { color: gridColor }, ticks: { color: tickColor, font:
 new Chart(document.getElementById('chartDays'), {
   type: 'bar',
   data: {
-    labels: ["12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25"],
+    labels: ["12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26"],
     datasets: [{
-      data: [20, 28, 43, 57, 43, 31, 14],
+      data: [28, 43, 57, 43, 31, 14, 0],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,

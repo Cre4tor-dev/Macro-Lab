@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-      "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-      "published_date": "Fri, 18 Dec 2026 23:46:30 GMT",
-      "scrape_timestamp": "2026-12-19T00:05:55.033568+00:00",
-      "content": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The big cultural quiz of 2026",
       "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
       "published_date": "Sat, 19 Dec 2026 05:00:20 GMT",
@@ -2608,9 +2597,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-25T23:02:31.998086+00:00",
+  "last_updated": "2026-12-26T00:06:39.389537+00:00",
   "metadata": {
-    "total_runs": 4026,
+    "total_runs": 4027,
     "sources": [
       "Financial Times"
     ],
