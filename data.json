@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The economics of Manchester United’s decline",
-      "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 12:00:01 GMT",
-      "scrape_timestamp": "2026-12-20T13:02:08.457577+00:00",
-      "content": "The fall of a footballing giant reveals the costs of a broken production function",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US intelligence points to Russia in deadly Serbian blast",
       "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
       "published_date": "Sun, 20 Dec 2026 12:38:04 GMT",
       "scrape_timestamp": "2026-12-20T13:02:09.058012+00:00",
       "content": "Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Is the tech sell-off over?",
-      "link": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 12:00:01 GMT",
-      "scrape_timestamp": "2026-12-20T13:02:09.888759+00:00",
-      "content": "Market Questions is the FT’s guide to the week ahead",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2608,9 +2586,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T11:02:39.632222+00:00",
+  "last_updated": "2026-12-27T12:02:59.023012+00:00",
   "metadata": {
-    "total_runs": 4062,
+    "total_runs": 4063,
     "sources": [
       "Financial Times"
     ],
