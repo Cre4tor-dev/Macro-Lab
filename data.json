@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US intelligence points to Russia in deadly Serbian blast",
-      "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 12:38:04 GMT",
-      "scrape_timestamp": "2026-12-20T13:02:09.058012+00:00",
-      "content": "Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "There are two affordability crises",
       "link": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
       "published_date": "Sun, 20 Dec 2026 16:00:01 GMT",
@@ -2584,11 +2573,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Serbs vote for president to succeed Vučić in new political era",
+      "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+      "published_date": "Sun, 27 Dec 2026 11:44:46 GMT",
+      "scrape_timestamp": "2026-12-27T13:02:14.668987+00:00",
+      "content": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T12:02:59.023012+00:00",
+  "last_updated": "2026-12-27T13:02:31.917274+00:00",
   "metadata": {
-    "total_runs": 4063,
+    "total_runs": 4064,
     "sources": [
       "Financial Times"
     ],
