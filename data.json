@@ -2606,11 +2606,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan’s infrastructure ‘time bombs’",
+      "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+      "published_date": "Sun, 27 Dec 2026 02:00:10 GMT",
+      "scrape_timestamp": "2026-12-27T03:02:57.745383+00:00",
+      "content": "Deadly Saitama sinkhole highlights danger of ageing sewers, bridges and tunnels",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+      "link": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+      "published_date": "Sun, 27 Dec 2026 02:00:10 GMT",
+      "scrape_timestamp": "2026-12-27T03:02:58.746334+00:00",
+      "content": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T02:03:15.658719+00:00",
+  "last_updated": "2026-12-27T03:03:15.132755+00:00",
   "metadata": {
-    "total_runs": 4053,
+    "total_runs": 4054,
     "sources": [
       "Financial Times"
     ],
