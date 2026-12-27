@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "FirstFT: OpenAI faces harsher demands from lenders",
-      "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 21:59:56 GMT",
-      "scrape_timestamp": "2026-12-20T23:02:40.721943+00:00",
-      "content": "Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Has Australia’s economic luck finally run out?",
       "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 00:40:10 GMT",
@@ -2564,9 +2553,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T21:02:30.891495+00:00",
+  "last_updated": "2026-12-27T22:02:44.824655+00:00",
   "metadata": {
-    "total_runs": 4072,
+    "total_runs": 4073,
     "sources": [
       "Financial Times"
     ],
