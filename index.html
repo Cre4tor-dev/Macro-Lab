@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-27 15:02 UTC</title>
+  <title>Macro Lab — 2026-12-27 16:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-27 15:02 UTC<br>Seuil alerte: 5.0 · 48 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-27 16:02 UTC<br>Seuil alerte: 5.0 · 49 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
     <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">235</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">48</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">49</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.5</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -190,7 +190,21 @@
 
   <div class="view active" id="view-top">
     <div class="section-title">Top 20 articles — cette heure</div>
-    <div id="cards-top"><article class="card card-alert" data-score="18.74" data-date="2026-12-24" data-themes="war_conflict" data-text="china’s export curbs on mini jet engines punish ukraine’s war effort kyiv officials and defence manufacturers say chinese trade regime is harder on ukraine than on russian companies">
+    <div id="cards-top"><article class="card card-alert" data-score="19.38" data-date="2026-12-27" data-themes="war_conflict" data-text="kremlin’s war against ukraine spills across nato borders poland says suspected russian drone crashed on its territory after finland shoots down cruise missile">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 19.38 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, nato, ukraine, russia">19.4 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1" target="_blank" rel="noopener">Kremlin’s war against Ukraine spills across Nato borders</a></h3>
+  <p class="preview card-detail">Poland says suspected Russian drone crashed on its territory after Finland shoots down cruise missile</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-27">Sun, 27 Dec 2026 15:08:39</time>
+    <span class="kw-hint">🔑 war, nato, ukraine, russia</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="18.74" data-date="2026-12-24" data-themes="war_conflict" data-text="china’s export curbs on mini jet engines punish ukraine’s war effort kyiv officials and defence manufacturers say chinese trade regime is harder on ukraine than on russian companies">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 18.74 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, ukraine, russia, china">18.7 <sup>ℹ</sup></span>
@@ -218,7 +232,7 @@
     <span class="kw-hint">🔑 war, russia, oil</span>
   </div>
 </article>
-<article class="card card-alert" data-score="12.61" data-date="2026-12-23" data-themes="war_conflict,central_bank" data-text="bank of korea staff vow ‘all-out war’ as government confirms relocation plan central bank argues it needs to be close to financial institutions in seoul, while government is pushing for regional development">
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="12.61" data-date="2026-12-23" data-themes="war_conflict,central_bank" data-text="bank of korea staff vow ‘all-out war’ as government confirms relocation plan central bank argues it needs to be close to financial institutions in seoul, while government is pushing for regional development">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 12.61 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war">12.6 <sup>ℹ</sup></span>
@@ -231,7 +245,7 @@
     <time datetime="2026-12-23">Wed, 23 Dec 2026 03:42:30</time>
     <span class="kw-hint">🔑 war</span>
   </div>
-</article>
+</article></div></div>
 <div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="11.79" data-date="2026-12-23" data-themes="war_conflict" data-text="spacex confirms it slowed satellite communication system in ukraine elon musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its starshield system">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -455,26 +469,26 @@
     <time datetime="2026-12-24">Thu, 24 Dec 2026 05:00:18</time>
     <span class="kw-hint">🔑 war</span>
   </div>
-</article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="7.92" data-date="2026-12-23" data-themes="" data-text="russian strikes pummel ukraine ahead of trump’s christmas truce local authorities said at least 16 people killed shortly before start of two-day ceasefire on christmas eve">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 7.92 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: ukraine, russia">7.9 <sup>ℹ</sup></span>
-    
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1" target="_blank" rel="noopener">Russian strikes pummel Ukraine ahead of Trump’s Christmas truce</a></h3>
-  <p class="preview card-detail">Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-23">Wed, 23 Dec 2026 14:37:33</time>
-    <span class="kw-hint">🔑 ukraine, russia</span>
-  </div>
 </article></div></div></div>
   </div>
 
   <div class="view" id="view-all">
     <div class="section-title">Historique complet — 7 derniers jours (235 articles)</div>
-    <div id="cards-all"><article class="card card-alert" data-score="18.74" data-date="2026-12-24" data-themes="war_conflict" data-text="china’s export curbs on mini jet engines punish ukraine’s war effort kyiv officials and defence manufacturers say chinese trade regime is harder on ukraine than on russian companies">
+    <div id="cards-all"><article class="card card-alert" data-score="19.38" data-date="2026-12-27" data-themes="war_conflict" data-text="kremlin’s war against ukraine spills across nato borders poland says suspected russian drone crashed on its territory after finland shoots down cruise missile">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 19.38 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, nato, ukraine, russia">19.4 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1" target="_blank" rel="noopener">Kremlin’s war against Ukraine spills across Nato borders</a></h3>
+  <p class="preview card-detail">Poland says suspected Russian drone crashed on its territory after Finland shoots down cruise missile</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-27">Sun, 27 Dec 2026 15:08:39</time>
+    <span class="kw-hint">🔑 war, nato, ukraine, russia</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="18.74" data-date="2026-12-24" data-themes="war_conflict" data-text="china’s export curbs on mini jet engines punish ukraine’s war effort kyiv officials and defence manufacturers say chinese trade regime is harder on ukraine than on russian companies">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 18.74 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, ukraine, russia, china">18.7 <sup>ℹ</sup></span>
@@ -2630,20 +2644,6 @@
     
   </div>
 </article>
-<article class="card" data-score="0.00" data-date="2026-12-20" data-themes="" data-text="there are two affordability crises households can’t afford daily life and governments cannot afford to protect them">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1" target="_blank" rel="noopener">There are two affordability crises</a></h3>
-  <p class="preview card-detail">Households can’t afford daily life and governments cannot afford to protect them</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-20">Sun, 20 Dec 2026 16:00:01</time>
-    
-  </div>
-</article>
 <article class="card" data-score="0.00" data-date="2026-12-21" data-themes="" data-text="singapore auctions hermès handbags, jewellery and supercars seized from money launderers more than 200 properties, dozens of cars and cash recovered from international gang that funnelled $2.3bn through city-state">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -3877,7 +3877,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27"],
     datasets: [{
-      data: [43, 57, 43, 31, 14, 21, 18],
+      data: [43, 57, 43, 31, 14, 21, 19],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -3891,7 +3891,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [5, 1, 19, 3, 1];
+const themeValues = [5, 1, 20, 3, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
