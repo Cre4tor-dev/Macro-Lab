@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
-      "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 20:30:37 GMT",
-      "scrape_timestamp": "2026-12-20T21:02:46.240879+00:00",
-      "content": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "FirstFT: OpenAI faces harsher demands from lenders",
       "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
       "published_date": "Sun, 20 Dec 2026 21:59:56 GMT",
@@ -2575,9 +2564,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T20:03:02.890240+00:00",
+  "last_updated": "2026-12-27T21:02:30.891495+00:00",
   "metadata": {
-    "total_runs": 4071,
+    "total_runs": 4072,
     "sources": [
       "Financial Times"
     ],
