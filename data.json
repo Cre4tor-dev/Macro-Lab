@@ -2551,11 +2551,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump says China export controls bill will become law without his signature",
+      "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "published_date": "Sun, 27 Dec 2026 22:18:51 GMT",
+      "scrape_timestamp": "2026-12-27T23:02:29.495039+00:00",
+      "content": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T22:02:44.824655+00:00",
+  "last_updated": "2026-12-27T23:02:48.087138+00:00",
   "metadata": {
-    "total_runs": 4073,
+    "total_runs": 4074,
     "sources": [
       "Financial Times"
     ],
