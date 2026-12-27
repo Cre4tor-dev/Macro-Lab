@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
-      "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 19:36:20 GMT",
-      "scrape_timestamp": "2026-12-20T20:02:15.471627+00:00",
-      "content": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
       "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
       "published_date": "Sun, 20 Dec 2026 20:30:37 GMT",
@@ -2562,11 +2551,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+      "published_date": "Sun, 27 Dec 2026 19:00:00 GMT",
+      "scrape_timestamp": "2026-12-27T20:02:44.984834+00:00",
+      "content": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Planning for united Ireland to be stepped up, says deputy Irish PM",
+      "link": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1",
+      "published_date": "Sun, 27 Dec 2026 17:41:45 GMT",
+      "scrape_timestamp": "2026-12-27T20:02:46.096839+00:00",
+      "content": "Proposals for ‘next natural step’ towards reunification likely to be presented next year, Simon Harris insists, but UK government dismisses possibility of a border poll",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T19:02:21.231155+00:00",
+  "last_updated": "2026-12-27T20:03:02.890240+00:00",
   "metadata": {
-    "total_runs": 4070,
+    "total_runs": 4071,
     "sources": [
       "Financial Times"
     ],
