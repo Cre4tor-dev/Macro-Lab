@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "China’s AI industry is in a dark mood",
-      "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 18:00:01 GMT",
-      "scrape_timestamp": "2026-12-20T19:02:13.026771+00:00",
-      "content": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
       "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
       "published_date": "Sun, 20 Dec 2026 19:36:20 GMT",
@@ -51,17 +40,6 @@
       "published_date": "Sun, 20 Dec 2026 20:30:37 GMT",
       "scrape_timestamp": "2026-12-20T21:02:46.240879+00:00",
       "content": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Record numbers of people fly home for Christmas",
-      "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
-      "published_date": "Sun, 20 Dec 2026 18:00:01 GMT",
-      "scrape_timestamp": "2026-12-20T21:02:47.442237+00:00",
-      "content": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2584,11 +2562,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI debt insurance surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "published_date": "Sun, 27 Dec 2026 17:00:00 GMT",
+      "scrape_timestamp": "2026-12-27T18:02:38.186987+00:00",
+      "content": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-27T17:02:31.120901+00:00",
+  "last_updated": "2026-12-27T18:02:58.643070+00:00",
   "metadata": {
-    "total_runs": 4068,
+    "total_runs": 4069,
     "sources": [
       "Financial Times"
     ],
