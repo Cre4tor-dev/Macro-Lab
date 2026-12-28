@@ -2562,11 +2562,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "HSBC cracks down on property loans in Hong Kong",
+      "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 01:31:51 GMT",
+      "scrape_timestamp": "2026-12-28T02:04:15.645343+00:00",
+      "content": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T01:02:53.380345+00:00",
+  "last_updated": "2026-12-28T02:04:32.382562+00:00",
   "metadata": {
-    "total_runs": 4076,
+    "total_runs": 4077,
     "sources": [
       "Financial Times"
     ],
