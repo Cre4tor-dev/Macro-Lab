@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-      "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 21:40:20 GMT",
-      "scrape_timestamp": "2026-12-21T22:02:18.199633+00:00",
-      "content": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
-      "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 21:59:01 GMT",
-      "scrape_timestamp": "2026-12-21T23:02:28.312171+00:00",
-      "content": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UN to appoint its first interim leader in more than 60 years",
       "link": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 22:26:16 GMT",
@@ -2496,11 +2474,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
+      "link": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 21:28:34 GMT",
+      "scrape_timestamp": "2026-12-28T22:02:57.087174+00:00",
+      "content": "Also in today’s newsletter: Singapore brings criminal charges against Megaspeed and China puts brakes on infrastructure spending splurge",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T21:02:56.576919+00:00",
+  "last_updated": "2026-12-28T22:03:14.819147+00:00",
   "metadata": {
-    "total_runs": 4096,
+    "total_runs": 4097,
     "sources": [
       "Financial Times"
     ],
