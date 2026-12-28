@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The Trump presidency could implode",
-      "link": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 12:13:20 GMT",
-      "scrape_timestamp": "2026-12-21T13:02:49.625788+00:00",
-      "content": "His control of the Republican Party is slipping away",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How did my 2026 predictions do?",
-      "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 12:31:02 GMT",
-      "scrape_timestamp": "2026-12-21T13:02:51.346725+00:00",
-      "content": "Trump’s stalled tariff campaign, China’s lasting export dependence and the elusive middle-power alliance",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Mother Russia — a post-Soviet caper of surveillance and small-time crime",
-      "link": "https://www.ft.com/content/c040ed99-9417-4ace-8f52-666ca5e7d127?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 12:30:02 GMT",
-      "scrape_timestamp": "2026-12-21T13:02:51.546890+00:00",
-      "content": "Lauren Yee’s comedy offers a light-hearted take on the chaos of early 1990s Russia in a smart, funny chamber piece at London’s Hampstead Theatre",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "European gas prices tumble as mild weather eases fears of supply crunch",
       "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 13:38:00 GMT",
@@ -51,17 +18,6 @@
       "published_date": "Mon, 21 Dec 2026 14:00:02 GMT",
       "scrape_timestamp": "2026-12-21T15:02:50.903834+00:00",
       "content": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK protests to Saudi Arabia after rape allegations against diplomats",
-      "link": "https://www.ft.com/content/3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 12:46:19 GMT",
-      "scrape_timestamp": "2026-12-21T15:02:51.104105+00:00",
-      "content": "Pair reported to have left UK after two incidents reported on same day in October",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2529,11 +2485,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s Cuban fireworks are a gamble",
+      "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 12:39:45 GMT",
+      "scrape_timestamp": "2026-12-28T13:02:38.109628+00:00",
+      "content": "Will the leadership in Havana retaliate or dig in?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T12:04:02.857504+00:00",
+  "last_updated": "2026-12-28T13:02:57.699658+00:00",
   "metadata": {
-    "total_runs": 4087,
+    "total_runs": 4088,
     "sources": [
       "Financial Times"
     ],
