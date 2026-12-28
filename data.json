@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Has Australia’s economic luck finally run out?",
-      "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 00:40:10 GMT",
-      "scrape_timestamp": "2026-12-21T01:06:54.658590+00:00",
-      "content": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
       "link": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 03:31:09 GMT",
@@ -2562,11 +2551,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Voters will not wait another decade for change, union chief warns Burnham",
+      "link": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "scrape_timestamp": "2026-12-28T01:02:36.514192+00:00",
+      "content": "TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T00:06:59.510111+00:00",
+  "last_updated": "2026-12-28T01:02:53.380345+00:00",
   "metadata": {
-    "total_runs": 4075,
+    "total_runs": 4076,
     "sources": [
       "Financial Times"
     ],
