@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Dealing with the stronger dollar",
-      "link": "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 06:30:02 GMT",
-      "scrape_timestamp": "2026-12-21T08:04:00.195599+00:00",
-      "content": "You can’t beat it, so you’d better hedge it",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
       "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
       "published_date": "Mon, 21 Dec 2026 08:12:46 GMT",
@@ -2463,11 +2452,143 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:54:20 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:34.541996+00:00",
+      "content": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
+      "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 06:37:16 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:34.942395+00:00",
+      "content": "Former prime minister has vowed to go back despite having been sentenced to death in absentia",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Private equity is coming for your pension pot",
+      "link": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:46:01 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:35.852988+00:00",
+      "content": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
+      "link": "https://www.ft.com/content/093f20a8-586c-462e-8c21-f03f5028ea5e?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:36.053163+00:00",
+      "content": "Party wants to give individual pension savers greater choice",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Slopes on the ropes: are Italy’s small ski resorts worth rescuing?",
+      "link": "https://www.ft.com/content/6e5e7d26-c1b2-47d4-8581-e9c754bb886f?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:36.253359+00:00",
+      "content": "Business at luxury skiing destinations booms, but Italian families complain they are being priced out",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Politicians need to promise less and deliver more",
+      "link": "https://www.ft.com/content/87752d42-9b3b-45e0-9697-83ae373f8baf?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:36.453579+00:00",
+      "content": "The era of offering hope is over — mainstream leaders seeking to stop the far right must adopt the Nike slogan and just do it",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "London house prices set to fall further in 2027, according to FT poll",
+      "link": "https://www.ft.com/content/9038969f-1aec-44cf-a1e8-52c6a3c5db9b?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:36.653861+00:00",
+      "content": "High mortgage rates could weigh on demand in the capital, which other UK regions have outperformed for years",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Botched mis-selling redress harms UK reputation",
+      "link": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+      "published_date": "Mon, 28 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:36.854082+00:00",
+      "content": "FCA must be seen to be holding those responsible for car finance compensation fiasco to account",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Curator’s pick: ‘Venice from the Lagoon’ by JMW Turner",
+      "link": "https://www.ft.com/content/79388bc7-ced3-4b7d-9ce7-f8d69d4fd91c?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:37.054274+00:00",
+      "content": "Curator Charlotte Topsfield chooses her favourite work from ‘Turner in January’, a collection of 38 watercolours shown at Edinburgh’s National Galleries of Scotland: National at the start of every year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "OpenAI’s rocky road to IPO",
+      "link": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:11 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:37.654827+00:00",
+      "content": "ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Drinks groups ditch or dilute goals for water use as world gets thirstier",
+      "link": "https://www.ft.com/content/3ce99487-1458-4f55-bf0c-ce84cee092ba",
+      "published_date": "Mon, 28 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:37.855044+00:00",
+      "content": "Targets are recast or revoked as consumption rises and areas of high risk for water receive more attention",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Grid delays threaten UK’s switch to electric buses and trucks",
+      "link": "https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-28T07:03:38.055268+00:00",
+      "content": "Transport companies want to be prioritised alongside other heavy industries in net zero push",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T06:05:59.452611+00:00",
+  "last_updated": "2026-12-28T07:03:52.174649+00:00",
   "metadata": {
-    "total_runs": 4081,
+    "total_runs": 4082,
     "sources": [
       "Financial Times"
     ],
