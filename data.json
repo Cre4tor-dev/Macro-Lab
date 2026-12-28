@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "European gas prices tumble as mild weather eases fears of supply crunch",
-      "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 13:38:00 GMT",
-      "scrape_timestamp": "2026-12-21T15:02:50.160523+00:00",
-      "content": "Natural gas futures have fallen by a third since late October",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "How should Democrats re-engage with the world?",
-      "link": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 14:00:02 GMT",
-      "scrape_timestamp": "2026-12-21T15:02:50.903834+00:00",
-      "content": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "EU and UK approve plan to delay EV tariffs",
       "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 15:29:39 GMT",
@@ -40,17 +18,6 @@
       "published_date": "Mon, 21 Dec 2026 15:10:02 GMT",
       "scrape_timestamp": "2026-12-21T16:02:30.798619+00:00",
       "content": "Authorities investigate explosions that destroyed Barič site and killed 16 people",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The woeful role of AI in Britain’s 10-year plan",
-      "link": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
-      "published_date": "Mon, 21 Dec 2026 13:37:48 GMT",
-      "scrape_timestamp": "2026-12-21T17:02:16.918810+00:00",
-      "content": "Andy Burnham may have changed his mind about its importance, but he hasn’t gone far enough",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2496,11 +2463,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump to speak after US launched strike on Cuba",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 13:48:41 GMT",
+      "scrape_timestamp": "2026-12-28T14:02:54.099081+00:00",
+      "content": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T13:02:57.699658+00:00",
+  "last_updated": "2026-12-28T14:03:13.914888+00:00",
   "metadata": {
-    "total_runs": 4088,
+    "total_runs": 4089,
     "sources": [
       "Financial Times"
     ],
