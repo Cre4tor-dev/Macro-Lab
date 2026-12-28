@@ -2485,11 +2485,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+      "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 18:48:58 GMT",
+      "scrape_timestamp": "2026-12-28T20:02:19.068816+00:00",
+      "content": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T19:02:46.113598+00:00",
+  "last_updated": "2026-12-28T20:02:40.642780+00:00",
   "metadata": {
-    "total_runs": 4094,
+    "total_runs": 4095,
     "sources": [
       "Financial Times"
     ],
