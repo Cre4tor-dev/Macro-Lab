@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UN to appoint its first interim leader in more than 60 years",
-      "link": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 22:26:16 GMT",
-      "scrape_timestamp": "2026-12-21T23:02:28.712617+00:00",
-      "content": "Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Your doomscrolling is Big Tech’s profit-maxing secret weapon",
       "link": "https://www.ft.com/content/13ca773c-6dc6-4209-ae0e-5a0e0204af36?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 00:01:02 GMT",
@@ -2487,9 +2476,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T22:03:14.819147+00:00",
+  "last_updated": "2026-12-28T23:02:26.213206+00:00",
   "metadata": {
-    "total_runs": 4097,
+    "total_runs": 4098,
     "sources": [
       "Financial Times"
     ],
