@@ -2474,11 +2474,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US college athletes get a lesson in unequal economics",
+      "link": "https://www.ft.com/content/2f9cd935-d954-4388-a47b-aebe8bca650d?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 14:19:57 GMT",
+      "scrape_timestamp": "2026-12-28T15:02:38.698789+00:00",
+      "content": "Claiming that the spirit of ‘amateur’ sports justifies different rules is hard to square when there is so much money at stake",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T14:03:13.914888+00:00",
+  "last_updated": "2026-12-28T15:02:56.524494+00:00",
   "metadata": {
-    "total_runs": 4089,
+    "total_runs": 4090,
     "sources": [
       "Financial Times"
     ],
