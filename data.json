@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Lebanon arrests top former officials over Beirut port blast",
-      "link": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 17:49:47 GMT",
-      "scrape_timestamp": "2026-12-21T19:02:20.474557+00:00",
-      "content": "Move raises hope that justice may finally be served for the families of the more than 200 people killed in 2020",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Do countries need their own AI models?",
       "link": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 18:26:03 GMT",
       "scrape_timestamp": "2026-12-21T19:02:21.813891+00:00",
       "content": "Non-US nations should look at sharing technology capabilities",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Argentina taps China facility to ease debt repayment concerns",
-      "link": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 17:23:49 GMT",
-      "scrape_timestamp": "2026-12-21T19:02:22.214226+00:00",
-      "content": "Economy minister says $17bn bond repayments are covered after prolonged sell-off",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2485,11 +2463,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+      "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 17:30:29 GMT",
+      "scrape_timestamp": "2026-12-28T18:03:01.877624+00:00",
+      "content": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Putin admits Russian missile strayed into Finnish airspace",
+      "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 17:37:09 GMT",
+      "scrape_timestamp": "2026-12-28T18:03:02.815016+00:00",
+      "content": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T17:02:36.255432+00:00",
+  "last_updated": "2026-12-28T18:03:20.225116+00:00",
   "metadata": {
-    "total_runs": 4092,
+    "total_runs": 4093,
     "sources": [
       "Financial Times"
     ],
