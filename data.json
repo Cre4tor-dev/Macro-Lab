@@ -24,17 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "FT journalists pick their favourite non-FT articles of 2026",
-      "link": "https://www.ft.com/content/3ea0ff6a-23e1-415e-9b4b-a48f07b3dfbf",
-      "published_date": "Mon, 21 Dec 2026 06:00:03 GMT",
-      "scrape_timestamp": "2026-12-21T08:04:00.395767+00:00",
-      "content": "Stories from beyond the pale pink",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
       "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
       "published_date": "Mon, 21 Dec 2026 08:12:46 GMT",
@@ -2419,11 +2408,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China puts brakes on infrastructure spending splurge",
+      "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-28T06:05:40.478769+00:00",
+      "content": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The silent epidemic unleashed by heat",
+      "link": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-28T06:05:40.879153+00:00",
+      "content": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "America the unexceptional",
+      "link": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-28T06:05:41.079345+00:00",
+      "content": "The things that made the country unique are slowly but surely changing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+      "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+      "published_date": "Mon, 28 Dec 2026 05:00:02 GMT",
+      "scrape_timestamp": "2026-12-28T06:05:41.880155+00:00",
+      "content": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+      "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-28T06:05:42.080340+00:00",
+      "content": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T05:03:09.961424+00:00",
+  "last_updated": "2026-12-28T06:05:59.452611+00:00",
   "metadata": {
-    "total_runs": 4080,
+    "total_runs": 4081,
     "sources": [
       "Financial Times"
     ],
