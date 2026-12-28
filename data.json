@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "EU and UK approve plan to delay EV tariffs",
-      "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 15:29:39 GMT",
-      "scrape_timestamp": "2026-12-21T16:02:30.598437+00:00",
-      "content": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "EU sends officials to aid Serbia arms factory blast inquiry",
-      "link": "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 15:10:02 GMT",
-      "scrape_timestamp": "2026-12-21T16:02:30.798619+00:00",
-      "content": "Authorities investigate explosions that destroyed Barič site and killed 16 people",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Lebanon arrests top former officials over Beirut port blast",
       "link": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 17:49:47 GMT",
@@ -2485,11 +2463,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How Trump’s Cuba campaign unfolded",
+      "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 15:03:34 GMT",
+      "scrape_timestamp": "2026-12-28T16:02:37.396745+00:00",
+      "content": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Cuban drones that Trump claims threatened the US",
+      "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 15:46:07 GMT",
+      "scrape_timestamp": "2026-12-28T16:02:37.596952+00:00",
+      "content": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T15:02:56.524494+00:00",
+  "last_updated": "2026-12-28T16:02:56.712491+00:00",
   "metadata": {
-    "total_runs": 4090,
+    "total_runs": 4091,
     "sources": [
       "Financial Times"
     ],
