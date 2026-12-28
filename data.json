@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
-      "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 11:12:20 GMT",
-      "scrape_timestamp": "2026-12-21T13:02:50.426728+00:00",
-      "content": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "How did my 2026 predictions do?",
       "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
       "published_date": "Mon, 21 Dec 2026 12:31:02 GMT",
@@ -40,28 +29,6 @@
       "published_date": "Mon, 21 Dec 2026 12:30:02 GMT",
       "scrape_timestamp": "2026-12-21T13:02:51.546890+00:00",
       "content": "Lauren Yee’s comedy offers a light-hearted take on the chaos of early 1990s Russia in a smart, funny chamber piece at London’s Hampstead Theatre",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Year in a word: Cockroaches",
-      "link": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 11:23:48 GMT",
-      "scrape_timestamp": "2026-12-21T13:02:51.947280+00:00",
-      "content": "A snide comment spawned a protest movement in India",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
-      "link": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
-      "published_date": "Mon, 21 Dec 2026 11:20:25 GMT",
-      "scrape_timestamp": "2026-12-21T13:02:52.147523+00:00",
-      "content": "Member states unable to agree on local content and emissions rules",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2551,11 +2518,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Year in a word: The house",
+      "link": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1",
+      "published_date": "Mon, 28 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-28T12:03:44.912105+00:00",
+      "content": "Scott Bessent is daring you to bet against him",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-28T11:02:49.684519+00:00",
+  "last_updated": "2026-12-28T12:04:02.857504+00:00",
   "metadata": {
-    "total_runs": 4086,
+    "total_runs": 4087,
     "sources": [
       "Financial Times"
     ],
