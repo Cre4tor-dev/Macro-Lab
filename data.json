@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Hong Kong’s Jimmy Lai hospitalised",
-      "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 20:27:21 GMT",
-      "scrape_timestamp": "2026-12-22T21:02:12.645690+00:00",
-      "content": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds",
       "link": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 21:37:21 GMT",
@@ -2256,9 +2245,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T20:02:55.138291+00:00",
+  "last_updated": "2026-12-29T21:03:02.613087+00:00",
   "metadata": {
-    "total_runs": 4119,
+    "total_runs": 4120,
     "sources": [
       "Financial Times"
     ],
