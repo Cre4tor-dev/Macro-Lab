@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-      "link": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 18:17:54 GMT",
-      "scrape_timestamp": "2026-12-22T19:02:20.694892+00:00",
-      "content": "Incoming congressional representatives pledge to fight ‘self-dealing’ sale to the president’s library",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The good, the bad and the ugly in 2026",
-      "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 18:04:47 GMT",
-      "scrape_timestamp": "2026-12-22T19:02:21.954406+00:00",
-      "content": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-      "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 19:00:15 GMT",
-      "scrape_timestamp": "2026-12-22T20:02:26.609351+00:00",
-      "content": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Diego Maradona medical team sentenced to prison for role in footballer’s death",
       "link": "https://www.ft.com/content/e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 19:11:55 GMT",
@@ -2199,11 +2166,88 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+      "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 18:00:09 GMT",
+      "scrape_timestamp": "2026-12-29T19:02:06.907983+00:00",
+      "content": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US attack prompts Cuban clampdown on dissidents",
+      "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 18:23:10 GMT",
+      "scrape_timestamp": "2026-12-29T19:02:07.108191+00:00",
+      "content": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s reckless trifecta of wars of choice",
+      "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 17:40:36 GMT",
+      "scrape_timestamp": "2026-12-29T19:02:07.708767+00:00",
+      "content": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+      "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 18:15:47 GMT",
+      "scrape_timestamp": "2026-12-29T19:02:08.309373+00:00",
+      "content": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+      "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 17:50:04 GMT",
+      "scrape_timestamp": "2026-12-29T19:02:08.709790+00:00",
+      "content": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why did the US really attack Cuba?",
+      "link": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 17:49:12 GMT",
+      "scrape_timestamp": "2026-12-29T19:02:10.346920+00:00",
+      "content": "Washington says Havana posed a security threat. Experts aren’t so sure.",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Doomspending’ gives the US economy a bittersweet boost",
+      "link": "https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 17:28:31 GMT",
+      "scrape_timestamp": "2026-12-29T19:02:10.747303+00:00",
+      "content": "Lower-income households now lead total credit and debit card spending growth despite consumer pessimism",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T18:02:57.238868+00:00",
+  "last_updated": "2026-12-29T19:02:27.320539+00:00",
   "metadata": {
-    "total_runs": 4117,
+    "total_runs": 4118,
     "sources": [
       "Financial Times"
     ],
