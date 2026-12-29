@@ -35,17 +35,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "HMRC reprimanded for data breach affecting 8.5mn people",
-      "link": "https://www.ft.com/content/4e1eb392-f647-40f2-bf91-380910eba245?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 09:37:08 GMT",
-      "scrape_timestamp": "2026-12-22T11:02:28.690011+00:00",
-      "content": "Reform UK accuses tax authority of a cover-up, despite data regulator concluding there was no duty to inform individuals",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "European bank stocks set for worst year since 2022",
       "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 11:00:03 GMT",
@@ -2342,11 +2331,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK cannot support US strikes on Cuba, says Miliband",
+      "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 09:49:06 GMT",
+      "scrape_timestamp": "2026-12-29T10:02:32.875179+00:00",
+      "content": "Foreign secretary said Britain had not seen evidence to ‘justify this military action in international law’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Indonesia levy on miners’ profits hits shares",
+      "link": "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 08:30:07 GMT",
+      "scrape_timestamp": "2026-12-29T10:02:33.075370+00:00",
+      "content": "President Prabowo Subianto has sought to squeeze commodities export industries for state revenue",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T09:02:57.388737+00:00",
+  "last_updated": "2026-12-29T10:02:50.107975+00:00",
   "metadata": {
-    "total_runs": 4108,
+    "total_runs": 4109,
     "sources": [
       "Financial Times"
     ],
