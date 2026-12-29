@@ -24,28 +24,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "A year of economic progress and pitfalls",
-      "link": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 18:00:01 GMT",
-      "scrape_timestamp": "2026-12-22T19:02:22.154607+00:00",
-      "content": "2026 holds lessons for policymakers on the importance of timing and resolve",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Burnham pledges ‘culture change’ campaign after rape case shocks Britain",
-      "link": "https://www.ft.com/content/1824a69a-2830-424c-9299-ce818cebeee2?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 17:16:56 GMT",
-      "scrape_timestamp": "2026-12-22T19:02:22.354800+00:00",
-      "content": "Sexual abuse of Joanne Young has drawn parallels with France’s Gisèle Pelicot",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
       "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 19:00:15 GMT",
@@ -2223,9 +2201,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T17:02:53.062379+00:00",
+  "last_updated": "2026-12-29T18:02:57.238868+00:00",
   "metadata": {
-    "total_runs": 4116,
+    "total_runs": 4117,
     "sources": [
       "Financial Times"
     ],
