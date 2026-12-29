@@ -2,61 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Italy’s left agrees platform to challenge Meloni",
-      "link": "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 10:21:27 GMT",
-      "scrape_timestamp": "2026-12-22T11:02:26.435789+00:00",
-      "content": "Agreement to present united front against PM in next year’s election marks breakthrough for fragmented opposition",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Chip stocks fall on US export curbs",
-      "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 10:43:10 GMT",
-      "scrape_timestamp": "2026-12-22T11:02:27.689081+00:00",
-      "content": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Reckitt shares slide on China social media advertising warning",
-      "link": "https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 10:05:59 GMT",
-      "scrape_timestamp": "2026-12-22T11:02:28.489817+00:00",
-      "content": "London-listed maker of Durex and Strepsils says tighter restrictions dented revenues in the country",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "European bank stocks set for worst year since 2022",
-      "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 11:00:03 GMT",
-      "scrape_timestamp": "2026-12-22T12:03:09.866049+00:00",
-      "content": "Concerns over rising public debt and AI cyber risk weigh on sector",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Trump’s ‘most consequential accomplishment’: a new US judicial order",
-      "link": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 11:00:03 GMT",
-      "scrape_timestamp": "2026-12-22T12:03:10.402588+00:00",
-      "content": "The president has installed more than 300 federal judges, many of whom will be on the bench for decades",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The genius of being human",
       "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 12:13:57 GMT",
@@ -2355,9 +2300,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T10:02:50.107975+00:00",
+  "last_updated": "2026-12-29T11:02:35.281556+00:00",
   "metadata": {
-    "total_runs": 4109,
+    "total_runs": 4110,
     "sources": [
       "Financial Times"
     ],
