@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The sell-off in bank stocks",
-      "link": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 06:30:03 GMT",
-      "scrape_timestamp": "2026-12-22T07:02:22.510978+00:00",
-      "content": "Plus, more on the chip-dollar",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "UK public sector borrowing falls by £1.1bn in November",
       "link": "https://www.ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 08:20:46 GMT",
@@ -2355,9 +2344,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T06:05:05.786437+00:00",
+  "last_updated": "2026-12-29T07:02:49.982268+00:00",
   "metadata": {
-    "total_runs": 4105,
+    "total_runs": 4106,
     "sources": [
       "Financial Times"
     ],
