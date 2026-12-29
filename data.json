@@ -2,55 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China summons its chipmakers over threat from new US export controls",
-      "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 05:12:13 GMT",
-      "scrape_timestamp": "2026-12-22T06:04:11.919782+00:00",
-      "content": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "FirstFT: US lawmakers back curbs on AI chip exports to China",
-      "link": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 05:30:58 GMT",
-      "scrape_timestamp": "2026-12-22T06:04:13.961824+00:00",
-      "content": "Also in today’s newsletter: euro depreciation and self-improving AI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The sell-off in bank stocks",
       "link": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 06:30:03 GMT",
       "scrape_timestamp": "2026-12-22T07:02:22.510978+00:00",
       "content": "Plus, more on the chip-dollar",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Best of FT Alphaville’s 2026",
-      "link": "https://www.ft.com/content/b4288dd8-068e-4fd8-81e8-8454514d7d6f",
-      "published_date": "Tue, 22 Dec 2026 06:00:03 GMT",
-      "scrape_timestamp": "2026-12-22T07:02:22.711071+00:00",
-      "content": "Come all ye faithful",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "ECB likely to raise rates again at start of the de Cos era",
-      "link": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
-      "published_date": "Tue, 22 Dec 2026 05:30:03 GMT",
-      "scrape_timestamp": "2026-12-22T07:02:23.111255+00:00",
-      "content": "Read the December scenario by the FT’s Monetary Policy Radar team",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2243,11 +2199,165 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "European IPOs buck global trend to shrink in 2026",
+      "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:46.195801+00:00",
+      "content": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The ‘Netanyahu Intifada’",
+      "link": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+      "published_date": "Tue, 29 Dec 2026 05:00:21 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:46.796152+00:00",
+      "content": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Charts of the Year 2026",
+      "link": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:48.029154+00:00",
+      "content": "Will AI transform the economy? And what will happen to Manchester City?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK banks fight their version of the £100k tax trap",
+      "link": "https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:48.229282+00:00",
+      "content": "Rules designed to keep lenders safe are deterring mergers that might otherwise help boost business",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "11 jolly ways to spend it in January",
+      "link": "https://www.ft.com/content/187ad699-4f37-43ce-b040-dabdf8b261c0",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:48.429408+00:00",
+      "content": "Secret saunas, King cakes, the best new winter rugs and more",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China has a trade advantage — but not because of subsidies",
+      "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:48.629558+00:00",
+      "content": "A system devoted to providing cheap labour, land and capital does not need preferential loans",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK parliament to snub Chinese premier during visit",
+      "link": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:49.029856+00:00",
+      "content": "Li Qiang will not be invited to address MPs and peers during next month’s trip in response to Beijing’s sanctions against several British legislators",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Everyone wants airport lounge access. That’s a big problem",
+      "link": "https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:49.229982+00:00",
+      "content": "Credit cards are mass-marketing exclusivity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+      "link": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:49.430102+00:00",
+      "content": "The Rock’s British status is a visceral issue for many on the Spanish right",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Civil service numbers hit 21-year high despite Labour’s vow of cuts",
+      "link": "https://www.ft.com/content/1827a37c-a29c-4b38-98df-320791fba715?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:12 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:49.630236+00:00",
+      "content": "Compulsory redundancies needed to meet Treasury’s targets, says Institute for Government think-tank",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why Copenhagen is the coolest place to knit",
+      "link": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+      "published_date": "Tue, 29 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:49.830361+00:00",
+      "content": "Handicrafts have hit the big time in the Danish capital, embraced in workshops and on fashion runways — and attracting tourists who fly in for ‘yarn crawls’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+      "link": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:50.030490+00:00",
+      "content": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tempted to keep the holiday going — in Costa Rica?",
+      "link": "https://www.ft.com/content/84026622-55ce-4a20-af1d-e1e422f0e2b2",
+      "published_date": "Tue, 29 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:50.230613+00:00",
+      "content": "The owners of an ‘if you know you know’ hotel in a surf spot have bought a 37-acre pocket of land to create a 49-eco-villa community embedded in the tropical canopy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK urged to stockpile critical minerals from old batteries",
+      "link": "https://www.ft.com/content/2b059305-76d0-4a0a-991a-94e54a2a46c1?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 05:00:03 GMT",
+      "scrape_timestamp": "2026-12-29T06:04:50.430726+00:00",
+      "content": "‘Black mass’ from discarded power sources contains metals such as lithium and cobalt and is essential to a range of industries",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T05:05:54.407531+00:00",
+  "last_updated": "2026-12-29T06:05:05.786437+00:00",
   "metadata": {
-    "total_runs": 4104,
+    "total_runs": 4105,
     "sources": [
       "Financial Times"
     ],
