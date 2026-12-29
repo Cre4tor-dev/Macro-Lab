@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "UK public sector borrowing falls by £1.1bn in November",
-      "link": "https://www.ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 08:20:46 GMT",
-      "scrape_timestamp": "2026-12-22T09:02:42.533318+00:00",
-      "content": "Drop largely reflects expected rise in student loan repayments",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Italy’s left agrees platform to challenge Meloni",
       "link": "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 10:21:27 GMT",
@@ -2355,9 +2344,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T08:03:52.989113+00:00",
+  "last_updated": "2026-12-29T09:02:57.388737+00:00",
   "metadata": {
-    "total_runs": 4107,
+    "total_runs": 4108,
     "sources": [
       "Financial Times"
     ],
