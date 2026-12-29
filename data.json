@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
-      "link": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 01:40:53 GMT",
-      "scrape_timestamp": "2026-12-22T02:03:15.627757+00:00",
-      "content": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "India looks to increase foreign ownership in public sector banks",
-      "link": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 01:30:03 GMT",
-      "scrape_timestamp": "2026-12-22T02:03:15.827964+00:00",
-      "content": "Also, your top stories of 2026",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Bank of Korea fights plan to move it out of Seoul",
-      "link": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744",
-      "published_date": "Tue, 22 Dec 2026 01:52:42 GMT",
-      "scrape_timestamp": "2026-12-22T04:02:52.890445+00:00",
-      "content": "Governor warns of threat to independence as Lee Jae Myung’s government eyes ways to boost economic activity outside Seoul",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "What US chip export controls will mean for Nvidia and the world",
       "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 04:49:27 GMT",
@@ -2430,11 +2397,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+      "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 01:00:01 GMT",
+      "scrape_timestamp": "2026-12-29T02:07:30.737537+00:00",
+      "content": "CSI 300 index on track for its biggest annual slide since the pandemic",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T01:08:22.847409+00:00",
+  "last_updated": "2026-12-29T02:07:49.316803+00:00",
   "metadata": {
-    "total_runs": 4100,
+    "total_runs": 4101,
     "sources": [
       "Financial Times"
     ],
