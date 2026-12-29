@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The genius of being human",
-      "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 12:13:57 GMT",
-      "scrape_timestamp": "2026-12-22T13:02:29.875649+00:00",
-      "content": "AI can outcompute us, but it cannot match our moral wisdom",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "When markets complicate life for policymakers",
-      "link": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 12:30:02 GMT",
-      "scrape_timestamp": "2026-12-22T13:02:30.989622+00:00",
-      "content": "Three lessons from three central bank meetings as the year draws to a close",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Northern Ireland nears budget deal after stand-off with London",
-      "link": "https://www.ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 12:04:58 GMT",
-      "scrape_timestamp": "2026-12-22T13:02:31.189801+00:00",
-      "content": "Finance minister urges executive parties to back offer of £1.5bn over three years, plus commitment to renegotiation on long-term funding",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "The twilight of a secretary-general — and the UN?",
       "link": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 14:05:05 GMT",
@@ -2322,9 +2289,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T12:03:41.346896+00:00",
+  "last_updated": "2026-12-29T13:02:51.673727+00:00",
   "metadata": {
-    "total_runs": 4111,
+    "total_runs": 4112,
     "sources": [
       "Financial Times"
     ],
