@@ -2342,11 +2342,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
+      "link": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
+      "published_date": "Tue, 29 Dec 2026 05:30:02 GMT",
+      "scrape_timestamp": "2026-12-29T08:03:35.204272+00:00",
+      "content": "War in Iran hindered accurate forecasts for central bank rate paths",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T07:02:49.982268+00:00",
+  "last_updated": "2026-12-29T08:03:52.989113+00:00",
   "metadata": {
-    "total_runs": 4106,
+    "total_runs": 4107,
     "sources": [
       "Financial Times"
     ],
