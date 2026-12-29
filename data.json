@@ -2408,11 +2408,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The six leaders running Cuba",
+      "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 02:22:58 GMT",
+      "scrape_timestamp": "2026-12-29T03:04:41.410197+00:00",
+      "content": "The complex power structure of the island’s communist regime has hampered negotiations with the US",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T02:07:49.316803+00:00",
+  "last_updated": "2026-12-29T03:05:00.652127+00:00",
   "metadata": {
-    "total_runs": 4101,
+    "total_runs": 4102,
     "sources": [
       "Financial Times"
     ],
