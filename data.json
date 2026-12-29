@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Diego Maradona medical team sentenced to prison for role in footballer’s death",
-      "link": "https://www.ft.com/content/e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d?syn-25a6b1a6=1",
-      "published_date": "Tue, 22 Dec 2026 19:11:55 GMT",
-      "scrape_timestamp": "2026-12-22T20:02:29.240061+00:00",
-      "content": "Court convicts six people over crimes related to Argentine legend’s demise",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Hong Kong’s Jimmy Lai hospitalised",
       "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
       "published_date": "Tue, 22 Dec 2026 20:27:21 GMT",
@@ -2243,11 +2232,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FBI investigates theft of Google’s state of the art AI model",
+      "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 19:11:29 GMT",
+      "scrape_timestamp": "2026-12-29T20:02:34.118018+00:00",
+      "content": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+      "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 19:28:17 GMT",
+      "scrape_timestamp": "2026-12-29T20:02:34.518315+00:00",
+      "content": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T19:02:27.320539+00:00",
+  "last_updated": "2026-12-29T20:02:55.138291+00:00",
   "metadata": {
-    "total_runs": 4118,
+    "total_runs": 4119,
     "sources": [
       "Financial Times"
     ],
