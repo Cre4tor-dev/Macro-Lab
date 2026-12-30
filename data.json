@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Hizbollah blocks roads in Beirut as protests intensify",
-      "link": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 12:06:04 GMT",
-      "scrape_timestamp": "2026-12-23T13:02:34.847659+00:00",
-      "content": "Militant group distances itself from torching of Christmas tree after Lebanon’s prime minister accuses Iran-backed movement of sowing ‘discord’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Altria makes final offer to buy Imperial Brands",
       "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
       "published_date": "Wed, 23 Dec 2026 13:37:25 GMT",
@@ -2342,11 +2331,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+      "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 12:31:11 GMT",
+      "scrape_timestamp": "2026-12-30T13:02:25.390226+00:00",
+      "content": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T12:03:40.241530+00:00",
+  "last_updated": "2026-12-30T13:02:45.158406+00:00",
   "metadata": {
-    "total_runs": 4135,
+    "total_runs": 4136,
     "sources": [
       "Financial Times"
     ],
