@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Clint Eastwood, actor and director, 1930-2026",
-      "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 02:33:55 GMT",
-      "scrape_timestamp": "2026-12-23T03:02:42.502095+00:00",
-      "content": "After making his name in westerns and action flicks, he later became an Oscar-winning director — and mayor of Carmel",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
       "link": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 03:42:30 GMT",
@@ -2287,11 +2276,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump says US in ‘extremely good talks’ with Cuba",
+      "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 02:07:42 GMT",
+      "scrape_timestamp": "2026-12-30T03:02:32.085821+00:00",
+      "content": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T02:03:21.674604+00:00",
+  "last_updated": "2026-12-30T03:02:52.002039+00:00",
   "metadata": {
-    "total_runs": 4125,
+    "total_runs": 4126,
     "sources": [
       "Financial Times"
     ],
