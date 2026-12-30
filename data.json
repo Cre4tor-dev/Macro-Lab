@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-      "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 19:28:30 GMT",
-      "scrape_timestamp": "2026-12-23T20:02:56.216266+00:00",
-      "content": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US and China agree 6-month extension to trade truce",
       "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 21:28:25 GMT",
@@ -2410,9 +2399,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T19:02:48.495579+00:00",
+  "last_updated": "2026-12-30T20:02:47.495689+00:00",
   "metadata": {
-    "total_runs": 4142,
+    "total_runs": 4143,
     "sources": [
       "Financial Times"
     ],
