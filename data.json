@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Looking back at our 2026 predictions",
-      "link": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 06:30:02 GMT",
-      "scrape_timestamp": "2026-12-23T07:02:37.037364+00:00",
-      "content": "And a few for 2027",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Toyota makes more hybrids than petrol cars for first time",
       "link": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 07:31:55 GMT",
@@ -2331,11 +2320,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
+      "link": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:39:33 GMT",
+      "scrape_timestamp": "2026-12-30T07:02:34.433153+00:00",
+      "content": "Leader points to possible thaw even as he criticises strike on fellow communist country Cuba",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T06:04:35.916548+00:00",
+  "last_updated": "2026-12-30T07:02:51.153480+00:00",
   "metadata": {
-    "total_runs": 4129,
+    "total_runs": 4130,
     "sources": [
       "Financial Times"
     ],
