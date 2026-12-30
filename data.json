@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Toyota makes more hybrids than petrol cars for first time",
-      "link": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 07:31:55 GMT",
-      "scrape_timestamp": "2026-12-23T09:02:54.611047+00:00",
-      "content": "Hybrids help profits hold up at world’s biggest automaker despite US tariffs and plunging sales in China",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "MoD admits review of fake C4 purchases excluded most contracts",
       "link": "https://www.ft.com/content/e48c07b2-cc9e-49f2-8351-312f2fe1ba2f?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 10:18:39 GMT",
@@ -2333,9 +2322,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T07:02:51.153480+00:00",
+  "last_updated": "2026-12-30T08:03:07.555036+00:00",
   "metadata": {
-    "total_runs": 4130,
+    "total_runs": 4131,
     "sources": [
       "Financial Times"
     ],
