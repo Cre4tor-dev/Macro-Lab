@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-30 16:02 UTC</title>
+  <title>Macro Lab — 2026-12-30 17:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-30 16:02 UTC<br>Seuil alerte: 5.0 · 47 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-30 17:02 UTC<br>Seuil alerte: 5.0 · 48 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">216</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">219</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">47</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">48</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -232,6 +232,20 @@
     <span class="kw-hint">🔑 war, ukraine, russia, china</span>
   </div>
 </article>
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="18.50" data-date="2026-12-30" data-themes="war_conflict" data-text="china advanced options to assault taiwan, says pentagon report warns pla made strides towards modernising its military and bolstering ability to take island by force">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 18.50 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, military, china, taiwan">18.5 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1" target="_blank" rel="noopener">China advanced options to assault Taiwan, says Pentagon</a></h3>
+  <p class="preview card-detail">Report warns PLA made strides towards modernising its military and bolstering ability to take island by force</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 15:16:47</time>
+    <span class="kw-hint">🔑 war, military, china, taiwan</span>
+  </div>
+</article></div></div>
 <div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="18.15" data-date="2026-12-30" data-themes="war_conflict" data-text="us debt crisis may be only way to force fiscal reform, warns senator outgoing republican ron johnson says congress must act as deficit balloons">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -455,25 +469,11 @@
     <time datetime="2026-12-27">Sun, 27 Dec 2026 05:00:11</time>
     <span class="kw-hint">🔑 war, china</span>
   </div>
-</article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="8.89" data-date="2026-12-28" data-themes="" data-text="putin admits russian missile strayed into finnish airspace projectile supposedly bound for ukraine entered deep into finland and nato territory on december 23">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.89 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: nato, ukraine, russia">8.9 <sup>ℹ</sup></span>
-    
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1" target="_blank" rel="noopener">Putin admits Russian missile strayed into Finnish airspace</a></h3>
-  <p class="preview card-detail">Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-28">Mon, 28 Dec 2026 17:37:09</time>
-    <span class="kw-hint">🔑 nato, ukraine, russia</span>
-  </div>
 </article></div></div></div>
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (216 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (219 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="20.45" data-date="2026-12-30" data-themes="war_conflict,sanctions_major" data-text="a7’s route to becoming the kremlin’s favourite money launderer payments group plays a crucial part in funding russia’s war in ukraine and evading western sanctions">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -514,6 +514,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-24">Thu, 24 Dec 2026 05:00:09</time>
     <span class="kw-hint">🔑 war, ukraine, russia, china</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="18.50" data-date="2026-12-30" data-themes="war_conflict" data-text="china advanced options to assault taiwan, says pentagon report warns pla made strides towards modernising its military and bolstering ability to take island by force">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 18.50 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, military, china, taiwan">18.5 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1" target="_blank" rel="noopener">China advanced options to assault Taiwan, says Pentagon</a></h3>
+  <p class="preview card-detail">Report warns PLA made strides towards modernising its military and bolstering ability to take island by force</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 15:16:47</time>
+    <span class="kw-hint">🔑 war, military, china, taiwan</span>
   </div>
 </article>
 <article class="card card-alert" data-score="18.15" data-date="2026-12-30" data-themes="war_conflict" data-text="us debt crisis may be only way to force fiscal reform, warns senator outgoing republican ron johnson says congress must act as deficit balloons">
@@ -1606,6 +1620,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-29">Tue, 29 Dec 2026 05:00:12</time>
     <span class="kw-hint">🔑 china</span>
+  </div>
+</article>
+<article class="card" data-score="2.58" data-date="2026-12-30" data-themes="" data-text="iran accuses israel of assassinating scientist alleged attack would, if confirmed, mark the first known israeli killing on iranian soil since april">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 2.58 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: oil">2.6 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1" target="_blank" rel="noopener">Iran accuses Israel of assassinating scientist</a></h3>
+  <p class="preview card-detail">Alleged attack would, if confirmed, mark the first known Israeli killing on Iranian soil since April</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 16:46:02</time>
+    <span class="kw-hint">🔑 oil</span>
   </div>
 </article>
 <article class="card" data-score="2.58" data-date="2026-12-28" data-themes="" data-text="trump’s cuban strikes draw outrage from us lawmakers us president’s latest foreign military action condemned in washington and global capitals">
@@ -3497,6 +3525,20 @@
     <time datetime="2026-12-30">Wed, 30 Dec 2026 15:36:20</time>
     
   </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="openai foundation beats time target for $1bn grant commitments richest charity in us has disbursed a third of money pledged to causes including healthcare, ai safety and digital education">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1" target="_blank" rel="noopener">OpenAI Foundation beats time target for $1bn grant commitments</a></h3>
+  <p class="preview card-detail">Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    
+  </div>
 </article></div>
   </div>
 </main>
@@ -3611,7 +3653,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30"],
     datasets: [{
-      data: [31, 14, 21, 24, 34, 41, 43],
+      data: [31, 14, 21, 24, 34, 41, 46],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -3625,7 +3667,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [26, 5, 2, 2];
+const themeValues = [27, 5, 2, 2];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',

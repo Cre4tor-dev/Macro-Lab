@@ -2375,11 +2375,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+      "link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T17:02:22.850471+00:00",
+      "content": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Iran accuses Israel of assassinating scientist",
+      "link": "https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 16:46:02 GMT",
+      "scrape_timestamp": "2026-12-30T17:02:23.339815+00:00",
+      "content": "Alleged attack would, if confirmed, mark the first known Israeli killing on Iranian soil since April",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China advanced options to assault Taiwan, says Pentagon",
+      "link": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 15:16:47 GMT",
+      "scrape_timestamp": "2026-12-30T17:02:23.940349+00:00",
+      "content": "Report warns PLA made strides towards modernising its military and bolstering ability to take island by force",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T16:02:56.556029+00:00",
+  "last_updated": "2026-12-30T17:02:41.938711+00:00",
   "metadata": {
-    "total_runs": 4139,
+    "total_runs": 4140,
     "sources": [
       "Financial Times"
     ],
