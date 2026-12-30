@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "India’s Christians complain of rising threats",
-      "link": "https://www.ft.com/content/792123f1-faab-4387-8656-5401698651f7?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 21:00:07 GMT",
-      "scrape_timestamp": "2026-12-23T22:02:25.481741+00:00",
-      "content": "Number of reported attacks on the increase despite constitutional guarantees of religious freedom",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
       "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 23:40:38 GMT",
@@ -2397,11 +2386,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US stocks slip after Fed minutes hint at further rate rises",
+      "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 20:50:05 GMT",
+      "scrape_timestamp": "2026-12-30T21:02:37.701023+00:00",
+      "content": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T20:02:47.495689+00:00",
+  "last_updated": "2026-12-30T21:02:58.768654+00:00",
   "metadata": {
-    "total_runs": 4143,
+    "total_runs": 4144,
     "sources": [
       "Financial Times"
     ],
