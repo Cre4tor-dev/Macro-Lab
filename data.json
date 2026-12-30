@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
-      "link": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 22:28:46 GMT",
-      "scrape_timestamp": "2026-12-24T00:06:32.078802+00:00",
-      "content": "Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Anime goes from local hit to global licensing machine",
       "link": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1",
       "published_date": "Thu, 24 Dec 2026 00:01:06 GMT",
@@ -2375,11 +2364,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US urges companies to accelerate efforts to upgrade encryption",
+      "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 22:27:46 GMT",
+      "scrape_timestamp": "2026-12-30T23:02:11.962594+00:00",
+      "content": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Head of ONS and Lloyds chief executive receive New Year honours",
+      "link": "https://www.ft.com/content/842a22c9-5f6c-45b8-bfcf-2c13a722943b?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 22:30:07 GMT",
+      "scrape_timestamp": "2026-12-30T23:02:14.492058+00:00",
+      "content": "Ministry of Defence’s top civil servant also among the business and political figures recognised",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T22:02:33.756425+00:00",
+  "last_updated": "2026-12-30T23:02:32.414938+00:00",
   "metadata": {
-    "total_runs": 4145,
+    "total_runs": 4146,
     "sources": [
       "Financial Times"
     ],
