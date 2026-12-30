@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-30 05:03 UTC</title>
+  <title>Macro Lab — 2026-12-30 06:04 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,15 +130,15 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-30 05:03 UTC<br>Seuil alerte: 5.0 · 40 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-30 06:04 UTC<br>Seuil alerte: 5.0 · 45 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">195</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">212</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">40</div></div>
-    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.7</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">45</div></div>
+    <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.8</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
 
@@ -190,7 +190,21 @@
 
   <div class="view active" id="view-top">
     <div class="section-title">Top 20 articles — cette heure</div>
-    <div id="cards-top"><article class="card card-alert" data-score="19.38" data-date="2026-12-27" data-themes="war_conflict" data-text="kremlin’s war against ukraine spills across nato borders poland says suspected russian drone crashed on its territory after finland shoots down cruise missile">
+    <div id="cards-top"><article class="card card-alert" data-score="20.45" data-date="2026-12-30" data-themes="war_conflict,sanctions_major" data-text="a7’s route to becoming the kremlin’s favourite money launderer payments group plays a crucial part in funding russia’s war in ukraine and evading western sanctions">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 20.45 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, sanctions, ukraine, russia">20.4 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span><span class="theme-tag">🚫 Sanctions</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1" target="_blank" rel="noopener">A7’s route to becoming the Kremlin’s favourite money launderer</a></h3>
+  <p class="preview card-detail">Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:04</time>
+    <span class="kw-hint">🔑 war, sanctions, ukraine, russia</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="19.38" data-date="2026-12-27" data-themes="war_conflict" data-text="kremlin’s war against ukraine spills across nato borders poland says suspected russian drone crashed on its territory after finland shoots down cruise missile">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 19.38 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, nato, ukraine, russia">19.4 <sup>ℹ</sup></span>
@@ -218,7 +232,21 @@
     <span class="kw-hint">🔑 war, ukraine, russia, china</span>
   </div>
 </article>
-<article class="card card-alert" data-score="13.08" data-date="2026-12-25" data-themes="war_conflict" data-text="energy-importing countries paid $680bn extra for fuel in 2026 iran war and ukrainian attacks on russian oil infrastructure pushed up costs">
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="16.77" data-date="2026-12-30" data-themes="war_conflict" data-text="europe struggles to secure place at talks on russia-ukraine war eu member states balk at proposed moscow venue and insist on choosing their own representatives">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 16.77 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, ukraine, russia">16.8 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1" target="_blank" rel="noopener">Europe struggles to secure place at talks on Russia-Ukraine war</a></h3>
+  <p class="preview card-detail">EU member states balk at proposed Moscow venue and insist on choosing their own representatives</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:04</time>
+    <span class="kw-hint">🔑 war, ukraine, russia</span>
+  </div>
+</article></div></div>
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="13.08" data-date="2026-12-25" data-themes="war_conflict" data-text="energy-importing countries paid $680bn extra for fuel in 2026 iran war and ukrainian attacks on russian oil infrastructure pushed up costs">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 13.08 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, russia, oil">13.1 <sup>ℹ</sup></span>
@@ -231,7 +259,7 @@
     <time datetime="2026-12-25">Fri, 25 Dec 2026 05:00:18</time>
     <span class="kw-hint">🔑 war, russia, oil</span>
   </div>
-</article>
+</article></div></div>
 <div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="11.79" data-date="2026-12-23" data-themes="war_conflict" data-text="spacex confirms it slowed satellite communication system in ukraine elon musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its starshield system">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -372,6 +400,20 @@
     <span class="kw-hint">🔑 war</span>
   </div>
 </article></div></div>
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="9.60" data-date="2026-12-30" data-themes="war_conflict" data-text="iran war drags gulf dealmaking to eight-year low bankers in uae optimistic about ipo and m&amp;a activity for year ahead, but bearish on rest of region">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 9.60 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war">9.6 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6?syn-25a6b1a6=1" target="_blank" rel="noopener">Iran war drags Gulf dealmaking to eight-year low</a></h3>
+  <p class="preview card-detail">Bankers in UAE optimistic about IPO and M&amp;A activity for year ahead, but bearish on rest of region</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    <span class="kw-hint">🔑 war</span>
+  </div>
+</article></div></div>
 <div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="9.60" data-date="2026-12-27" data-themes="war_conflict" data-text="eu refuses to surrender frontier ai race to us and china some warn that by focusing on application, europe risks repeating its experience with other technologies such as cloud computing">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -414,67 +456,39 @@
     <span class="kw-hint">🔑 war</span>
   </div>
 </article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="8.77" data-date="2026-12-26" data-themes="war_conflict" data-text="mexico’s drive to build a chip sector on back of ai boom us infrastructure spending is fuelling a surge in mexican tech exports, but the country wants a bigger share of the rewards">
+<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="8.80" data-date="2026-12-30" data-themes="war_conflict" data-text="how software groups are gearing up for the ai era after fears of ‘saaspocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.77 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: war">8.8 <sup>ℹ</sup></span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.80 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war">8.8 <sup>ℹ</sup></span>
     <span class="theme-tag">⚔️ War/Conflict</span>
     <span class="alert-badge">🚨 ALERT</span>
   </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1" target="_blank" rel="noopener">Mexico’s drive to build a chip sector on back of AI boom</a></h3>
-  <p class="preview card-detail">US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards</p>
+  <h3 class="card-title"><a href="https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1" target="_blank" rel="noopener">How software groups are gearing up for the AI era</a></h3>
+  <p class="preview card-detail">After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change</p>
   <div class="card-footer card-detail">
-    <time datetime="2026-12-26">Sat, 26 Dec 2026 05:00:10</time>
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:23</time>
     <span class="kw-hint">🔑 war</span>
-  </div>
-</article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="8.51" data-date="2026-12-26" data-themes="" data-text="russia launches missile strikes on ukraine as ceasefire ends at least one person killed and 13 injured as parts of kyiv were left without power and water">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.51 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: ukraine, russia">8.5 <sup>ℹ</sup></span>
-    
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e" target="_blank" rel="noopener">Russia launches missile strikes on Ukraine as ceasefire ends</a></h3>
-  <p class="preview card-detail">At least one person killed and 13 injured as parts of Kyiv were left without power and water</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-26">Sat, 26 Dec 2026 09:33:47</time>
-    <span class="kw-hint">🔑 ukraine, russia</span>
-  </div>
-</article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="8.22" data-date="2026-12-29" data-themes="war_conflict" data-text="trump’s reckless trifecta of wars of choice attacks on cuba breach international law and give cover to moscow and beijing">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.22 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war">8.2 <sup>ℹ</sup></span>
-    <span class="theme-tag">⚔️ War/Conflict</span>
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1" target="_blank" rel="noopener">Trump’s reckless trifecta of wars of choice</a></h3>
-  <p class="preview card-detail">Attacks on Cuba breach international law and give cover to Moscow and Beijing</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-29">Tue, 29 Dec 2026 17:40:36</time>
-    <span class="kw-hint">🔑 war</span>
-  </div>
-</article></div></div>
-<div class="blurred-wrapper" onclick="showPaywall()"><div class="blurred-inner"><article class="card card-alert" data-score="8.09" data-date="2026-12-27" data-themes="sovereign_default" data-text="ai debt insurance surges to record level the cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.09 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: default">8.1 <sup>ℹ</sup></span>
-    <span class="theme-tag">💀 Default</span>
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1" target="_blank" rel="noopener">AI debt insurance surges to record level</a></h3>
-  <p class="preview card-detail">The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-27">Sun, 27 Dec 2026 17:00:00</time>
-    <span class="kw-hint">🔑 default</span>
   </div>
 </article></div></div></div>
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (195 articles)</div>
-    <div id="cards-all"><article class="card card-alert" data-score="19.38" data-date="2026-12-27" data-themes="war_conflict" data-text="kremlin’s war against ukraine spills across nato borders poland says suspected russian drone crashed on its territory after finland shoots down cruise missile">
+    <div class="section-title">Historique complet — 7 derniers jours (212 articles)</div>
+    <div id="cards-all"><article class="card card-alert" data-score="20.45" data-date="2026-12-30" data-themes="war_conflict,sanctions_major" data-text="a7’s route to becoming the kremlin’s favourite money launderer payments group plays a crucial part in funding russia’s war in ukraine and evading western sanctions">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 20.45 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war, sanctions, ukraine, russia">20.4 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span><span class="theme-tag">🚫 Sanctions</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1" target="_blank" rel="noopener">A7’s route to becoming the Kremlin’s favourite money launderer</a></h3>
+  <p class="preview card-detail">Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:04</time>
+    <span class="kw-hint">🔑 war, sanctions, ukraine, russia</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="19.38" data-date="2026-12-27" data-themes="war_conflict" data-text="kremlin’s war against ukraine spills across nato borders poland says suspected russian drone crashed on its territory after finland shoots down cruise missile">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
     <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 19.38 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, nato, ukraine, russia">19.4 <sup>ℹ</sup></span>
@@ -500,6 +514,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-24">Thu, 24 Dec 2026 05:00:09</time>
     <span class="kw-hint">🔑 war, ukraine, russia, china</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="16.77" data-date="2026-12-30" data-themes="war_conflict" data-text="europe struggles to secure place at talks on russia-ukraine war eu member states balk at proposed moscow venue and insist on choosing their own representatives">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 16.77 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war, ukraine, russia">16.8 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1" target="_blank" rel="noopener">Europe struggles to secure place at talks on Russia-Ukraine war</a></h3>
+  <p class="preview card-detail">EU member states balk at proposed Moscow venue and insist on choosing their own representatives</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:04</time>
+    <span class="kw-hint">🔑 war, ukraine, russia</span>
   </div>
 </article>
 <article class="card card-alert" data-score="13.08" data-date="2026-12-25" data-themes="war_conflict" data-text="energy-importing countries paid $680bn extra for fuel in 2026 iran war and ukrainian attacks on russian oil infrastructure pushed up costs">
@@ -656,6 +684,20 @@
     <span class="kw-hint">🔑 war</span>
   </div>
 </article>
+<article class="card card-alert" data-score="9.60" data-date="2026-12-30" data-themes="war_conflict" data-text="iran war drags gulf dealmaking to eight-year low bankers in uae optimistic about ipo and m&amp;a activity for year ahead, but bearish on rest of region">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 9.60 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: war">9.6 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6?syn-25a6b1a6=1" target="_blank" rel="noopener">Iran war drags Gulf dealmaking to eight-year low</a></h3>
+  <p class="preview card-detail">Bankers in UAE optimistic about IPO and M&amp;A activity for year ahead, but bearish on rest of region</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    <span class="kw-hint">🔑 war</span>
+  </div>
+</article>
 <article class="card card-alert" data-score="9.60" data-date="2026-12-27" data-themes="war_conflict" data-text="eu refuses to surrender frontier ai race to us and china some warn that by focusing on application, europe risks repeating its experience with other technologies such as cloud computing">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -695,6 +737,20 @@
   <p class="preview card-detail">TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-28">Mon, 28 Dec 2026 00:01:00</time>
+    <span class="kw-hint">🔑 war</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="8.80" data-date="2026-12-30" data-themes="war_conflict" data-text="how software groups are gearing up for the ai era after fears of ‘saaspocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.80 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war">8.8 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1" target="_blank" rel="noopener">How software groups are gearing up for the AI era</a></h3>
+  <p class="preview card-detail">After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:23</time>
     <span class="kw-hint">🔑 war</span>
   </div>
 </article>
@@ -780,6 +836,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-23">Wed, 23 Dec 2026 14:37:33</time>
     <span class="kw-hint">🔑 ukraine, russia</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="7.67" data-date="2026-12-30" data-themes="war_conflict" data-text="german electricity grid faces hostile attacks ‘every day’ head of country’s largest power network warns that state actors are ‘probably’ behind the incidents">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 7.67 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: war">7.7 <sup>ℹ</sup></span>
+    <span class="theme-tag">⚔️ War/Conflict</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471?syn-25a6b1a6=1" target="_blank" rel="noopener">German electricity grid faces hostile attacks ‘every day’</a></h3>
+  <p class="preview card-detail">Head of country’s largest power network warns that state actors are ‘probably’ behind the incidents</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    <span class="kw-hint">🔑 war</span>
   </div>
 </article>
 <article class="card card-alert" data-score="7.39" data-date="2026-12-29" data-themes="sanctions_major" data-text="uk parliament to snub chinese premier during visit li qiang will not be invited to address mps and peers during next month’s trip in response to beijing’s sanctions against several british legislators">
@@ -1048,6 +1118,20 @@
     <span class="kw-hint">🔑 stock market</span>
   </div>
 </article>
+<article class="card" data-score="4.75" data-date="2026-12-30" data-themes="" data-text="ai boom puts five tech giants on track to outspend rest of s&p 500 combined amazon, alphabet, meta, microsoft and oracle’s collective capital expenditure is expected to be $1.2tn in 2027">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 4.75 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: s&p 500">4.8 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1" target="_blank" rel="noopener">AI boom puts five tech giants on track to outspend rest of S&P 500 combined</a></h3>
+  <p class="preview card-detail">Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    <span class="kw-hint">🔑 s&p 500</span>
+  </div>
+</article>
 <article class="card" data-score="4.74" data-date="2026-12-29" data-themes="" data-text="tanker profits soar as freight rates hit records amid conflicts and droughts industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1144,6 +1228,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-27">Sun, 27 Dec 2026 18:13:58</time>
     <span class="kw-hint">🔑 military</span>
+  </div>
+</article>
+<article class="card" data-score="4.31" data-date="2026-12-30" data-themes="" data-text="tariff fears drive record traffic at critical us port for asian imports port of long beach on track for its busiest year ever as christmas goods were shipped earlier to avoid duty">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 4.31 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: tariff">4.3 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1" target="_blank" rel="noopener">Tariff fears drive record traffic at critical US port for Asian imports</a></h3>
+  <p class="preview card-detail">Port of Long Beach on track for its busiest year ever as Christmas goods were shipped earlier to avoid duty</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    <span class="kw-hint">🔑 tariff</span>
   </div>
 </article>
 <article class="card" data-score="4.21" data-date="2026-12-29" data-themes="" data-text="chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026 csi 300 index on track for its biggest annual slide since the pandemic">
@@ -1440,6 +1538,20 @@
     <span class="kw-hint">🔑 inflation</span>
   </div>
 </article>
+<article class="card" data-score="2.59" data-date="2026-12-30" data-themes="" data-text="how china’s illicit nvidia chip trade intersects with its ai industry corporate ties reveal how companies selling smuggled nvidia chips are building legitimate technology businesses">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 2.59 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: china">2.6 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1" target="_blank" rel="noopener">How China’s illicit Nvidia chip trade intersects with its AI industry</a></h3>
+  <p class="preview card-detail">Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:04</time>
+    <span class="kw-hint">🔑 china</span>
+  </div>
+</article>
 <article class="card" data-score="2.58" data-date="2026-12-29" data-themes="" data-text="china has a trade advantage — but not because of subsidies a system devoted to providing cheap labour, land and capital does not need preferential loans">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1466,20 +1578,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-28">Mon, 28 Dec 2026 17:49:54</time>
     <span class="kw-hint">🔑 military</span>
-  </div>
-</article>
-<article class="card" data-score="2.57" data-date="2026-12-23" data-themes="" data-text="bank of england to raise rates in february and then pause in a central scenario read the boe’s december forecast from the ft’s monetary policy radar team">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 2.57 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: bank of england">2.6 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a" target="_blank" rel="noopener">Bank of England to raise rates in February and then pause in a central scenario</a></h3>
-  <p class="preview card-detail">Read the BoE’s December forecast from the FT’s Monetary Policy Radar team</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-23">Wed, 23 Dec 2026 05:30:02</time>
-    <span class="kw-hint">🔑 bank of england</span>
   </div>
 </article>
 <article class="card" data-score="2.54" data-date="2026-12-24" data-themes="" data-text="former bp boss lined up as chair of trading house mercuria murray auchincloss was replaced as ceo of oil major in december 2025">
@@ -2000,6 +2098,20 @@
     
   </div>
 </article>
+<article class="card" data-score="0.59" data-date="2026-12-30" data-themes="" data-text="dog days for the pet health market rising prices have curtailed demand and made the us industry a target for lawmakers and regulators">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.59 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.6 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/b45dadd4-3830-44a9-9be7-10f61fcddcd0?syn-25a6b1a6=1" target="_blank" rel="noopener">Dog days for the pet health market</a></h3>
+  <p class="preview card-detail">Rising prices have curtailed demand and made the US industry a target for lawmakers and regulators</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:23</time>
+    
+  </div>
+</article>
 <article class="card" data-score="0.57" data-date="2026-12-25" data-themes="" data-text="suite spot: how 5-star hotels are bucking luxury downturn prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -2067,6 +2179,20 @@
   <p class="preview card-detail">Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-29">Tue, 29 Dec 2026 23:02:55</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.57" data-date="2026-12-30" data-themes="" data-text="wild swings in metals markets leave traders bracing for turbulence ahead ‘insanely volatile’ trading has been triggered by geopolitics, speculators and a global race for resources">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.57 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.6 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1" target="_blank" rel="noopener">Wild swings in metals markets leave traders bracing for turbulence ahead</a></h3>
+  <p class="preview card-detail">‘Insanely volatile’ trading has been triggered by geopolitics, speculators and a global race for resources</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
     
   </div>
 </article>
@@ -3203,6 +3329,118 @@
     <time datetime="2026-12-30">Wed, 30 Dec 2026 02:07:42</time>
     
   </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="trump is ravaging the cuban economy  — and making it more reliant on the us washington pulls havana more tightly into its own orbit while seeking to sever the island’s connections to other nations">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1" target="_blank" rel="noopener">Trump is ravaging the Cuban economy  — and making it more reliant on the US</a></h3>
+  <p class="preview card-detail">Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:24</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="rubio and the political perils of trump’s cuba offensive the us secretary of state’s decades-long campaign against the regime could complicate a campaign for the presidency in 2028">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1" target="_blank" rel="noopener">Rubio and the political perils of Trump’s Cuba offensive</a></h3>
+  <p class="preview card-detail">The US secretary of state’s decades-long campaign against the regime could complicate a campaign for the presidency in 2028</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:23</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="data centres are the mundaneums of the modern age then as now, cataloguing the world’s knowledge requires consent from local communities">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89" target="_blank" rel="noopener">Data centres are the Mundaneums of the modern age</a></h3>
+  <p class="preview card-detail">Then as now, cataloguing the world’s knowledge requires consent from local communities</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:04</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="biggest hedge funds thrive in banner fundraising year for sector industry benefited from investor fatigue with the private equity sector after years of low distributions">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1" target="_blank" rel="noopener">Biggest hedge funds thrive in banner fundraising year for sector</a></h3>
+  <p class="preview card-detail">Industry benefited from investor fatigue with the private equity sector after years of low distributions</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="five simple ways to reset your finances in 2027 resolving to be better with money in the year ahead? here’s what claer barrett recommends">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1" target="_blank" rel="noopener">Five simple ways to reset your finances in 2027</a></h3>
+  <p class="preview card-detail">Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:07:42</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="northern ireland’s fast-ageing population to further strain public finances over-65s will outnumber children under 16 in the region by mid-2027, with implications for pensions and healthcare services">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94?syn-25a6b1a6=1" target="_blank" rel="noopener">Northern Ireland’s fast-ageing population to further strain public finances</a></h3>
+  <p class="preview card-detail">Over-65s will outnumber children under 16 in the region by mid-2027, with implications for pensions and healthcare services</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="inside ura, miami’s $20,000 omakase club in an unlikely corner of the magic city, chef hidefumi namba is recreating the rarefied world of tokyo’s most exclusive sushi counters — for a five-figure membership fee">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/4273f5ee-c59a-4f30-97b0-cd350a49bca1" target="_blank" rel="noopener">Inside Ura, Miami’s $20,000 omakase club</a></h3>
+  <p class="preview card-detail">In an unlikely corner of the Magic City, chef Hidefumi Namba is recreating the rarefied world of Tokyo’s most exclusive sushi counters — for a five-figure membership fee</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.00" data-date="2026-12-30" data-themes="" data-text="year in a word: chokepoint a narrow waterway in the gulf proved to be a source of leverage">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.00 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.0 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1" target="_blank" rel="noopener">Year in a word: Chokepoint</a></h3>
+  <p class="preview card-detail">A narrow waterway in the Gulf proved to be a source of leverage</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 05:00:13</time>
+    
+  </div>
 </article></div>
   </div>
 </main>
@@ -3317,7 +3555,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30"],
     datasets: [{
-      data: [31, 14, 21, 24, 34, 41, 6],
+      data: [31, 14, 21, 24, 34, 41, 24],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -3331,7 +3569,7 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [1, 17, 4, 2, 2];
+const themeValues = [1, 22, 5, 2, 2];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',

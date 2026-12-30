@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Bank of England to raise rates in February and then pause in a central scenario",
-      "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-      "published_date": "Wed, 23 Dec 2026 05:30:02 GMT",
-      "scrape_timestamp": "2026-12-23T07:02:37.437733+00:00",
-      "content": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Toyota makes more hybrids than petrol cars for first time",
       "link": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 07:31:55 GMT",
@@ -2144,11 +2133,209 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump is ravaging the Cuban economy  — and making it more reliant on the US",
+      "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:24 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:16.820979+00:00",
+      "content": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Rubio and the political perils of Trump’s Cuba offensive",
+      "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:17.021181+00:00",
+      "content": "The US secretary of state’s decades-long campaign against the regime could complicate a campaign for the presidency in 2028",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Data centres are the Mundaneums of the modern age",
+      "link": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
+      "published_date": "Wed, 30 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:17.221354+00:00",
+      "content": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
+      "link": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:17.621758+00:00",
+      "content": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "A7’s route to becoming the Kremlin’s favourite money launderer",
+      "link": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:17.821937+00:00",
+      "content": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+      "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:18.022168+00:00",
+      "content": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+      "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:04 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:18.222368+00:00",
+      "content": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Five simple ways to reset your finances in 2027",
+      "link": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:07:42 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:18.958761+00:00",
+      "content": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Dog days for the pet health market",
+      "link": "https://www.ft.com/content/b45dadd4-3830-44a9-9be7-10f61fcddcd0?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:19.559339+00:00",
+      "content": "Rising prices have curtailed demand and made the US industry a target for lawmakers and regulators",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How software groups are gearing up for the AI era",
+      "link": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:23 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:19.759517+00:00",
+      "content": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Northern Ireland’s fast-ageing population to further strain public finances",
+      "link": "https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:19.959706+00:00",
+      "content": "Over-65s will outnumber children under 16 in the region by mid-2027, with implications for pensions and healthcare services",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Inside Ura, Miami’s $20,000 omakase club",
+      "link": "https://www.ft.com/content/4273f5ee-c59a-4f30-97b0-cd350a49bca1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:20.159887+00:00",
+      "content": "In an unlikely corner of the Magic City, chef Hidefumi Namba is recreating the rarefied world of Tokyo’s most exclusive sushi counters — for a five-figure membership fee",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+      "link": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:20.360070+00:00",
+      "content": "‘Insanely volatile’ trading has been triggered by geopolitics, speculators and a global race for resources",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Iran war drags Gulf dealmaking to eight-year low",
+      "link": "https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:20.560272+00:00",
+      "content": "Bankers in UAE optimistic about IPO and M&amp;A activity for year ahead, but bearish on rest of region",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+      "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:20.760449+00:00",
+      "content": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Year in a word: Chokepoint",
+      "link": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:20.960645+00:00",
+      "content": "A narrow waterway in the Gulf proved to be a source of leverage",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tariff fears drive record traffic at critical US port for Asian imports",
+      "link": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:21.160827+00:00",
+      "content": "Port of Long Beach on track for its busiest year ever as Christmas goods were shipped earlier to avoid duty",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "German electricity grid faces hostile attacks ‘every day’",
+      "link": "https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "scrape_timestamp": "2026-12-30T06:04:21.361015+00:00",
+      "content": "Head of country’s largest power network warns that state actors are ‘probably’ behind the incidents",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T05:03:12.992536+00:00",
+  "last_updated": "2026-12-30T06:04:35.916548+00:00",
   "metadata": {
-    "total_runs": 4128,
+    "total_runs": 4129,
     "sources": [
       "Financial Times"
     ],
