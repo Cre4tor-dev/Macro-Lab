@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-      "link": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 14:37:33 GMT",
-      "scrape_timestamp": "2026-12-23T16:02:47.916478+00:00",
-      "content": "Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "In tomorrow’s markets, what will abide?",
-      "link": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 14:34:42 GMT",
-      "scrape_timestamp": "2026-12-23T16:02:48.993270+00:00",
-      "content": "The leaders of digital monopolies see their golden age slipping away",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Bank of Japan to stick with quarterly rate rises for now",
-      "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
-      "published_date": "Wed, 23 Dec 2026 14:30:06 GMT",
-      "scrape_timestamp": "2026-12-23T16:02:49.193372+00:00",
-      "content": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "High PCE inflation reinforces hawkish Fed stance",
       "link": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
       "published_date": "Wed, 23 Dec 2026 15:53:20 GMT",
@@ -2342,11 +2309,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "George Soros gives Open Society Foundations control of family office",
+      "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 14:00:03 GMT",
+      "scrape_timestamp": "2026-12-30T15:02:26.121490+00:00",
+      "content": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UAE to try Flydubai co-pilot for terrorism",
+      "link": "https://www.ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 14:11:01 GMT",
+      "scrape_timestamp": "2026-12-30T15:02:27.227765+00:00",
+      "content": "Aviator who is accused of trying to crash Israel-bound flight in September prepared videos to promote al-Qaeda ideology, investigators say",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wall Street’s elite investment banks leave rivals in the dust",
+      "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 14:00:03 GMT",
+      "scrape_timestamp": "2026-12-30T15:02:27.427942+00:00",
+      "content": "Goldman Sachs captured a record share of the M&amp;A market during a bumper year for dealmaking",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T14:02:44.309696+00:00",
+  "last_updated": "2026-12-30T15:02:44.249988+00:00",
   "metadata": {
-    "total_runs": 4137,
+    "total_runs": 4138,
     "sources": [
       "Financial Times"
     ],
