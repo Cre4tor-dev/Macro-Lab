@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-      "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 12:00:07 GMT",
-      "scrape_timestamp": "2026-12-23T13:02:32.738587+00:00",
-      "content": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Hizbollah blocks roads in Beirut as protests intensify",
       "link": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 12:06:04 GMT",
       "scrape_timestamp": "2026-12-23T13:02:34.847659+00:00",
       "content": "Militant group distances itself from torching of Christmas tree after Lebanon’s prime minister accuses Iran-backed movement of sowing ‘discord’",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Academics seek Zohran Mamdani’s help to rescue historic New York university",
-      "link": "https://www.ft.com/content/0a4dc592-f459-4bd8-b119-aceeee2603a9?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 12:00:07 GMT",
-      "scrape_timestamp": "2026-12-23T13:02:35.047810+00:00",
-      "content": "The progressive New School faces sharp cuts to its programmes as students reject liberal arts courses",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2309,11 +2287,66 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Germany blames Russia for foiled arson attack on key defence supplier",
+      "link": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 11:51:18 GMT",
+      "scrape_timestamp": "2026-12-30T12:03:20.871346+00:00",
+      "content": "Berlin says Moscow instructed two Latvian nationals to place explosives near a drone components manufacturer earlier this month",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US debt crisis may be only way to force fiscal reform, warns senator",
+      "link": "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 11:00:03 GMT",
+      "scrape_timestamp": "2026-12-30T12:03:21.471914+00:00",
+      "content": "Outgoing Republican Ron Johnson says Congress must act as deficit balloons",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "British indie films miss out on £1bn cinema revival",
+      "link": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6",
+      "published_date": "Wed, 30 Dec 2026 12:00:03 GMT",
+      "scrape_timestamp": "2026-12-30T12:03:22.250879+00:00",
+      "content": "Independent British releases, including Rose of Nevada and I Swear, made up just 6.8% of the UK box office",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US solar industry fights back against Trump’s renewables crackdown",
+      "link": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 11:00:03 GMT",
+      "scrape_timestamp": "2026-12-30T12:03:22.851380+00:00",
+      "content": "Companies spend millions to lobby allies and undermine opponents",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Tech investors power record year for sports team takeovers",
+      "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 11:00:03 GMT",
+      "scrape_timestamp": "2026-12-30T12:03:23.051555+00:00",
+      "content": "Lakers and Seahawks deals lead $62bn M&amp;A boom as the super-rich seek assets immune to AI disruption",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T11:03:03.235288+00:00",
+  "last_updated": "2026-12-30T12:03:40.241530+00:00",
   "metadata": {
-    "total_runs": 4134,
+    "total_runs": 4135,
     "sources": [
       "Financial Times"
     ],
