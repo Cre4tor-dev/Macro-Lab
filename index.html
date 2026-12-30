@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-29 23:02 UTC</title>
+  <title>Macro Lab — 2026-12-30 00:07 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-29 23:02 UTC<br>Seuil alerte: 5.0 · 42 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-30 00:07 UTC<br>Seuil alerte: 5.0 · 43 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">204</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">206</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">42</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">43</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.7</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -160,13 +160,13 @@
       <span class="toolbar-label" style="min-width:36px">📅 Jour</span>
       <select class="date-select" id="dateSelect" onchange="applyFilters()">
         <option value="">Tous</option>
-        <option value="2026-12-29">Tue 29 Dec</option>
+        <option value="2026-12-30">Wed 30 Dec</option>
+<option value="2026-12-29">Tue 29 Dec</option>
 <option value="2026-12-28">Mon 28 Dec</option>
 <option value="2026-12-27">Sun 27 Dec</option>
 <option value="2026-12-26">Sat 26 Dec</option>
 <option value="2026-12-25">Fri 25 Dec</option>
 <option value="2026-12-24">Thu 24 Dec</option>
-<option value="2026-12-23">Wed 23 Dec</option>
       </select>
       <span class="result-count" id="resultCount"></span>
     </div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (204 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (206 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="19.38" data-date="2026-12-27" data-themes="war_conflict" data-text="kremlin’s war against ukraine spills across nato borders poland says suspected russian drone crashed on its territory after finland shoots down cruise missile">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -906,6 +906,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-26">Sat, 26 Dec 2026 05:00:19</time>
     <span class="kw-hint">🔑 china, oil</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="6.63" data-date="2026-12-29" data-themes="" data-text="firstft: russia, china condemn trump’s cuba strikes in emergency un meeting also in today’s newsletter: fbi investigates cyber attack at google and anthropic disables hidden claude fraud test">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 6.63 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: russia, china">6.6 <sup>ℹ</sup></span>
+    
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1" target="_blank" rel="noopener">FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting</a></h3>
+  <p class="preview card-detail">Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-29">Tue, 29 Dec 2026 22:00:17</time>
+    <span class="kw-hint">🔑 russia, china</span>
   </div>
 </article>
 <article class="card card-alert" data-score="6.50" data-date="2026-12-24" data-themes="" data-text="ben wallace charged with terrorism by russian military court former uk defence secretary is accused in absentia of ‘assisting terrorist activity’">
@@ -1426,6 +1440,20 @@
     <span class="kw-hint">🔑 gold</span>
   </div>
 </article>
+<article class="card" data-score="2.86" data-date="2026-12-29" data-themes="" data-text="canadian miner with trump-linked investor seeks to restart operations in cuba sherritt international’s interim chief executive says group is eyeing approval from the us treasury ‘as soon as possible’">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 2.86 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: treasury">2.9 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1" target="_blank" rel="noopener">Canadian miner with Trump-linked investor seeks to restart operations in Cuba</a></h3>
+  <p class="preview card-detail">Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-29">Tue, 29 Dec 2026 22:53:18</time>
+    <span class="kw-hint">🔑 treasury</span>
+  </div>
+</article>
 <article class="card" data-score="2.86" data-date="2026-12-24" data-themes="" data-text="tokyo’s dying nightlife inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1675,20 +1703,6 @@
   <p class="preview card-detail">Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-24">Thu, 24 Dec 2026 05:00:27</time>
-    
-  </div>
-</article>
-<article class="card" data-score="1.49" data-date="2026-12-23" data-themes="" data-text="japan is exposed by its cyber-risk vulnerability the country’s companies have emerged as a prime target for hackers">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 1.49 | Seuil: 5.0 | Sentiment: Negative| Mots-cles: —">1.5 <sup>ℹ</sup></span>
-    
-    
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/4f4224d9-14bb-47fb-9ea6-54d90b4f921f?syn-25a6b1a6=1" target="_blank" rel="noopener">Japan is exposed by its cyber-risk vulnerability</a></h3>
-  <p class="preview card-detail">The country’s companies have emerged as a prime target for hackers</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-23">Wed, 23 Dec 2026 00:01:01</time>
     
   </div>
 </article>
@@ -2137,6 +2151,20 @@
   <p class="preview card-detail">Handicrafts have hit the big time in the Danish capital, embraced in workshops and on fashion runways — and attracting tourists who fly in for ‘yarn crawls’</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-29">Tue, 29 Dec 2026 05:00:04</time>
+    
+  </div>
+</article>
+<article class="card" data-score="0.57" data-date="2026-12-29" data-themes="" data-text="selling fast access to trump’s truth social posts probably unconstitutional, judge says court says letting wall street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 0.57 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">0.6 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1" target="_blank" rel="noopener">Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says</a></h3>
+  <p class="preview card-detail">Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-29">Tue, 29 Dec 2026 23:02:55</time>
     
   </div>
 </article>
@@ -3441,9 +3469,9 @@ const axisOpts  = { grid: { color: gridColor }, ticks: { color: tickColor, font:
 new Chart(document.getElementById('chartDays'), {
   type: 'bar',
   data: {
-    labels: ["12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29"],
+    labels: ["12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30"],
     datasets: [{
-      data: [43, 31, 14, 21, 24, 34, 37],
+      data: [31, 14, 21, 24, 34, 40, 0],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,

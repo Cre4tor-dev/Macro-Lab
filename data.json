@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Japan is exposed by its cyber-risk vulnerability",
-      "link": "https://www.ft.com/content/4f4224d9-14bb-47fb-9ea6-54d90b4f921f?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 00:01:01 GMT",
-      "scrape_timestamp": "2026-12-23T01:02:30.866135+00:00",
-      "content": "The country’s companies have emerged as a prime target for hackers",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "PwC international executives rush to limit damage from Japan accounting fraud",
       "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 01:07:43 GMT",
@@ -2243,11 +2232,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+      "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 22:53:18 GMT",
+      "scrape_timestamp": "2026-12-30T00:06:43.012311+00:00",
+      "content": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+      "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 23:02:55 GMT",
+      "scrape_timestamp": "2026-12-30T00:06:44.213663+00:00",
+      "content": "Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+      "link": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 22:00:17 GMT",
+      "scrape_timestamp": "2026-12-30T00:06:45.712766+00:00",
+      "content": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-29T23:02:57.217853+00:00",
+  "last_updated": "2026-12-30T00:07:04.161864+00:00",
   "metadata": {
-    "total_runs": 4122,
+    "total_runs": 4123,
     "sources": [
       "Financial Times"
     ],
