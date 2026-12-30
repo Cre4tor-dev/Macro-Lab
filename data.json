@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "MoD admits review of fake C4 purchases excluded most contracts",
-      "link": "https://www.ft.com/content/e48c07b2-cc9e-49f2-8351-312f2fe1ba2f?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 10:18:39 GMT",
-      "scrape_timestamp": "2026-12-23T11:02:30.304936+00:00",
-      "content": "Top official says he never intended to give MPs ‘an incomplete picture’ after dismissing FT findings as inaccurate",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-      "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 11:00:02 GMT",
-      "scrape_timestamp": "2026-12-23T12:03:13.342014+00:00",
-      "content": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
       "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 12:00:07 GMT",
@@ -51,17 +29,6 @@
       "published_date": "Wed, 23 Dec 2026 12:00:07 GMT",
       "scrape_timestamp": "2026-12-23T13:02:35.047810+00:00",
       "content": "The progressive New School faces sharp cuts to its programmes as students reject liberal arts courses",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The battle that could decide Yemen’s future",
-      "link": "https://www.ft.com/content/25dc66ad-2f89-4e09-b119-9bf270186318?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 11:00:02 GMT",
-      "scrape_timestamp": "2026-12-23T13:02:35.248013+00:00",
-      "content": "Houthi forces have all but encircled the government’s de facto capital Aden",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2344,9 +2311,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T10:02:46.928557+00:00",
+  "last_updated": "2026-12-30T11:03:03.235288+00:00",
   "metadata": {
-    "total_runs": 4133,
+    "total_runs": 4134,
     "sources": [
       "Financial Times"
     ],
