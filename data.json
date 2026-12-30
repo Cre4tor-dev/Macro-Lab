@@ -2,33 +2,11 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "PwC international executives rush to limit damage from Japan accounting fraud",
-      "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 01:07:43 GMT",
-      "scrape_timestamp": "2026-12-23T02:03:03.013746+00:00",
-      "content": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Clint Eastwood, actor and director, 1930-2026",
       "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 02:33:55 GMT",
       "scrape_timestamp": "2026-12-23T03:02:42.502095+00:00",
       "content": "After making his name in westerns and action flicks, he later became an Oscar-winning director — and mayor of Carmel",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Largest US grid operator fails to secure full power supply it targeted",
-      "link": "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 01:48:49 GMT",
-      "scrape_timestamp": "2026-12-23T03:02:44.631202+00:00",
-      "content": "PJM Interconnection says price caps are part of the reason it fell 16.3 gigawatts short of reliability goal in latest auction",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2265,11 +2243,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japanese stock market suffers worst year for listings in over a decade",
+      "link": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 01:36:40 GMT",
+      "scrape_timestamp": "2026-12-30T02:03:03.193646+00:00",
+      "content": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "North Korea uses fences, mines and blockades to militarise border with South",
+      "link": "https://www.ft.com/content/86add59d-c1e9-4d06-bcee-7629b4e07011",
+      "published_date": "Wed, 30 Dec 2026 00:40:04 GMT",
+      "scrape_timestamp": "2026-12-30T02:03:03.393838+00:00",
+      "content": "Kim Jong Un deploys thousands to transform demarcation line into permanent separation",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese companies expand R&D despite ‘involution’ crackdown",
+      "link": "https://www.ft.com/content/140fafa8-09cf-4947-909d-e0c228be55a0?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 00:26:53 GMT",
+      "scrape_timestamp": "2026-12-30T02:03:03.594032+00:00",
+      "content": "Cleantech groups double down on research spending despite government campaign against overcapacity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "From The Economics Show: The right way to tax the rich",
+      "link": "https://www.ft.com/content/bf0f2ff4-aa0a-481d-81d5-436d28b20354?syn-25a6b1a6=1",
+      "published_date": "Tue, 29 Dec 2026 21:00:00 GMT",
+      "scrape_timestamp": "2026-12-30T02:03:04.194604+00:00",
+      "content": "Forget the billionaires, target the multimillionaires",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T01:03:04.292302+00:00",
+  "last_updated": "2026-12-30T02:03:21.674604+00:00",
   "metadata": {
-    "total_runs": 4124,
+    "total_runs": 4125,
     "sources": [
       "Financial Times"
     ],
