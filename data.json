@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "High PCE inflation reinforces hawkish Fed stance",
-      "link": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
-      "published_date": "Wed, 23 Dec 2026 15:53:20 GMT",
-      "scrape_timestamp": "2026-12-23T17:02:21.554872+00:00",
-      "content": "Headline inflation was stronger than expected in November",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "US new home sales fall to four-year low",
       "link": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 17:53:36 GMT",
@@ -2342,11 +2331,55 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+      "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 15:27:47 GMT",
+      "scrape_timestamp": "2026-12-30T16:02:35.511698+00:00",
+      "content": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US strikes won’t deliver a brighter future for Cuba",
+      "link": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
+      "published_date": "Wed, 30 Dec 2026 15:28:52 GMT",
+      "scrape_timestamp": "2026-12-30T16:02:35.711900+00:00",
+      "content": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Documentaries in 2026: you can see everything and still learn nothing",
+      "link": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 14:00:03 GMT",
+      "scrape_timestamp": "2026-12-30T16:02:35.912098+00:00",
+      "content": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+      "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 15:36:20 GMT",
+      "scrape_timestamp": "2026-12-30T16:02:36.312543+00:00",
+      "content": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T15:02:44.249988+00:00",
+  "last_updated": "2026-12-30T16:02:56.556029+00:00",
   "metadata": {
-    "total_runs": 4138,
+    "total_runs": 4139,
     "sources": [
       "Financial Times"
     ],
