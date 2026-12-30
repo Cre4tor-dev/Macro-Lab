@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Altria makes final offer to buy Imperial Brands",
-      "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
-      "published_date": "Wed, 23 Dec 2026 13:37:25 GMT",
-      "scrape_timestamp": "2026-12-23T14:02:34.486070+00:00",
-      "content": "Takeover bid of £40 a share for London-listed company comes after four previous proposals were rebuffed",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Brussels moves to ‘reset’ ties with Israel",
-      "link": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 13:18:56 GMT",
-      "scrape_timestamp": "2026-12-23T14:02:34.886425+00:00",
-      "content": "European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
       "link": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 14:37:33 GMT",
@@ -51,17 +29,6 @@
       "published_date": "Wed, 23 Dec 2026 14:30:06 GMT",
       "scrape_timestamp": "2026-12-23T16:02:49.193372+00:00",
       "content": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "UK appoints diplomat Alex Ellis to lead EU reset",
-      "link": "https://www.ft.com/content/8618f5c0-cad6-4e88-bdfb-077e59f300ad?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 14:00:06 GMT",
-      "scrape_timestamp": "2026-12-23T16:02:49.393470+00:00",
-      "content": "Britain’s current ambassador to Spain to oversee a year of ‘brainstorming’ with Brussels",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2342,11 +2309,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump tracker: the latest data on US tariffs, trade and economy",
+      "link": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 13:50:52 GMT",
+      "scrape_timestamp": "2026-12-30T14:02:26.885320+00:00",
+      "content": "Follow the latest impact of tariffs amid the president’s ongoing trade war",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+      "link": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 12:36:22 GMT",
+      "scrape_timestamp": "2026-12-30T14:02:27.085485+00:00",
+      "content": "Move aims to end years-long source of friction with Washington over S-400 missile system",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+      "link": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 12:21:46 GMT",
+      "scrape_timestamp": "2026-12-30T14:02:27.485825+00:00",
+      "content": "Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T13:02:45.158406+00:00",
+  "last_updated": "2026-12-30T14:02:44.309696+00:00",
   "metadata": {
-    "total_runs": 4136,
+    "total_runs": 4137,
     "sources": [
       "Financial Times"
     ],
