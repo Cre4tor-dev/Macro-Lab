@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US and China agree 6-month extension to trade truce",
-      "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 21:28:25 GMT",
-      "scrape_timestamp": "2026-12-23T22:02:24.223012+00:00",
-      "content": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
       "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 23:40:38 GMT",
@@ -29,17 +18,6 @@
       "published_date": "Wed, 23 Dec 2026 22:28:46 GMT",
       "scrape_timestamp": "2026-12-24T00:06:32.078802+00:00",
       "content": "Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nigerian judges uphold ruling that voids opposition leader’s presidential bid",
-      "link": "https://www.ft.com/content/fe807a48-1524-4a34-ac26-5714e8651567?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 22:00:56 GMT",
-      "scrape_timestamp": "2026-12-24T00:06:32.278965+00:00",
-      "content": "Appeal court backs decision that Atiku Abubakar’s party had been improperly constituted, throwing election campaign into further disarray",
       "score": 0.0,
       "themes": [],
       "is_relevant": false
@@ -2399,9 +2377,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T21:02:58.768654+00:00",
+  "last_updated": "2026-12-30T22:02:33.756425+00:00",
   "metadata": {
-    "total_runs": 4144,
+    "total_runs": 4145,
     "sources": [
       "Financial Times"
     ],
