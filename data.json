@@ -2320,11 +2320,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+      "link": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+      "published_date": "Wed, 30 Dec 2026 09:39:41 GMT",
+      "scrape_timestamp": "2026-12-30T10:02:27.780910+00:00",
+      "content": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK house prices fell this year for first time since 2023, says Nationwide",
+      "link": "https://www.ft.com/content/f74a379d-8591-478a-a71c-1516867e243e?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 08:42:41 GMT",
+      "scrape_timestamp": "2026-12-30T10:02:29.458448+00:00",
+      "content": "Higher mortgage rates and weak consumer confidence hit property market",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T09:03:01.660299+00:00",
+  "last_updated": "2026-12-30T10:02:46.928557+00:00",
   "metadata": {
-    "total_runs": 4132,
+    "total_runs": 4133,
     "sources": [
       "Financial Times"
     ],

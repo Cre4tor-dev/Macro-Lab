@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-30 09:03 UTC</title>
+  <title>Macro Lab — 2026-12-30 10:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-30 09:03 UTC<br>Seuil alerte: 5.0 · 44 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-30 10:02 UTC<br>Seuil alerte: 5.0 · 45 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">211</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">213</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">44</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">45</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.8</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (211 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (213 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="20.45" data-date="2026-12-30" data-themes="war_conflict,sanctions_major" data-text="a7’s route to becoming the kremlin’s favourite money launderer payments group plays a crucial part in funding russia’s war in ukraine and evading western sanctions">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -779,6 +779,20 @@
   <p class="preview card-detail">At least one person killed and 13 injured as parts of Kyiv were left without power and water</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-26">Sat, 26 Dec 2026 09:33:47</time>
+    <span class="kw-hint">🔑 ukraine, russia</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="8.50" data-date="2026-12-30" data-themes="" data-text="russia hits ukraine’s power and water supply hours before two-day ceasefire missile barrage plunges parts of country into darkness and traps hundreds of miners underground">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 8.50 | Seuil: 5.0 | Sentiment: Positive| Mots-cles: ukraine, russia">8.5 <sup>ℹ</sup></span>
+    
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e" target="_blank" rel="noopener">Russia hits Ukraine’s power and water supply hours before two-day ceasefire</a></h3>
+  <p class="preview card-detail">Missile barrage plunges parts of country into darkness and traps hundreds of miners underground</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 09:39:41</time>
     <span class="kw-hint">🔑 ukraine, russia</span>
   </div>
 </article>
@@ -1885,6 +1899,20 @@
   <p class="preview card-detail">Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin</p>
   <div class="card-footer card-detail">
     <time datetime="2026-12-26">Sat, 26 Dec 2026 05:00:10</time>
+    
+  </div>
+</article>
+<article class="card" data-score="1.10" data-date="2026-12-30" data-themes="" data-text="uk house prices fell this year for first time since 2023, says nationwide higher mortgage rates and weak consumer confidence hit property market">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 1.10 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: —">1.1 <sup>ℹ</sup></span>
+    
+    
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/f74a379d-8591-478a-a71c-1516867e243e?syn-25a6b1a6=1" target="_blank" rel="noopener">UK house prices fell this year for first time since 2023, says Nationwide</a></h3>
+  <p class="preview card-detail">Higher mortgage rates and weak consumer confidence hit property market</p>
+  <div class="card-footer card-detail">
+    <time datetime="2026-12-30">Wed, 30 Dec 2026 08:42:41</time>
     
   </div>
 </article>
@@ -3541,7 +3569,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30"],
     datasets: [{
-      data: [31, 14, 21, 24, 34, 41, 25],
+      data: [31, 14, 21, 24, 34, 41, 27],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
