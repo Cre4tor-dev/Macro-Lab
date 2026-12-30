@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "US new home sales fall to four-year low",
-      "link": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 17:53:36 GMT",
-      "scrape_timestamp": "2026-12-23T19:02:12.082064+00:00",
-      "content": "Declining purchases are the latest sign that high mortgage rates are hitting the housing market",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
-      "link": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 17:17:07 GMT",
-      "scrape_timestamp": "2026-12-23T19:02:13.191087+00:00",
-      "content": "Carmaker explores technology alliance with Toyota while reviving merger talks with Honda, as it faces large debt repayments next year",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
       "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
       "published_date": "Wed, 23 Dec 2026 19:28:30 GMT",
@@ -2408,11 +2386,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cuba’s ‘reopening’ trade is not for the faint of heart",
+      "link": "https://www.ft.com/content/63a2e1ad-1f5b-4ed8-b84a-5360de71f20b?syn-25a6b1a6=1",
+      "published_date": "Wed, 30 Dec 2026 17:41:05 GMT",
+      "scrape_timestamp": "2026-12-30T18:02:32.224336+00:00",
+      "content": "Country’s unpaid debts show how much harder rebuilding its economy will be, despite gestures by the government towards privatisation this year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T17:02:41.938711+00:00",
+  "last_updated": "2026-12-30T18:02:50.582459+00:00",
   "metadata": {
-    "total_runs": 4140,
+    "total_runs": 4141,
     "sources": [
       "Financial Times"
     ],
