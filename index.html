@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2026-12-31 01:02 UTC</title>
+  <title>Macro Lab — 2026-12-31 02:03 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2026-12-31 01:02 UTC<br>Seuil alerte: 5.0 · 48 alertes</div>
+  <div class="header-meta">Mis à jour: 2026-12-31 02:03 UTC<br>Seuil alerte: 5.0 · 47 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">215</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">214</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">48</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">47</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">3.0</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (215 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (214 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="20.45" data-date="2026-12-30" data-themes="war_conflict,sanctions_major" data-text="a7’s route to becoming the kremlin’s favourite money launderer payments group plays a crucial part in funding russia’s war in ukraine and evading western sanctions">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1074,20 +1074,6 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-25">Fri, 25 Dec 2026 18:54:11</time>
     <span class="kw-hint">🔑 nato, russia</span>
-  </div>
-</article>
-<article class="card card-alert" data-score="5.60" data-date="2026-12-24" data-themes="sanctions_major" data-text="is this the end for nvidia in china? new us export controls on ai chips make the outlook for jensen huang’s company even dimmer">
-  <div class="card-header">
-    <span class="source-badge">Financial Times</span>
-    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 5.60 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: china">5.6 <sup>ℹ</sup></span>
-    <span class="theme-tag">🚫 Sanctions</span>
-    <span class="alert-badge">🚨 ALERT</span>
-  </div>
-  <h3 class="card-title"><a href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1" target="_blank" rel="noopener">Is this the end for Nvidia in China?</a></h3>
-  <p class="preview card-detail">New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer</p>
-  <div class="card-footer card-detail">
-    <time datetime="2026-12-24">Thu, 24 Dec 2026 01:04:15</time>
-    <span class="kw-hint">🔑 china</span>
   </div>
 </article>
 <article class="card card-alert" data-score="5.57" data-date="2026-12-27" data-themes="sanctions_major" data-text="trump says china export controls bill will become law without his signature president reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the us">
@@ -3611,12 +3597,12 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [5, 28, 2, 2];
+const themeValues = [28, 4, 2, 2];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
     data: {
-      labels: ["\ud83d\udeab Sanctions", "\u2694\ufe0f War/Conflict", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udc80 Default"],
+      labels: ["\u2694\ufe0f War/Conflict", "\ud83d\udeab Sanctions", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udc80 Default"],
       datasets: [{
         data: themeValues,
         backgroundColor: ['#f85149','#d29922','#3fb950','#58a6ff','#ff7b72','#79c0ff','#56d364','#e3b341','#ffa657','#d2a8ff','#7ee787','#a5d6ff'],
