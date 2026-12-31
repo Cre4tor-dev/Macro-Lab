@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-      "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-      "published_date": "Wed, 23 Dec 2026 23:40:38 GMT",
-      "scrape_timestamp": "2026-12-24T00:06:30.589452+00:00",
-      "content": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Anime goes from local hit to global licensing machine",
-      "link": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 00:01:06 GMT",
-      "scrape_timestamp": "2026-12-24T01:02:45.090507+00:00",
-      "content": "A successful franchise can become a commercial asset monetised across games, toys, merchandise, music and film",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China’s year of the robot",
       "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
       "published_date": "Thu, 24 Dec 2026 01:00:07 GMT",
@@ -2388,9 +2366,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-30T23:02:32.414938+00:00",
+  "last_updated": "2026-12-31T00:06:33.450235+00:00",
   "metadata": {
-    "total_runs": 4146,
+    "total_runs": 4147,
     "sources": [
       "Financial Times"
     ],
