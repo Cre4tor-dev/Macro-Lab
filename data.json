@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Russia and Ukraine begin holiday ceasefire",
-      "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 11:40:08 GMT",
-      "scrape_timestamp": "2026-12-24T12:03:06.009058+00:00",
-      "content": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’",
       "link": "https://www.ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86",
       "published_date": "Thu, 24 Dec 2026 12:30:07 GMT",
@@ -2342,11 +2331,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 11:46:26 GMT",
+      "scrape_timestamp": "2026-12-31T12:02:55.555022+00:00",
+      "content": "US president is weighing military strikes but has yet to make a final decision",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Channel this dinosaur if you want to compete with China and the US",
+      "link": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 11:00:07 GMT",
+      "scrape_timestamp": "2026-12-31T12:02:57.980706+00:00",
+      "content": "The Ankylosaurus was a large, heavily armoured herbivore that T Rex did not generally pick fights with",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T11:02:40.584446+00:00",
+  "last_updated": "2026-12-31T12:03:14.613161+00:00",
   "metadata": {
-    "total_runs": 4158,
+    "total_runs": 4159,
     "sources": [
       "Financial Times"
     ],
