@@ -2342,11 +2342,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "My top 10 investing ‘duhs’ of 2026",
+      "link": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+      "published_date": "Thu, 31 Dec 2026 13:00:07 GMT",
+      "scrape_timestamp": "2026-12-31T14:02:45.355930+00:00",
+      "content": "Always obvious in retrospect, these universal notes to self are still good to remember",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What horses, rubber and engineers taught China about supply chains",
+      "link": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 13:00:07 GMT",
+      "scrape_timestamp": "2026-12-31T14:02:47.092343+00:00",
+      "content": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T13:02:32.168663+00:00",
+  "last_updated": "2026-12-31T14:03:04.798626+00:00",
   "metadata": {
-    "total_runs": 4160,
+    "total_runs": 4161,
     "sources": [
       "Financial Times"
     ],
