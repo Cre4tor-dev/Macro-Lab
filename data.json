@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "China’s year of the robot",
-      "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 01:00:07 GMT",
-      "scrape_timestamp": "2026-12-24T02:03:21.766168+00:00",
-      "content": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Tokyo’s dying nightlife",
-      "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 01:00:07 GMT",
-      "scrape_timestamp": "2026-12-24T02:03:21.966392+00:00",
-      "content": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Is this the end for Nvidia in China?",
       "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
       "published_date": "Thu, 24 Dec 2026 01:04:15 GMT",
@@ -2364,11 +2342,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "What next for India’s ‘cockroach’ youth movement",
+      "link": "https://www.ft.com/content/b5c1d1d2-7450-458d-aa72-41bcde38517c?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 00:11:17 GMT",
+      "scrape_timestamp": "2026-12-31T01:02:26.707795+00:00",
+      "content": "Many wonder whether Gen Z students can capitalise on their summer success and transform into a force for change",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
+      "link": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 00:09:21 GMT",
+      "scrape_timestamp": "2026-12-31T01:02:26.907981+00:00",
+      "content": "Quota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T00:06:33.450235+00:00",
+  "last_updated": "2026-12-31T01:02:43.689017+00:00",
   "metadata": {
-    "total_runs": 4147,
+    "total_runs": 4148,
     "sources": [
       "Financial Times"
     ],
