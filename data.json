@@ -13,17 +13,6 @@
     },
     {
       "source": "Financial Times",
-      "title": "Carlsberg and Pernod chase growth in India with stock market listings",
-      "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 06:07:06 GMT",
-      "scrape_timestamp": "2026-12-24T08:03:00.038808+00:00",
-      "content": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Russia and Ukraine begin holiday ceasefire",
       "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
       "published_date": "Thu, 24 Dec 2026 11:40:08 GMT",
@@ -2278,9 +2267,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T06:04:32.578961+00:00",
+  "last_updated": "2026-12-31T07:02:53.191630+00:00",
   "metadata": {
-    "total_runs": 4153,
+    "total_runs": 4154,
     "sources": [
       "Financial Times"
     ],
