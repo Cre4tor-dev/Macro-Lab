@@ -2364,11 +2364,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US stocks post slim gains in worst year since 2022",
+      "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 21:03:17 GMT",
+      "scrape_timestamp": "2026-12-31T22:02:13.083457+00:00",
+      "content": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T21:02:32.939357+00:00",
+  "last_updated": "2026-12-31T22:02:32.122320+00:00",
   "metadata": {
-    "total_runs": 4168,
+    "total_runs": 4169,
     "sources": [
       "Financial Times"
     ],
