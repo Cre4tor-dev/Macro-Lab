@@ -2,39 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’",
-      "link": "https://www.ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86",
-      "published_date": "Thu, 24 Dec 2026 12:30:07 GMT",
-      "scrape_timestamp": "2026-12-24T13:02:26.329377+00:00",
-      "content": "The vineyard owner on making Sussex fizz to rival the best champagne — and what he thinks about ‘newbies’ piling into the industry",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "Embattled asset managers notch up record dealmaking streak",
-      "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 13:00:08 GMT",
-      "scrape_timestamp": "2026-12-24T14:02:30.038220+00:00",
-      "content": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "London’s legal poaching slows in sign of market peak",
-      "link": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 13:00:07 GMT",
-      "scrape_timestamp": "2026-12-24T14:02:31.341616+00:00",
-      "content": "Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Democrats say they will oppose any US military action in Cuba",
       "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
       "published_date": "Thu, 24 Dec 2026 16:33:57 GMT",
@@ -2353,11 +2320,33 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Happy families make better businesses",
+      "link": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 12:00:08 GMT",
+      "scrape_timestamp": "2026-12-31T13:02:12.760179+00:00",
+      "content": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+      "link": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 12:09:40 GMT",
+      "scrape_timestamp": "2026-12-31T13:02:14.482921+00:00",
+      "content": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T12:03:14.613161+00:00",
+  "last_updated": "2026-12-31T13:02:32.168663+00:00",
   "metadata": {
-    "total_runs": 4159,
+    "total_runs": 4160,
     "sources": [
       "Financial Times"
     ],
