@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-      "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
-      "published_date": "Thu, 24 Dec 2026 07:17:24 GMT",
-      "scrape_timestamp": "2026-12-24T08:02:59.518492+00:00",
-      "content": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Russia and Ukraine begin holiday ceasefire",
       "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
       "published_date": "Thu, 24 Dec 2026 11:40:08 GMT",
@@ -2265,11 +2254,121 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Copper surges after Trump imposes new tariff",
+      "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 06:15:06 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:49.935932+00:00",
+      "content": "15% levy on refined metal to take effect in January",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
+      "link": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
+      "published_date": "Thu, 31 Dec 2026 06:00:44 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:51.613790+00:00",
+      "content": "Cyber attacks at Woolworths forced the shutdown of online sales and left many produce sections empty",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Year in a word: hawkish",
+      "link": "https://www.ft.com/content/2aaffb47-efd1-45f4-ba46-36ed8a76c866",
+      "published_date": "Thu, 31 Dec 2026 05:30:07 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:51.813914+00:00",
+      "content": "2026 has seen a sharply higher interest rate outlook in the US and beyond",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UK stocks’ biggest winners and losers of 2026",
+      "link": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:28 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:52.214224+00:00",
+      "content": "‘Picks and shovels’ suppliers to AI companies shone, along with the FTSE’s champions in oil and gas",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "It’s time to give maverick climate technologies a chance",
+      "link": "https://www.ft.com/content/02eb1468-3784-48ae-b550-7b6cfb2f1f18?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:28 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:52.414399+00:00",
+      "content": "Sci-fi solutions are no replacement for decarbonisation, but they might help buy some time",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The world’s most complex tax system is going to get simpler. Just not yet",
+      "link": "https://www.ft.com/content/89cc64cd-8352-4186-a030-621b1ac00e61?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:52.814671+00:00",
+      "content": "Overhaul of Brazil’s labyrinthine consumption levies due to be implemented in earnest from 2027",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Year in a word: Middle power",
+      "link": "https://www.ft.com/content/192edf9f-9911-4572-b393-0d09c65fb3ae?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:19 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:53.415155+00:00",
+      "content": "Countries look for alliances and influence in the G2 world of China and America",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Data centre developers pay up to win support from locals",
+      "link": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:19 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:53.615292+00:00",
+      "content": "Groups are increasingly offering cheques to households or bringing residents on payroll as advocates",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Should we marry for tax and legal reasons?",
+      "link": "https://www.ft.com/content/318680fc-f961-4d73-8f5f-d63a8b19a0d7?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:19 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:53.815421+00:00",
+      "content": "I want the wedding but not the legal marriage — but would this mean giving up too many benefits?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Predictions for the world in 2027",
+      "link": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
+      "published_date": "Thu, 31 Dec 2026 05:00:18 GMT",
+      "scrape_timestamp": "2026-12-31T08:02:54.015625+00:00",
+      "content": "FT writers’ predictions on topics ranging from the likelihood of a Trump impeachment to whether Manchester City will be relegated",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T07:02:53.191630+00:00",
+  "last_updated": "2026-12-31T08:03:08.820488+00:00",
   "metadata": {
-    "total_runs": 4154,
+    "total_runs": 4155,
     "sources": [
       "Financial Times"
     ],
