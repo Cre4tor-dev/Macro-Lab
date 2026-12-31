@@ -2210,11 +2210,77 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The Democrats’ class warriors coming for Washington",
+      "link": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:19 GMT",
+      "scrape_timestamp": "2026-12-31T06:04:13.555705+00:00",
+      "content": "The party is striking a populist tone",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Communist Cuba isolated as Latin allies turn rightwing",
+      "link": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:36 GMT",
+      "scrape_timestamp": "2026-12-31T06:04:13.755859+00:00",
+      "content": "Traditional supporters in the region have given the island little more than warm words and rhetoric",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Companies quiz of the year",
+      "link": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:28 GMT",
+      "scrape_timestamp": "2026-12-31T06:04:13.956055+00:00",
+      "content": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Activist short sellers enjoy revival as AI trade unravels",
+      "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:09 GMT",
+      "scrape_timestamp": "2026-12-31T06:04:14.556689+00:00",
+      "content": "Biggest fall since 2022 in shares of companies targeted by campaigners",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+      "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:27 GMT",
+      "scrape_timestamp": "2026-12-31T06:04:14.756900+00:00",
+      "content": "Managers are on track for their worst year since 2022 tech stock sell-off",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Offshore wind developers threaten to cancel or delay European projects",
+      "link": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
+      "published_date": "Thu, 31 Dec 2026 05:00:19 GMT",
+      "scrape_timestamp": "2026-12-31T06:04:14.957104+00:00",
+      "content": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2026-12-31T05:03:03.367177+00:00",
+  "last_updated": "2026-12-31T06:04:32.578961+00:00",
   "metadata": {
-    "total_runs": 4152,
+    "total_runs": 4153,
     "sources": [
       "Financial Times"
     ],
