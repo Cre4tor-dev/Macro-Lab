@@ -2485,11 +2485,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Farage and Badenoch back away from predictions of 2027 election",
+      "link": "https://www.ft.com/content/6a555636-8e3b-464d-ba1b-f69d06aa766b?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 13:48:23 GMT",
+      "scrape_timestamp": "2027-01-01T16:02:15.561032+00:00",
+      "content": "Leaders of Reform UK and Conservatives change their tone on likelihood PM Burnham will seek an early mandate from voters",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T15:02:36.768940+00:00",
+  "last_updated": "2027-01-01T16:02:34.434551+00:00",
   "metadata": {
-    "total_runs": 4186,
+    "total_runs": 4187,
     "sources": [
       "Financial Times"
     ],
