@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-      "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-      "published_date": "Fri, 25 Dec 2026 11:00:08 GMT",
-      "scrape_timestamp": "2026-12-25T12:03:10.795387+00:00",
-      "content": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
       "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
       "published_date": "Fri, 25 Dec 2026 14:00:08 GMT",
@@ -2452,11 +2441,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "China calls on AI developers to ‘control extreme risks’",
+      "link": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 09:18:00 GMT",
+      "scrape_timestamp": "2027-01-01T11:02:36.461359+00:00",
+      "content": "Beijing publishes draft of its first comprehensive law governing the technology",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T10:02:49.412533+00:00",
+  "last_updated": "2027-01-01T11:02:53.393536+00:00",
   "metadata": {
-    "total_runs": 4181,
+    "total_runs": 4182,
     "sources": [
       "Financial Times"
     ],
