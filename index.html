@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Macro Lab — 2027-01-01 03:03 UTC</title>
+  <title>Macro Lab — 2027-01-01 04:02 UTC</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -130,14 +130,14 @@
   <button class="btn on" id="viewBtn" onclick="setView('top')">Top 20</button>
   <button class="btn" id="viewAllBtn" onclick="setView('all')">Historique 7j</button>
   <button class="btn" id="compactBtn" onclick="toggleCompact()">⊞ Compact</button>
-  <div class="header-meta">Mis à jour: 2027-01-01 03:03 UTC<br>Seuil alerte: 5.0 · 45 alertes</div>
+  <div class="header-meta">Mis à jour: 2027-01-01 04:02 UTC<br>Seuil alerte: 5.0 · 46 alertes</div>
 </header>
 
 <main>
   <div class="dashboard">
-    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">217</div></div>
+    <div class="stat-card"><div class="stat-label">Articles 7j</div><div class="stat-value">218</div></div>
     <div class="stat-card"><div class="stat-label">Top sélectionnés</div><div class="stat-value">20</div></div>
-    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">45</div></div>
+    <div class="stat-card"><div class="stat-label">Alertes critiques</div><div class="stat-value" style="color:var(--alert)">46</div></div>
     <div class="stat-card"><div class="stat-label">Score moyen</div><div class="stat-value">2.9</div></div>
     <div class="stat-card"><div class="stat-label">Seuil alerte</div><div class="stat-value">5.0</div></div>
   </div>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="view" id="view-all">
-    <div class="section-title">Historique complet — 7 derniers jours (217 articles)</div>
+    <div class="section-title">Historique complet — 7 derniers jours (218 articles)</div>
     <div id="cards-all"><article class="card card-alert" data-score="20.45" data-date="2026-12-30" data-themes="war_conflict,sanctions_major" data-text="a7’s route to becoming the kremlin’s favourite money launderer payments group plays a crucial part in funding russia’s war in ukraine and evading western sanctions">
   <div class="card-header">
     <span class="source-badge">Financial Times</span>
@@ -1046,6 +1046,20 @@
   <div class="card-footer card-detail">
     <time datetime="2026-12-25">Fri, 25 Dec 2026 14:00:08</time>
     <span class="kw-hint">🔑 gold</span>
+  </div>
+</article>
+<article class="card card-alert" data-score="6.22" data-date="2027-01-01" data-themes="oil_energy" data-text="trump says ‘nothing imminent’ on iran oil prices rose on thursday on speculation that the us is planning fresh strikes">
+  <div class="card-header">
+    <span class="source-badge">Financial Times</span>
+    <span class="score-pill" style="background:color-mix(in srgb,#8b949e 18%,transparent);color:#8b949e;border-color:color-mix(in srgb,#8b949e 35%,transparent)" title="Score: 6.22 | Seuil: 5.0 | Sentiment: Neutral| Mots-cles: oil">6.2 <sup>ℹ</sup></span>
+    <span class="theme-tag">🛢️ Oil/Energy</span>
+    <span class="alert-badge">🚨 ALERT</span>
+  </div>
+  <h3 class="card-title"><a href="https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800" target="_blank" rel="noopener">Trump says ‘nothing imminent’ on Iran</a></h3>
+  <p class="preview card-detail">Oil prices rose on Thursday on speculation that the US is planning fresh strikes</p>
+  <div class="card-footer card-detail">
+    <time datetime="2027-01-01">Fri, 01 Jan 2027 02:55:23</time>
+    <span class="kw-hint">🔑 oil</span>
   </div>
 </article>
 <article class="card card-alert" data-score="5.77" data-date="2026-12-25" data-themes="" data-text="finland says downed object was probably a russian cruise missile incident this week the latest in an escalating series of incursions by moscow into nato airspace">
@@ -3625,7 +3639,7 @@ new Chart(document.getElementById('chartDays'), {
   data: {
     labels: ["12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"],
     datasets: [{
-      data: [21, 24, 34, 41, 51, 30, 2],
+      data: [21, 24, 34, 41, 51, 30, 3],
       backgroundColor: 'rgba(88,166,255,0.45)',
       borderColor: '#58a6ff',
       borderWidth: 1,
@@ -3639,12 +3653,12 @@ new Chart(document.getElementById('chartDays'), {
   }
 });
 
-const themeValues = [30, 2, 2, 3];
+const themeValues = [30, 2, 2, 3, 1];
 if (themeValues.length > 0 && themeValues.some(v => v > 0)) {
   new Chart(document.getElementById('chartThemes'), {
     type: 'doughnut',
     data: {
-      labels: ["\u2694\ufe0f War/Conflict", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udc80 Default", "\ud83d\udeab Sanctions"],
+      labels: ["\u2694\ufe0f War/Conflict", "\ud83c\udfdb\ufe0f Central Bank", "\ud83d\udc80 Default", "\ud83d\udeab Sanctions", "\ud83d\udee2\ufe0f Oil/Energy"],
       datasets: [{
         data: themeValues,
         backgroundColor: ['#f85149','#d29922','#3fb950','#58a6ff','#ff7b72','#79c0ff','#56d364','#e3b341','#ffa657','#d2a8ff','#7ee787','#a5d6ff'],
