@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-      "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-      "published_date": "Fri, 25 Dec 2026 14:00:08 GMT",
-      "scrape_timestamp": "2026-12-25T15:02:15.529519+00:00",
-      "content": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Finland says downed object was probably a Russian cruise missile",
       "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
       "published_date": "Fri, 25 Dec 2026 18:54:11 GMT",
@@ -2487,9 +2476,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T13:02:33.967163+00:00",
+  "last_updated": "2027-01-01T14:02:51.784657+00:00",
   "metadata": {
-    "total_runs": 4184,
+    "total_runs": 4185,
     "sources": [
       "Financial Times"
     ],
