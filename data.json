@@ -2441,11 +2441,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Chinese court declares Evergrande onshore unit bankrupt",
+      "link": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 08:16:17 GMT",
+      "scrape_timestamp": "2027-01-01T09:02:42.905946+00:00",
+      "content": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T08:03:02.388513+00:00",
+  "last_updated": "2027-01-01T09:02:59.854960+00:00",
   "metadata": {
-    "total_runs": 4179,
+    "total_runs": 4180,
     "sources": [
       "Financial Times"
     ],
