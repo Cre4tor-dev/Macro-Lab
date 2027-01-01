@@ -2276,11 +2276,176 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The world in business for 2027",
+      "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:09 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:24.739117+00:00",
+      "content": "Where power, profits and pressure points are likely to emerge across key sectors",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "This is the year to celebrate our humanity",
+      "link": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:24.939305+00:00",
+      "content": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Did we misread the youth mental health crisis?",
+      "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:25.139478+00:00",
+      "content": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+      "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:09 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:25.539858+00:00",
+      "content": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kering chief’s comments could breach code of ethics, experts say",
+      "link": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:25.740048+00:00",
+      "content": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
+      "link": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:25.940253+00:00",
+      "content": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:26.140455+00:00",
+      "content": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+      "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:26.671212+00:00",
+      "content": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Farage is down but he is not yet out",
+      "link": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:26.871389+00:00",
+      "content": "The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+      "link": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:27.071598+00:00",
+      "content": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Robotaxis to arrive in London in 2027 after UK misses 2026 deadline",
+      "link": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:27.271789+00:00",
+      "content": "Long-awaited Transport for London guidance will pave way for commercial driverless services early in the new year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
+      "link": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:19 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:27.471976+00:00",
+      "content": "Improved UK outlook will not be enough to spare the prime minister tough choices next year, FT poll finds",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "UN tax chief pushes for global deal on digital services",
+      "link": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:09 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:28.072502+00:00",
+      "content": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Scottish house prices forecast to rise faster than rest of UK in 2027",
+      "link": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:09 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:28.272678+00:00",
+      "content": "Sellers’ asking prices will rise 2% in Scotland next year compared with an average decline of 1% across Britain",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "British households on track to use just 6% less gas in 10 years in net zero blow",
+      "link": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 05:00:09 GMT",
+      "scrape_timestamp": "2027-01-01T06:04:28.673015+00:00",
+      "content": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T05:02:48.955940+00:00",
+  "last_updated": "2027-01-01T06:04:43.516931+00:00",
   "metadata": {
-    "total_runs": 4176,
+    "total_runs": 4177,
     "sources": [
       "Financial Times"
     ],
