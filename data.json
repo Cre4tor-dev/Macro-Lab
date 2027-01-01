@@ -2452,11 +2452,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+      "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 11:17:08 GMT",
+      "scrape_timestamp": "2027-01-01T12:03:06.467713+00:00",
+      "content": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "10 wonderful walks around the world",
+      "link": "https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d",
+      "published_date": "Fri, 01 Jan 2027 09:30:08 GMT",
+      "scrape_timestamp": "2027-01-01T12:03:07.068373+00:00",
+      "content": "Clara Baldock has done some of the most beautiful hikes on the planet. She shares her favourites",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+      "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 11:00:09 GMT",
+      "scrape_timestamp": "2027-01-01T12:03:08.269749+00:00",
+      "content": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T11:02:53.393536+00:00",
+  "last_updated": "2027-01-01T12:03:26.784040+00:00",
   "metadata": {
-    "total_runs": 4182,
+    "total_runs": 4183,
     "sources": [
       "Financial Times"
     ],
