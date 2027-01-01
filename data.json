@@ -2375,11 +2375,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lighter beer hits the spot as Australians cut back on booze",
+      "link": "https://www.ft.com/content/c6202b73-e23b-44e2-831e-3607ac971c2f?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 00:55:13 GMT",
+      "scrape_timestamp": "2027-01-01T03:03:02.594127+00:00",
+      "content": "Coopers, the country’s biggest locally owned brewer, is thriving despite a decline in alcohol consumption",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T02:03:24.755424+00:00",
+  "last_updated": "2027-01-01T03:03:18.015427+00:00",
   "metadata": {
-    "total_runs": 4173,
+    "total_runs": 4174,
     "sources": [
       "Financial Times"
     ],
