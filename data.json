@@ -2364,11 +2364,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why China is worried about AI’s encryption threat",
+      "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "published_date": "Fri, 01 Jan 2027 01:00:17 GMT",
+      "scrape_timestamp": "2027-01-01T02:03:07.660404+00:00",
+      "content": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-01T01:02:56.891443+00:00",
+  "last_updated": "2027-01-01T02:03:24.755424+00:00",
   "metadata": {
-    "total_runs": 4172,
+    "total_runs": 4173,
     "sources": [
       "Financial Times"
     ],
