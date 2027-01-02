@@ -2408,11 +2408,165 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Western brands confront new reality in China",
+      "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:10 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:00.751089+00:00",
+      "content": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Penguin Random House owner targets AI earnings boost",
+      "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:20 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:00.951261+00:00",
+      "content": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:10 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:01.151448+00:00",
+      "content": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+      "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:01.752059+00:00",
+      "content": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "High earners could pay employers’ legal costs if they reject settlement offer",
+      "link": "https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:39 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:02.521473+00:00",
+      "content": "Contentious plan is among ministers’ proposed reforms to speed up tribunal hearings",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Australia is losing its love for the British backpacker",
+      "link": "https://www.ft.com/content/3b161aa2-be97-45ca-9307-083b6530b174?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:39 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:02.721653+00:00",
+      "content": "If Canberra gets its way, young Poms may have something to actually whinge about when travelling Down Under",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lessons from the manager of a giant active mutual fund",
+      "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
+      "published_date": "Sat, 02 Jan 2027 05:00:39 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:02.921927+00:00",
+      "content": "Takeaways for investors from a 40-year career as a star stockpicker at Fidelity",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gen Z at 30: the new economics of growing up",
+      "link": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:03.122099+00:00",
+      "content": "The generation has not given up on traditional money goals — it is finding new ways of pursuing them",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war",
+      "link": "https://www.ft.com/content/9c535a03-3ae7-450e-8b06-b73bbc6d8f4c?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:03.522569+00:00",
+      "content": "Guggenheim is the latest museum opening in UAE’s ambitious cultural development plans. But regional conflict risks deterring would-be visitors",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "How a London school works with employers to avoid pupils becoming Neets",
+      "link": "https://www.ft.com/content/4704bac8-2112-49af-b313-0500426cb7e0?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:03.722762+00:00",
+      "content": "Specialist design and engineering college involves companies including Thames Water and Costain in its teaching",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Germans finally move away from cash payments",
+      "link": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1",
+      "published_date": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:03.922972+00:00",
+      "content": "Long wary of digital transactions due to privacy concerns, more are now using smartphones to pay",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "The FT Weekend 2027 cultural calendar",
+      "link": "https://www.ft.com/content/ff0aa4cc-5a2b-400c-8b85-0ce3199a3573",
+      "published_date": "Sat, 02 Jan 2027 05:00:14 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:04.123145+00:00",
+      "content": "A double dose of David Hockney, a new departure for Quentin Tarantino and Glastonbury’s youth takeover — the FT’s critics on the big names and bold experiments of the coming year",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Swiss boarding schools court the global elite",
+      "link": "https://www.ft.com/content/f32e97cf-4d87-44c7-b3c7-c7243e0d92ef?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 05:00:11 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:04.323321+00:00",
+      "content": "Elite institutions attract wealthy families with an education that includes everything from skiing to survival training",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Why not make 2027 the year to open your garden — and your heart?",
+      "link": "https://www.ft.com/content/a7ef0bf7-6fb5-44ee-b684-c6773d6b0930",
+      "published_date": "Sat, 02 Jan 2027 05:00:10 GMT",
+      "scrape_timestamp": "2027-01-02T06:04:04.923897+00:00",
+      "content": "This year, the National Garden Scheme turns 100. Inviting a stranger into the garden — to nosy around, natter or share in the toil — could prove surprisingly life-affirming",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T05:02:49.301206+00:00",
+  "last_updated": "2027-01-02T06:04:19.517848+00:00",
   "metadata": {
-    "total_runs": 4200,
+    "total_runs": 4201,
     "sources": [
       "Financial Times"
     ],
