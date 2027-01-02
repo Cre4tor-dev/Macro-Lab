@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "The wild year in the world’s hottest stock market",
-      "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-      "published_date": "Sat, 26 Dec 2026 02:00:09 GMT",
-      "scrape_timestamp": "2026-12-26T03:02:31.278194+00:00",
-      "content": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "China on course for $300bn tax record after crackdown on wealthy",
       "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
       "published_date": "Sat, 26 Dec 2026 05:00:20 GMT",
@@ -2553,9 +2542,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T01:02:48.921834+00:00",
+  "last_updated": "2027-01-02T02:03:00.569599+00:00",
   "metadata": {
-    "total_runs": 4196,
+    "total_runs": 4197,
     "sources": [
       "Financial Times"
     ],
