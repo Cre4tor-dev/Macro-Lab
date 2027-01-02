@@ -32,18 +32,35 @@ GitHub Repository
 
 ```
 Raw text (title × 3 + content)
-  → BM25-normalized keyword matching (weighted taxonomy: markets, geopolitics, crisis)
-  → Critical theme detection (war, default, bank run, etc.)
-  → Percentile normalization against 7-day corpus → score [0–100]
-  → Adaptive threshold = mean + 1.5σ
-  → is_relevant = score ≥ threshold OR critical theme detected
+  → Financial sentiment and BM25-style keyword relevance
+  → Critical theme detection adds to relevance
+  → Combined score = 0.4 × absolute sentiment + 0.6 × relevance
+  → Temporary fixed alert threshold of 5.0
+  → Relevant if score ≥ 5.0; themes can also trigger an alert
 ```
 
-**Why BM25 over pure TF?** Prevents high-frequency but low-signal documents (e.g., opinion pieces
-mentioning "markets" 20x) from dominating. Term saturation with K1=1.5.
+The scorer currently computes percentile normalization and an adaptive threshold,
+but replaces them with the combined raw score and a fixed threshold before
+display and alerts. Scores shown in the dashboard are therefore not percentages.
 
-**Why percentile normalization?** Robust to outliers. Score is always relative to recent corpus
-distribution, so threshold adapts automatically to news cycles.
+## Dashboard
+
+The dashboard offers Top 20 views for the last 24 hours or the full seven-day
+corpus, plus filters for date, source, themes and search. Statistics include
+articles from the last 24 hours versus the preceding 24 hours, sentiment and
+source distribution over the corpus, and leading themes in the last 24 hours.
+The theme trend chart shows daily article counts in UTC; use its legend to
+show or hide individual themes.
+Time windows are evaluated when the page is generated, using article publication
+dates; articles without a valid date are excluded from time-window counts.
+Sentiment is a lexical classification of articles, not a market indicator.
+The centered header displays the MacroLab product name and the latest page
+generation time.
+Dashboard styles are maintained in `scraper/dashboard.css` and embedded in
+the generated HTML; Chart.js remains the only external UI library. On phone-sized
+screens, the view switcher and compact-mode toggle stay sticky while scrolling, chart headings and
+legends are centered, secondary chart annotations are hidden, and tooltips show
+the nearest theme rather than every theme at once.
 
 ## Setup
 
@@ -132,7 +149,8 @@ macro-lab/
 │   ├── scoring.py              ← BM25 + dynamic normalization
 │   ├── storage.py              ← Sliding window persistence
 │   ├── alerts.py               ← Telegram / Email / Webhooks
-│   └── renderer.py             ← Static HTML generator
+│   ├── renderer.py             ← Static HTML generator
+│   └── dashboard.css           ← Dashboard styles embedded in HTML
 ├── data.json                   ← 7-day rolling corpus
 ├── index.html                  ← Auto-generated dashboard
 ├── vercel.json                 ← Vercel deployment config
