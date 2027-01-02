@@ -2562,11 +2562,44 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+      "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "published_date": "Sat, 02 Jan 2027 12:10:25 GMT",
+      "scrape_timestamp": "2027-01-02T13:02:09.290122+00:00",
+      "content": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump’s Iran strikes deepen rift with western allies",
+      "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 12:15:03 GMT",
+      "scrape_timestamp": "2027-01-02T13:02:09.690487+00:00",
+      "content": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Submit your questions to FT Editor Roula Khalaf: How does the FT choose its news?",
+      "link": "https://www.ft.com/content/53e139d4-2a0f-4c46-b105-cc9059520556?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 12:07:27 GMT",
+      "scrape_timestamp": "2027-01-02T13:02:12.305510+00:00",
+      "content": "Take part in a live Ask an Expert Q&amp;A with the FT’s Editor on Thursday January 14, at 1pm GMT",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T12:03:10.090246+00:00",
+  "last_updated": "2027-01-02T13:02:29.951016+00:00",
   "metadata": {
-    "total_runs": 4207,
+    "total_runs": 4208,
     "sources": [
       "Financial Times"
     ],
