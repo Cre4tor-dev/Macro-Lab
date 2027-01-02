@@ -2,28 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Exclusive: The secret lives of MI6’s top female spies",
-      "link": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1",
-      "published_date": "Sat, 26 Dec 2026 10:42:27 GMT",
-      "scrape_timestamp": "2026-12-26T11:02:06.783436+00:00",
-      "content": "SIS officers reveal why women often make the best spies for our times. First published in 2022",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
-      "title": "The evolution of music mogul Lyor Cohen",
-      "link": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
-      "published_date": "Sat, 26 Dec 2026 11:00:09 GMT",
-      "scrape_timestamp": "2026-12-26T13:02:12.355090+00:00",
-      "content": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Global real house prices suffer longest losing streak since 2008",
       "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
       "published_date": "Sat, 26 Dec 2026 14:00:09 GMT",
@@ -2573,11 +2551,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Attacks severely disrupt Gulf air travel",
+      "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 09:54:57 GMT",
+      "scrape_timestamp": "2027-01-02T11:02:02.256142+00:00",
+      "content": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T10:02:39.167767+00:00",
+  "last_updated": "2027-01-02T11:02:22.075831+00:00",
   "metadata": {
-    "total_runs": 4205,
+    "total_runs": 4206,
     "sources": [
       "Financial Times"
     ],
