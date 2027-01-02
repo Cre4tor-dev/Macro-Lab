@@ -2573,11 +2573,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Congress vs Trump: the battle begins",
+      "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 03:53:24 GMT",
+      "scrape_timestamp": "2027-01-02T08:02:45.067934+00:00",
+      "content": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T07:02:25.144954+00:00",
+  "last_updated": "2027-01-02T08:03:04.571697+00:00",
   "metadata": {
-    "total_runs": 4202,
+    "total_runs": 4203,
     "sources": [
       "Financial Times"
     ],
