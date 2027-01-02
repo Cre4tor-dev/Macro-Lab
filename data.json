@@ -2562,11 +2562,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump gambles against battle-hardened Iran",
+      "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 06:19:12 GMT",
+      "scrape_timestamp": "2027-01-02T07:02:06.432376+00:00",
+      "content": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T06:04:19.517848+00:00",
+  "last_updated": "2027-01-02T07:02:25.144954+00:00",
   "metadata": {
-    "total_runs": 4201,
+    "total_runs": 4202,
     "sources": [
       "Financial Times"
     ],
