@@ -2,17 +2,6 @@
   "articles": [
     {
       "source": "Financial Times",
-      "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-      "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-      "published_date": "Sat, 26 Dec 2026 09:33:47 GMT",
-      "scrape_timestamp": "2026-12-26T10:02:23.112302+00:00",
-      "content": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
-      "score": 0.0,
-      "themes": [],
-      "is_relevant": false
-    },
-    {
-      "source": "Financial Times",
       "title": "Exclusive: The secret lives of MI6’s top female spies",
       "link": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1",
       "published_date": "Sat, 26 Dec 2026 10:42:27 GMT",
@@ -2586,9 +2575,9 @@
       "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T09:02:29.158362+00:00",
+  "last_updated": "2027-01-02T10:02:39.167767+00:00",
   "metadata": {
-    "total_runs": 4204,
+    "total_runs": 4205,
     "sources": [
       "Financial Times"
     ],
