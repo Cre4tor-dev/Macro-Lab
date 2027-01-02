@@ -2617,11 +2617,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Iran’s elusive supreme leader becomes a target",
+      "link": "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 16:51:35 GMT",
+      "scrape_timestamp": "2027-01-02T17:02:02.940546+00:00",
+      "content": "Mojtaba Khamenei governed from the shadows. Now Iranians are waiting to learn his fate",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T16:02:43.799708+00:00",
+  "last_updated": "2027-01-02T17:02:20.776429+00:00",
   "metadata": {
-    "total_runs": 4211,
+    "total_runs": 4212,
     "sources": [
       "Financial Times"
     ],
