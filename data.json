@@ -2540,11 +2540,22 @@
       "score": 0.0,
       "themes": [],
       "is_relevant": false
+    },
+    {
+      "source": "Financial Times",
+      "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+      "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+      "published_date": "Sat, 02 Jan 2027 02:14:41 GMT",
+      "scrape_timestamp": "2027-01-02T03:02:38.456047+00:00",
+      "content": "US president accuses Tehran of planning ‘assassination campaign’ against top officials",
+      "score": 0.0,
+      "themes": [],
+      "is_relevant": false
     }
   ],
-  "last_updated": "2027-01-02T02:03:00.569599+00:00",
+  "last_updated": "2027-01-02T03:02:57.810824+00:00",
   "metadata": {
-    "total_runs": 4197,
+    "total_runs": 4198,
     "sources": [
       "Financial Times"
     ],
