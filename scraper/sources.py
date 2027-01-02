@@ -106,17 +106,30 @@ class FinancialTimeSource:
 
 class YahooFinanceSource:
     NAME = "Yahoo Finance"
+    # Yahoo retired its general finance feeds; per-asset headlines remain supported.
+    FEED_SYMBOLS = ("^GSPC", "^IXIC", "CL=F", "GC=F", "EURUSD=X", "^TNX")
     FEEDS = [
-        "https://finance.yahoo.com/rss/topfinstories",
-        "https://finance.yahoo.com/news/rssindex",
+        f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={symbol}&region=US&lang=en-US"
+        for symbol in FEED_SYMBOLS
     ]
+    MAX_PER_FEED = 5
 
     def fetch(self) -> list[dict]:
         articles = []
         for feed_url in self.FEEDS:
             try:
                 feed = feedparser.parse(feed_url)
-                for entry in feed.entries[:15]:
+                status = feed.get("status") or 200
+                if status >= 400:
+                    logger.error(f"Yahoo Finance feed {feed_url} returned HTTP {status}")
+                    continue
+                if feed.bozo and not feed.entries:
+                    logger.error(f"Yahoo Finance feed {feed_url} returned invalid RSS: {feed.get('bozo_exception', 'parse error')}")
+                    continue
+                if not feed.entries:
+                    logger.warning(f"Yahoo Finance feed {feed_url} returned no articles")
+                    continue
+                for entry in feed.entries[:self.MAX_PER_FEED]:
                     pub_date = entry.get("published", entry.get("updated", ""))
                     summary = entry.get("summary", "")
                     articles.append(make_article(

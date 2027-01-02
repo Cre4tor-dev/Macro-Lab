@@ -112,6 +112,11 @@ python scraper/main.py
 
 ## Adding New Sources
 
+Yahoo Finance uses its official per-asset headline feeds for the S&P 500,
+Nasdaq, crude oil, gold, EUR/USD and US Treasury yields. The retired general
+Yahoo Finance RSS endpoints are not used. Each cycle reads at most five
+headlines per asset to keep source volume balanced.
+
 In `scraper/sources.py`, implement the source class pattern:
 
 ```python
